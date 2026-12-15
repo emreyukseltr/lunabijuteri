@@ -324,20 +324,6 @@
   "sold": false
  },
  {
-  "id": "mavi-boncuklu-ve-incili-kupe-ve-bileklik",
-  "n": "Mavi Boncuklu ve İncili Küpe ve Bileklik Seti",
-  "c": "set",
-  "p": 400,
-  "img": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-mxomaesa.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "",
-  "k": "ELK006MBİKBS",
-  "sold": false
- },
- {
   "id": "sari-yesil",
   "n": "Sarı Yeşil Halka Küpe",
   "c": "kupe",
