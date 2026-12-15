@@ -1,5 +1,22 @@
 [
  {
+  "id": "papatya",
+  "n": "Papatyalı Hal Hal",
+  "c": "halhal",
+  "p": 250,
+  "img": "papatyali-inci-bileklik-halhal.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "İnci ve altın renk boncuklar, ortasında küçük papatya. Uzatma zincirli; ayak bileğinde ya da bilekte kullanabilirsiniz.",
+  "k": "ELK0018PHH",
+  "b": "Çok sevilen",
+  "hot": 1,
+  "sold": false,
+  "del": "2026-12-15T17:15:37.609Z"
+ },
+ {
   "id": "yuzuk-lacivert",
   "n": "Gri ve Lacivert Yüzük",
   "c": "yuzuk",
