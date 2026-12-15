@@ -408,20 +408,6 @@
   "sold": false
  },
  {
-  "id": "tesbih",
-  "n": "Kadın 33'lük Tesbih",
-  "c": "tesbih",
-  "p": 250,
-  "img": "kadin-33luk-tesbih.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Kırmızı inci boncuklar ve gümüş renk ara başlıklarla 33'lük tesbih.",
-  "k": "ELK001KT",
-  "sold": false
- },
- {
   "id": "mavi-boncuklu-ve-incili-kupe-ve-bileklik",
   "n": "Mavi Boncuklu ve İncili Küpe ve Bileklik Seti",
   "c": "set",
