@@ -70,20 +70,6 @@
   "sold": false
  },
  {
-  "id": "mor-kristal-ve-inci-gozluk-askisi",
-  "n": "Mor Kristal ve İnci Gözlük Askısı",
-  "c": "gozluk",
-  "p": 250,
-  "img": "mor-kristal-ve-inci-gozluk-askisi-mxom1o26.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "",
-  "k": "ELK0042MKİGA",
-  "sold": false
- },
- {
   "id": "tesbih",
   "n": "Kadın 33'lük Tesbih",
   "c": "tesbih",
@@ -95,6 +81,20 @@
   ],
   "d": "Kırmızı inci boncuklar ve gümüş renk ara başlıklarla 33'lük tesbih.",
   "k": "ELK001KT",
+  "sold": false
+ },
+ {
+  "id": "mor-kristal-ve-inci-gozluk-askisi",
+  "n": "Mor Kristal ve İnci Gözlük Askısı",
+  "c": "gozluk",
+  "p": 250,
+  "img": "mor-kristal-ve-inci-gozluk-askisi-mxom1o26.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK0042MKİGA",
   "sold": false
  },
  {
