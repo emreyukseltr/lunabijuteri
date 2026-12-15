@@ -352,19 +352,6 @@
   "sold": false
  },
  {
-  "id": "fusya-yesil",
-  "n": "Fuşya Yeşil Halka Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "fusya-yesil-halka-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Fuşya ve yeşil boncuklardan halka küpe, altın renk kancalı. Fiyat çift içindir.",
-  "sold": false
- },
- {
   "id": "mor-kirmizi",
   "n": "Mor ve Kırmızı Boncuklu Bileklik",
   "c": "bileklik",
@@ -376,6 +363,19 @@
   ],
   "d": "Mor ve kırmızı inci boncuklar, uzatma zincirli bileklik.",
   "k": "ELK0023MKBB",
+  "sold": false
+ },
+ {
+  "id": "fusya-yesil",
+  "n": "Fuşya Yeşil Halka Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "fusya-yesil-halka-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Fuşya ve yeşil boncuklardan halka küpe, altın renk kancalı. Fiyat çift içindir.",
   "sold": false
  },
  {
