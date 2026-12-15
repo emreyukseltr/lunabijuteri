@@ -443,20 +443,5 @@
   "d": "Gri ve kırmızı inci boncuklardan esnek yüzük.",
   "k": "ELK0027GKBY",
   "sold": false
- },
- {
-  "id": "inci-set",
-  "n": "İnci Kolye Seti",
-  "c": "set",
-  "p": 650,
-  "img": "inci-kolye-seti.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "İnci boncuklu kolye, küpe ve yüzükten oluşan takı seti. Kolye uzatma zincirli, gümüş renk. Parçalar birlikte fiyatlandırılmıştır.",
-  "k": "ELK004İKS",
-  "b": "Set",
-  "sold": false
  }
 ]
