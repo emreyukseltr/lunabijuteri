@@ -365,20 +365,6 @@
   "sold": false
  },
  {
-  "id": "turuncu-yesil",
-  "n": "Turuncu Yeşil Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "turuncu-yesil-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Turuncu ve yeşil boncuklardan damla küpe, altın renk kancalı. Fiyat çift içindir.",
-  "k": "ELK0033TYK",
-  "sold": false
- },
- {
   "id": "mor-kirmizi",
   "n": "Mor ve Kırmızı Boncuklu Bileklik",
   "c": "bileklik",
@@ -390,6 +376,20 @@
   ],
   "d": "Mor ve kırmızı inci boncuklar, uzatma zincirli bileklik.",
   "k": "ELK0023MKBB",
+  "sold": false
+ },
+ {
+  "id": "turuncu-yesil",
+  "n": "Turuncu Yeşil Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "turuncu-yesil-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Turuncu ve yeşil boncuklardan damla küpe, altın renk kancalı. Fiyat çift içindir.",
+  "k": "ELK0033TYK",
   "sold": false
  },
  {
