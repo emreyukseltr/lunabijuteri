@@ -367,20 +367,6 @@
   "sold": false
  },
  {
-  "id": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-2",
-  "n": "Mavi Boncuklu ve İncili Küpe ve Bileklik Seti",
-  "c": "set",
-  "p": 400,
-  "img": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-mxomaesa.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "",
-  "k": "ELK0027MBİKBS",
-  "sold": false
- },
- {
   "id": "fusya-gri",
   "n": "Fuşya Gri İnci Halka Küpe",
   "c": "kupe",
@@ -393,6 +379,20 @@
   "d": "Fuşya ve gri inci boncuklardan büyük halka küpe, altın renk kancalı. Fiyat çift içindir.",
   "sold": false,
   "k": "ELK0033FGİHK"
+ },
+ {
+  "id": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-2",
+  "n": "Mavi Boncuklu ve İncili Küpe ve Bileklik Seti",
+  "c": "set",
+  "p": 400,
+  "img": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-mxomaesa.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK0027MBİKBS",
+  "sold": false
  },
  {
   "id": "pembe-kupe-kolye-ve-bileklik-seti",
