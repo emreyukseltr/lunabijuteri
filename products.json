@@ -476,5 +476,19 @@
   "d": "Kırmızı inci boncuklar ve gümüş renk ara başlıklarla 33'lük tesbih.",
   "k": "ELK001KT",
   "sold": false
+ },
+ {
+  "id": "mavi-boncuklu-ve-incili-kupe-ve-bileklik",
+  "n": "Mavi Boncuklu ve İncili Küpe ve Bileklik Seti",
+  "c": "set",
+  "p": 400,
+  "img": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-mxomaesa.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK0046MBİKBS",
+  "sold": false
  }
 ]
