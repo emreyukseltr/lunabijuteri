@@ -1,5 +1,20 @@
 [
  {
+  "id": "mor-kirmizi",
+  "n": "Mor ve Kırmızı Boncuklu Bileklik",
+  "c": "bileklik",
+  "p": 250,
+  "img": "mor-kirmizi-bileklik.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Mor ve kırmızı inci boncuklar, uzatma zincirli bileklik.",
+  "k": "ELK0023MKBB",
+  "sold": false,
+  "del": "2026-12-15T17:14:03.462Z"
+ },
+ {
   "id": "yuzuk-pembe",
   "n": "Açık Pembe ve Koyu Pembe Yüzük",
   "c": "yuzuk",
