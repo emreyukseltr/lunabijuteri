@@ -47,6 +47,12 @@ textarea{min-height:80px;resize:vertical}
 .filter button{flex:0 0 auto;border:1px solid var(--line);background:#fff;border-radius:99px;padding:8px 12px;font-size:14px;font-weight:600}
 .filter button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
 [hidden]{display:none!important}
+.it.pick{grid-template-columns:28px 64px 1fr}
+.it .ck{width:24px;height:24px;margin:0;accent-color:var(--acc)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.bulk{position:sticky;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:6;display:flex;gap:8px;margin-top:12px;padding:10px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 6px 24px rgba(0,0,0,.08)}
+.bulk .btn{flex:1}
+.empty{background:#fff;border:1px dashed var(--line);border-radius:14px;padding:18px;text-align:center;color:var(--mut);font-size:14px}
 </style>
 </head>
 <body>
@@ -104,6 +110,17 @@ textarea{min-height:80px;resize:vertical}
       <p class="hint">Kaydettikten sonra ürün birkaç dakika içinde sitede görünür.</p>
     </form>
 
+    <h2>Ürünler (<span id="cnt">0</span>)</h2>
+    <div class="bar"><button class="btn sm sec" id="pickOn" type="button">Birden fazla ürün sil</button></div>
+    <div class="filter" id="flt"></div>
+    <div class="list" id="list" style="margin-top:12px"></div>
+    <div class="bulk" id="bulk" hidden><button class="btn sm sec" id="pickAll" type="button">Tümünü seç</button><button class="btn sm" id="pickDel" type="button" style="background:var(--bad)">Seçilenleri sil (0)</button><button class="btn sm sec" id="pickOff" type="button">Vazgeç</button></div>
+
+    <h2>Silinen ürünler (<span id="tcnt">0</span>)</h2>
+    <p class="hint" style="margin:-4px 0 10px">Sildiğiniz ürünler burada saklanır. Yanlışlıkla sildiyseniz "Geri getir" deyin; ürün fotoğrafıyla birlikte geri gelir.</p>
+    <div class="bar" id="tbar" hidden><button class="btn sm sec" id="tAll" type="button">Hepsini geri getir</button></div>
+    <div class="list" id="trash"></div>
+
     <h2>Havale / EFT bilgileri</h2>
     <form class="card" id="payF" novalidate>
       <label for="pA">Alıcı adı soyadı</label>
@@ -118,9 +135,6 @@ textarea{min-height:80px;resize:vertical}
       <p class="hint">Bu bilgiler sitedeki "Nasıl sipariş verilir?" bölümünde görünür. IBAN'ı silip kaydederseniz bölüm gizlenir.</p>
     </form>
 
-    <h2>Ürünler (<span id="cnt">0</span>)</h2>
-    <div class="filter" id="flt"></div>
-    <div class="list" id="list" style="margin-top:12px"></div>
   </section>
 </main>
 <div class="msg" id="msg" role="status" aria-live="polite"></div>
@@ -131,7 +145,7 @@ textarea{min-height:80px;resize:vertical}
   var CATS = [['kupe', 'Küpe'], ['bileklik', 'Bileklik'], ['halhal', 'Hal Hal'], ['yuzuk', 'Yüzük'], ['set', 'Set'], ['tesbih', 'Tesbih'], ['gozluk', 'Gözlük Askısı']];
   var CN = {}; CATS.forEach(function (c) { CN[c[0]] = c[1]; });
   var $ = function (s) { return document.querySelector(s); };
-  var KEY = '', P = [], SHA = '', edit = null, blob = null, flt = 'all', busy = false;
+  var KEY = '', P = [], SHA = '', edit = null, blob = null, flt = 'all', busy = false, T = [], TSHA = null, pick = null;
 
   function msg(t, kind, ms) { var m = $('#msg'); m.textContent = t; m.className = 'msg on ' + (kind || ''); clearTimeout(msg.t); msg.t = setTimeout(function () { m.className = 'msg'; }, ms || 3200); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -158,6 +172,45 @@ textarea{min-height:80px;resize:vertical}
     return load().then(function () { change(); return saveList(note); }).then(draw);
   }
 
+  /* Çöp kutusu: silinen ürünler trash.json'da saklanır, panelden geri getirilebilir */
+  function loadTrash() {
+    return gh('trash.json').then(function (j) { TSHA = j.sha; T = JSON.parse(unb64(j.content)); }, function (e) { if (/^404/.test(e.message)) { TSHA = null; T = []; } else throw e; }).then(drawTrash);
+  }
+  function trashCommit(note, change) {
+    return loadTrash().then(function () {
+      change(); if (T.length > 300) T = T.slice(0, 300);
+      var body = { message: 'Panel: ' + note, content: b64(JSON.stringify(T, null, 1) + '\n'), branch: BR }; if (TSHA) body.sha = TSHA;
+      return gh('trash.json', { method: 'PUT', body: body });
+    }).then(function (r) { TSHA = r.content.sha; drawTrash(); });
+  }
+  /* Silme: önce çöp kutusuna yaz, sonra listeden çıkar (yarıda kalırsa ürün kaybolmaz) */
+  function removeIds(ids, note) {
+    var gone = [];
+    return load().then(function () {
+      gone = P.filter(function (y) { return ids.indexOf(y.id) > -1; });
+      if (!gone.length) return;
+      var at = new Date().toISOString();
+      return trashCommit('çöpe: ' + note, function () { T = gone.map(function (g) { var o = JSON.parse(JSON.stringify(g)); o.del = at; return o; }).reverse().concat(T); })
+        .then(function () { return commit('silindi: ' + note, function () { P = P.filter(function (y) { return ids.indexOf(y.id) < 0; }); }); });
+    }).then(function () { return gone.length; });
+  }
+  function restore(idx) {
+    var back = [];
+    return loadTrash().then(function () {
+      back = idx.map(function (k) { return T[k]; }).filter(Boolean);
+      if (!back.length) return;
+      return commit('geri getirildi: ' + (back.length > 1 ? back.length + ' ürün' : back[0].n), function () {
+        back.slice().reverse().forEach(function (o) { var x = JSON.parse(JSON.stringify(o)); delete x.del; var nid = x.id, j = 2; while (P.some(function (y) { return y.id === nid; })) nid = x.id + '-' + j++; x.id = nid; P.push(x); });
+      }).then(function () { var set = back.slice(); return trashCommit('çöpten çıktı: ' + back.length + ' ürün', function () { T = T.filter(function (y) { return set.indexOf(y) < 0 && !set.some(function (b) { return b.id === y.id && b.del === y.del; }); }); }); });
+    }).then(function () { return back.length; });
+  }
+  function drawTrash() {
+    $('#tcnt').textContent = T.length; $('#tbar').hidden = T.length < 2;
+    $('#trash').innerHTML = T.map(function (x, i) {
+      return '<div class="it"><img src="img/' + esc(x.img) + '" alt="" loading="lazy"><div><h3>' + esc(x.n) + '</h3><p>' + (x.p || 0).toLocaleString('tr-TR') + ' TL · ' + esc(CN[x.c] || x.c) + '</p></div><div class="acts"><button class="btn sm sec" data-r="' + i + '">Geri getir</button></div></div>';
+    }).join('') || '<p class="empty">Silinen ürün yok.</p>';
+  }
+
   /* Fotoğrafı telefonda küçült: en uzun kenar 1400 px, JPEG */
   function shrink(file) {
     return new Promise(function (ok, no) {
@@ -175,12 +228,15 @@ textarea{min-height:80px;resize:vertical}
   function draw() {
     $('#cnt').textContent = P.length;
     $('#flt').innerHTML = [['all', 'Tümü']].concat(CATS).map(function (c) { return '<button type="button" data-f="' + c[0] + '" aria-pressed="' + (flt === c[0]) + '">' + c[1] + '</button>'; }).join('');
+    if (pick) { Object.keys(pick).forEach(function (id) { if (!P.some(function (y) { return y.id === id; })) delete pick[id]; }); $('#pickDel').textContent = 'Seçilenleri sil (' + Object.keys(pick).length + ')'; }
     $('#list').innerHTML = P.map(function (x, i) { return [x, i]; }).filter(function (a) { return flt === 'all' || a[0].c === flt; }).map(function (a) {
       var x = a[0], i = a[1];
+      if (pick) return '<label class="it pick' + (x.sold ? ' sold' : '') + '" style="margin:0;color:inherit;font-weight:400"><input type="checkbox" class="ck" data-k="' + esc(x.id) + '"' + (pick[x.id] ? ' checked' : '') + '><img src="img/' + esc(x.img) + '" alt="" loading="lazy"><div><h3>' + esc(x.n) + '</h3><p>' + (x.p || 0).toLocaleString('tr-TR') + ' TL · ' + esc(CN[x.c] || x.c) + '</p></div></label>';
       return '<div class="it' + (x.sold ? ' sold' : '') + '"><img src="img/' + esc(x.img) + '" alt="" loading="lazy"><div><h3>' + esc(x.n) + (x.sold ? '<span class="tag">Tükendi</span>' : '') + '</h3><p>' + (x.p || 0).toLocaleString('tr-TR') + ' TL · ' + esc(CN[x.c] || x.c) + (x.k ? ' · ' + esc(x.k) : '') + '</p></div>' +
         '<div class="acts"><button class="btn sm sec" data-e="' + i + '">Düzenle</button><button class="btn sm sec" data-s="' + i + '">' + (x.sold ? 'Satışa aç' : 'Tükendi yap') + '</button>' +
         (i > 0 ? '<button class="btn sm sec" data-u="' + i + '" aria-label="Yukarı taşı">↑</button>' : '') + '<button class="btn sm sec" data-x="' + i + '" style="color:var(--bad)">Sil</button></div></div>';
-    }).join('') || '<p class="hint">Bu kategoride ürün yok.</p>';
+    }).join('') || (P.length ? '<p class="empty">Bu kategoride ürün yok.</p>' : '<p class="empty">Henüz ürün yok. Yukarıdan yeni ürün ekleyebilir ya da aşağıdaki "Silinen ürünler" bölümünden geri getirebilirsiniz.</p>');
+    $('#pickOn').hidden = !!pick || !P.length; $('#bulk').hidden = !pick;
   }
 
   function resetForm() {
@@ -251,10 +307,35 @@ textarea{min-height:80px;resize:vertical}
       return; }
     if (b.hasAttribute('data-x')) { i = +b.getAttribute('data-x'); x = P[i];
       if (!confirm('"' + x.n + '" silinsin mi? Bu işlem geri alınamaz.')) return;
-      var did = x.id; busy = true;
-      commit('silindi: ' + x.n, function () { P = P.filter(function (y) { return y.id !== did; }); })
-        .then(function () { busy = false; msg('Ürün silindi.', 'ok'); }).catch(function (er) { busy = false; fail(er); });
+      var did = x.id; busy = true; msg('Siliniyor…');
+      removeIds([did], x.n)
+        .then(function () { busy = false; msg('Ürün silindi. Aşağıdaki "Silinen ürünler" bölümünden geri getirebilirsiniz.', 'ok', 4500); }).catch(function (er) { busy = false; fail(er); });
     }
+  });
+
+  /* Toplu silme */
+  $('#pickOn').addEventListener('click', function () { if (busy) return; pick = {}; draw(); });
+  $('#pickOff').addEventListener('click', function () { pick = null; draw(); });
+  $('#pickAll').addEventListener('click', function () { var all = P.filter(function (x) { return flt === 'all' || x.c === flt; }), on = all.some(function (x) { return !pick[x.id]; }); all.forEach(function (x) { if (on) pick[x.id] = 1; else delete pick[x.id]; }); draw(); });
+  $('#list').addEventListener('change', function (e) { var c = e.target.closest('.ck'); if (!c || !pick) return; var k = c.getAttribute('data-k'); if (c.checked) pick[k] = 1; else delete pick[k]; $('#pickDel').textContent = 'Seçilenleri sil (' + Object.keys(pick).length + ')'; });
+  $('#pickDel').addEventListener('click', function () {
+    if (busy || !pick) return; var ids = Object.keys(pick);
+    if (!ids.length) return msg('Silmek istediğiniz ürünleri işaretleyin.', 'bad');
+    if (!confirm(ids.length + ' ürün silinsin mi? Silinen ürünler aşağıdaki "Silinen ürünler" bölümünde saklanır.')) return;
+    busy = true; $('#pickDel').disabled = true; msg('Siliniyor…', '', 20000);
+    removeIds(ids, ids.length + ' ürün').then(function (n) { busy = false; $('#pickDel').disabled = false; pick = null; draw(); msg(n + ' ürün silindi. Birkaç dakika içinde siteden kalkar.', 'ok', 4500); })
+      .catch(function (er) { busy = false; $('#pickDel').disabled = false; fail(er); });
+  });
+  /* Geri getirme */
+  $('#trash').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-r]'); if (!b || busy) return;
+    busy = true; b.disabled = true; msg('Geri getiriliyor…', '', 20000);
+    restore([+b.getAttribute('data-r')]).then(function () { busy = false; msg('Ürün geri geldi. Birkaç dakika içinde sitede görünür.', 'ok', 4500); }).catch(function (er) { busy = false; fail(er); });
+  });
+  $('#tAll').addEventListener('click', function () {
+    if (busy || !T.length || !confirm(T.length + ' ürünün hepsi geri getirilsin mi?')) return;
+    busy = true; msg('Geri getiriliyor…', '', 20000);
+    restore(T.map(function (x, i) { return i; })).then(function (n) { busy = false; msg(n + ' ürün geri geldi. Birkaç dakika içinde sitede görünür.', 'ok', 4500); }).catch(function (er) { busy = false; fail(er); });
   });
 
   /* Havale / EFT bilgileri: settings.json */
@@ -302,7 +383,7 @@ textarea{min-height:80px;resize:vertical}
   function start() {
     $('#login').hidden = true; $('#app').hidden = false; $('#out').hidden = false; resetForm();
     msg('Ürünler yükleniyor…');
-    load().then(loadSet).then(function () { msg('Hazır.', 'ok', 1500); }).catch(function (e) {
+    load().then(loadTrash).then(loadSet).then(function () { msg('Hazır.', 'ok', 1500); }).catch(function (e) {
       if (e && e.message === 'auth') { try { localStorage.removeItem('luna-panel-key'); } catch (x) {} KEY = ''; showLogin(); msg('Giriş süresi dolmuş. Şifrenizle tekrar girin; olmazsa EY Studios ile iletişime geçin.', 'bad', 6000); }
       else msg('Ürünler yüklenemedi. İnternet bağlantınızı kontrol edin.', 'bad', 5000);
     });

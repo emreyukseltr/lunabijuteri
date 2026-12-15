@@ -144,6 +144,7 @@ img,svg{display:block;max-width:100%}
 .sec h2{font-size:clamp(34px,8vw,52px)}
 .sec h2 em{font-style:italic;color:var(--berry)}
 .sub{color:var(--mute);font-size:14px}
+.empty-list{grid-column:1/-1;padding:28px 16px;text-align:center;color:var(--mute);font-size:15px;line-height:1.5}
 .chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 calc(var(--pad)*-1) 18px;padding:2px var(--pad) 4px}
 .chips::-webkit-scrollbar{display:none}
 .chip{flex:none;height:40px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:var(--paper);font-weight:600;font-size:14px;white-space:nowrap}
@@ -716,9 +717,12 @@ html.soon .has-bar .demo-back{transform:none}
         '<button class="pic" type="button" data-open="' + x.id + '" style="background:' + x.tint + '" aria-label="' + esc(x.n) + ' detayını aç">' + pic(x, x.m[0], 'E') + '</button>' +
         '<button class="plus" type="button" data-add="' + x.id + '"' + (x.sold ? ' disabled' : '') + ' aria-label="' + esc(x.n) + ' sepete ekle">' + PLUS + '</button></div>' +
         '<div class="meta"><h3>' + esc(x.n) + (x.nm ? '' : '<span class="mat" role="img" aria-label="' + x.m.map(function (m) { return MET[m].n; }).join(', ') + '">' + x.m.map(function (m) { var c = MET[m].c; return '<i style="background:linear-gradient(135deg,' + c[0] + ',' + c[2] + ')"></i>'; }).join('') + '</span>') + '</h3><span class="price">' + (SOON ? '' : tl(x.p)) + '</span></div></article>';
-    }).join('');
+    }).join('') || '<p class="empty-list">' + (P.length ? 'Bu kategoride şu an ürün yok. Diğer kategorilere göz atabilirsiniz.' : 'Yeni ürünlerimiz çok yakında burada. Instagram hesabımızdan takip edebilirsiniz.') + '</p>';
   }
-  render();
+  /* Ürünleri products.json gelince göster; gelmezse 3,5 sn sonra yedek liste */
+  var shown = false;
+  function first() { if (shown) return; shown = true; render(); }
+  setTimeout(first, 3500);
   $('#heroV').innerHTML = '<img src="' + IMG + 'damla-kupe-fusya-mint.jpg" alt="" decoding="async">';
 
   /* ---------- Sepet ---------- */
@@ -880,13 +884,12 @@ html.soon .has-bar .demo-back{transform:none}
 
   /* Panelden yönetilen ürün listesi: products.json gelirse onu kullan; gelmezse yukarıdaki liste kalır */
   if (window.fetch) fetch('products.json?v=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (list) {
-    if (!Array.isArray(list)) return;
+    if (!Array.isArray(list)) return first();
     list = list.filter(function (x) { return x && x.id && x.n && x.c && typeof x.p === 'number'; });
-    if (!list.length) return;
-    P = list; byId = {};
+    shown = true; P = list; byId = {};
     P.forEach(function (x, i) { if (!x.m || !x.m.length || !MET[x.m[0]]) x.m = ['silver']; if (x.nm === undefined) x.nm = 1; if (!x.d) x.d = ''; x.tint = TINTS[i % TINTS.length]; byId[x.id] = x; });
     cart = cart.filter(function (i) { return byId[i.id] && !byId[i.id].sold; }); save(); upd(); render();
-  }).catch(function () {});
+  }).catch(first);
 
   /* Uygulama olarak yükleme (PWA) */
   var dp = null, ua = navigator.userAgent, IOS = /iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
