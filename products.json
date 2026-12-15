@@ -332,19 +332,5 @@
   "d": "Turuncu ve yeşil boncuklardan damla küpe, altın renk kancalı. Fiyat çift içindir.",
   "k": "ELK0033TYK",
   "sold": false
- },
- {
-  "id": "pembe-inci",
-  "n": "Pembe İnci Halka Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "pembe-inci-halka-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Pembe inci boncuklardan büyük halka küpe, gümüş renk kancalı. Fiyat çift içindir.",
-  "sold": false,
-  "k": "ELK0038PHK"
  }
 ]
