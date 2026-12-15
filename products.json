@@ -359,19 +359,5 @@
   ],
   "d": "Fuşya ve gri inci boncuklardan büyük halka küpe, altın renk kancalı. Fiyat çift içindir.",
   "sold": false
- },
- {
-  "id": "mor-kirmizi",
-  "n": "Mor ve Kırmızı Boncuklu Bileklik",
-  "c": "bileklik",
-  "p": 250,
-  "img": "mor-kirmizi-bileklik.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Mor ve kırmızı inci boncuklar, uzatma zincirli bileklik.",
-  "k": "ELK0023MKBB",
-  "sold": false
  }
 ]
