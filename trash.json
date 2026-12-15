@@ -1,5 +1,20 @@
 [
  {
+  "id": "turuncu-kelebek",
+  "n": "Turuncu Boncuklu Kelebek Hal Hal",
+  "c": "halhal",
+  "p": 250,
+  "img": "turuncu-kelebek-halhal.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Turuncu boncuklar ve ortasında altın renk kelebek. Uzatma zincirli hal hal.",
+  "k": "ELK0020TBKHH",
+  "sold": false,
+  "del": "2026-12-15T16:54:04.783Z"
+ },
+ {
   "id": "pembe-inci",
   "n": "Pembe İnci Halka Küpe",
   "c": "kupe",
