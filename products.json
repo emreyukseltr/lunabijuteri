@@ -114,6 +114,20 @@
   "sold": false
  },
  {
+  "id": "mor-kristal-ve-inci-gozluk-askisi",
+  "n": "Mor Kristal ve İnci Gözlük Askısı",
+  "c": "gozluk",
+  "p": 250,
+  "img": "mor-kristal-ve-inci-gozluk-askisi-mxom1o26.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK0042MKİGA",
+  "sold": false
+ },
+ {
   "id": "mor-pembe-set",
   "n": "Mor ve Pembe Dönmeli Bileklik Küpe ve Kolye Seti",
   "c": "set",
@@ -126,20 +140,6 @@
   "d": "Mor ve pembe inci boncuklu kolye, bileklik ve küpeden oluşan set. Kolye ve bileklik uzatma zincirli. Parçalar birlikte fiyatlandırılmıştır.",
   "k": "ELK0015MPDBKKS",
   "b": "Set",
-  "sold": false
- },
- {
-  "id": "mor-kristal-ve-inci-gozluk-askisi",
-  "n": "Mor Kristal ve İnci Gözlük Askısı",
-  "c": "gozluk",
-  "p": 250,
-  "img": "mor-kristal-ve-inci-gozluk-askisi-mxom1o26.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "",
-  "k": "ELK0042MKİGA",
   "sold": false
  },
  {
