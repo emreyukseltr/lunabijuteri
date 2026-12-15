@@ -1,5 +1,19 @@
 [
  {
+  "id": "sari-yesil",
+  "n": "Sarı Yeşil Halka Küpe",
+  "c": "kupe",
+  "p": 250,
+  "img": "sari-yesil-halka-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Sarı ve koyu yeşil boncuklardan halka küpe, altın renk kancalı. Fiyat çift içindir.",
+  "sold": false,
+  "del": "2026-12-15T17:01:27.133Z"
+ },
+ {
   "id": "inci-set",
   "n": "İnci Kolye Seti",
   "c": "set",
