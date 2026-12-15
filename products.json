@@ -222,19 +222,5 @@
   "d": "Koyu yeşil ve kırmızı boncuklardan halka küpe, altın renk kancalı. Fiyat çift içindir.",
   "k": "ELK0010YPHK",
   "sold": false
- },
- {
-  "id": "mor-pembe",
-  "n": "Şeffaf Mor ve Pembe Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "seffaf-mor-pembe-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Şeffaf mor ve pembe boncuklardan halka küpe, gümüş renk kancalı. Fiyat çift içindir.",
-  "k": "ELK0011ŞMPK",
-  "sold": false
  }
 ]
