@@ -138,19 +138,5 @@
   "d": "Turkuaz boncuklar ve ortasında kelebek detay. Uzatma zincirli hal hal.",
   "k": "ELK0017TKDHH",
   "sold": false
- },
- {
-  "id": "kirmizi-beyaz",
-  "n": "Kırmızı ve Beyaz Boncuklu Hal Hal",
-  "c": "halhal",
-  "p": 250,
-  "img": "kirmizi-beyaz-halhal.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Kırmızı ve beyaz boncuklar sırayla dizili, uzatma zincirli hal hal.",
-  "k": "ELK0016KBBHH",
-  "sold": false
  }
 ]
