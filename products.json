@@ -56,20 +56,6 @@
   "sold": false
  },
  {
-  "id": "tesbih",
-  "n": "Kadın 33'lük Tesbih",
-  "c": "tesbih",
-  "p": 250,
-  "img": "kadin-33luk-tesbih.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Kırmızı inci boncuklar ve gümüş renk ara başlıklarla 33'lük tesbih.",
-  "k": "ELK001KT",
-  "sold": false
- },
- {
   "id": "pembe-inci-ve-pembe-boncuklu-gozluk-aski",
   "n": "Pembe İnci ve Pembe Boncuklu Gözlük Askısı",
   "c": "gozluk",
@@ -81,6 +67,20 @@
   ],
   "d": "",
   "k": "ELK0044PİPBGA",
+  "sold": false
+ },
+ {
+  "id": "tesbih",
+  "n": "Kadın 33'lük Tesbih",
+  "c": "tesbih",
+  "p": 250,
+  "img": "kadin-33luk-tesbih.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Kırmızı inci boncuklar ve gümüş renk ara başlıklarla 33'lük tesbih.",
+  "k": "ELK001KT",
   "sold": false
  },
  {
