@@ -407,20 +407,6 @@
   "sold": false
  },
  {
-  "id": "erkek",
-  "n": "Yetişkin Erkek Bileklik",
-  "c": "bileklik",
-  "p": 250,
-  "img": "lacivert-gri-bileklik.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Lacivert ve gri inci boncuklar, uzatma zincirli bileklik.",
-  "k": "ELK0021YEB",
-  "sold": false
- },
- {
   "id": "yuzuk-pembe",
   "n": "Açık Pembe ve Koyu Pembe Yüzük",
   "c": "yuzuk",
