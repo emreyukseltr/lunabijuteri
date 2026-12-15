@@ -325,6 +325,19 @@
   "sold": false
  },
  {
+  "id": "sari-yesil",
+  "n": "Sarı Yeşil Halka Küpe",
+  "c": "kupe",
+  "p": 250,
+  "img": "sari-yesil-halka-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Sarı ve koyu yeşil boncuklardan halka küpe, altın renk kancalı. Fiyat çift içindir.",
+  "sold": false
+ },
+ {
   "id": "damla-kupe",
   "n": "Fuşya ve Mint Küpe",
   "c": "kupe",
@@ -336,19 +349,6 @@
   ],
   "d": "Fuşya ve mint boncuklardan damla küpe, altın renk kancalı. Fiyat çift içindir.",
   "k": "ELK0030FMK",
-  "sold": false
- },
- {
-  "id": "sari-yesil",
-  "n": "Sarı Yeşil Halka Küpe",
-  "c": "kupe",
-  "p": 250,
-  "img": "sari-yesil-halka-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Sarı ve koyu yeşil boncuklardan halka küpe, altın renk kancalı. Fiyat çift içindir.",
   "sold": false
  },
  {
