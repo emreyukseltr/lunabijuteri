@@ -1,5 +1,20 @@
 [
  {
+  "id": "pembe-ve-mavi-bileklik",
+  "n": "Pembe ve Mavi Bileklik",
+  "c": "bileklik",
+  "p": 250,
+  "img": "pembe-ve-mavi-bileklik-mxom6bla.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK0045PMB",
+  "sold": false,
+  "del": "2026-12-15T16:50:16.913Z"
+ },
+ {
   "id": "pembe-inci-ve-pembe-boncuklu-gozluk-aski",
   "n": "Pembe İnci ve Pembe Boncuklu Gözlük Askısı",
   "c": "gozluk",
