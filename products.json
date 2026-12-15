@@ -451,22 +451,6 @@
   "sold": false
  },
  {
-  "id": "papatya",
-  "n": "Papatyalı Hal Hal",
-  "c": "halhal",
-  "p": 250,
-  "img": "papatyali-inci-bileklik-halhal.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "İnci ve altın renk boncuklar, ortasında küçük papatya. Uzatma zincirli; ayak bileğinde ya da bilekte kullanabilirsiniz.",
-  "k": "ELK0033PHH",
-  "b": "Çok sevilen",
-  "hot": 1,
-  "sold": false
- },
- {
   "id": "fusya-gri",
   "n": "Fuşya Gri İnci Halka Küpe",
   "c": "kupe",
