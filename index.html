@@ -187,6 +187,16 @@ img,svg{display:block;max-width:100%}
 .info h3{font-size:24px;margin-bottom:6px}
 .info p{color:var(--ink2);font-size:14px}
 @media (min-width:860px){.info{grid-template-columns:repeat(3,1fr);gap:18px}}
+.pay{margin-top:12px;padding:20px;border-radius:var(--r);background:var(--paper);border:1px solid var(--line)}
+.pay h3{font-size:24px;margin-bottom:4px}
+.pay>p{color:var(--ink2);font-size:14px}
+.pay dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:14px 0 0;font-size:14px}
+.pay dt{color:var(--mute)}
+.pay dd{margin:0;font-weight:600;min-width:0}
+.pay .ib{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px;padding:12px 14px;border-radius:12px;background:var(--sand)}
+.pay .ib code{flex:1 1 220px;font:600 15px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.02em;word-break:normal;overflow-wrap:normal}
+.pay .ib .btn{min-height:40px;padding:0 16px;font-size:14px}
+.pay .pn{margin-top:10px;color:var(--mute);font-size:13px}
 
 .pati{display:flex;gap:16px;align-items:center;margin-top:14px;padding:20px;border-radius:var(--r);background:var(--blush)}
 .pati svg{flex:none;width:44px;height:44px;color:var(--berry)}
@@ -382,6 +392,13 @@ html.soon .has-bar .demo-back{transform:none}
       <div><h3>Kargo</h3><p>750 TL ve üzeri siparişlerde kargo bizden. Siparişler 1-2 iş günü içinde kargoda.</p></div>
       <div><h3>Takı bakımı</h3><p>Parfüm ve kremden sonra takın, kuru bir bezle silin, kutusunda saklayın. Işıltısı uzun süre kalır.</p></div>
       <div><h3>Değişim</h3><p>Kullanılmamış ürünlerde 14 gün içinde değişim yapılır. Küpelerde hijyen nedeniyle değişim yoktur.</p></div>
+    </div>
+    <div class="pay" id="pay" hidden>
+      <h3>Havale / EFT</h3>
+      <p>Siparişiniz onaylandıktan sonra ödemeyi aşağıdaki hesaba yapıp dekontu WhatsApp'tan iletebilirsiniz.</p>
+      <dl><dt>Alıcı</dt><dd id="payA"></dd><dt>Banka</dt><dd id="payB"></dd></dl>
+      <div class="ib"><code id="payI"></code><button class="btn" type="button" id="payC">IBAN'ı kopyala</button></div>
+      <p class="pn" id="payN" hidden></p>
     </div>
   </div>
 </section>
@@ -839,6 +856,25 @@ html.soon .has-bar .demo-back{transform:none}
     var o = e.target.closest('[data-open]'), a = e.target.closest('[data-add]');
     if (o) openDetail(o.getAttribute('data-open'));
     else if (a) { var x = byId[a.getAttribute('data-add')]; if (x.letter) openDetail(x.id); else add(x.id, x.m[0], '', 1); }
+  });
+
+  /* Havale / EFT bilgisi: panelden düzenlenen settings.json; gelmezse aşağıdaki yedek */
+  var PAY = { alici: 'Melih MUTLU', banka: 'QNB', iban: 'TR600011100000000163418626', not: '' };
+  function drawPay(o) {
+    var ib = String(o && o.iban || '').replace(/\s+/g, '').toUpperCase();
+    if (!/^TR\d{24}$/.test(ib)) { $('#pay').hidden = true; return; }
+    $('#payA').textContent = o.alici || ''; $('#payB').textContent = o.banka || '';
+    $('#payI').textContent = ib.replace(/(.{4})/g, '$1 ').trim(); $('#payI').setAttribute('data-raw', ib);
+    $('#payN').textContent = o.not || ''; $('#payN').hidden = !o.not; $('#pay').hidden = false;
+  }
+  drawPay(PAY);
+  if (window.fetch) fetch('settings.json?v=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { if (j && j.odeme) drawPay(j.odeme); }).catch(function () {});
+  $('#payC').addEventListener('click', function () {
+    var t = $('#payI').getAttribute('data-raw') || '';
+    var done = function () { toast('IBAN kopyalandı'); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(done, function () { fallback(); });
+    else fallback();
+    function fallback() { var a = document.createElement('textarea'); a.value = t; a.setAttribute('readonly', ''); a.style.position = 'fixed'; a.style.opacity = '0'; document.body.appendChild(a); a.select(); try { document.execCommand('copy'); done(); } catch (e) { toast(t); } a.remove(); }
   });
 
   /* Panelden yönetilen ürün listesi: products.json gelirse onu kullan; gelmezse yukarıdaki liste kalır */

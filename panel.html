@@ -89,6 +89,20 @@ textarea{min-height:80px;resize:vertical}
       <p class="hint">Kaydettikten sonra ürün birkaç dakika içinde sitede görünür.</p>
     </form>
 
+    <h2>Havale / EFT bilgileri</h2>
+    <form class="card" id="payF" novalidate>
+      <label for="pA">Alıcı adı soyadı</label>
+      <input id="pA" maxlength="60" autocomplete="off" placeholder="Hesap sahibinin adı soyadı">
+      <label for="pB">Banka</label>
+      <input id="pB" maxlength="40" autocomplete="off" placeholder="Örn. QNB">
+      <label for="pI">IBAN</label>
+      <input id="pI" maxlength="40" autocomplete="off" inputmode="text" autocapitalize="characters" placeholder="TR00 0000 0000 0000 0000 0000 00">
+      <label for="pN">Ek not (isteğe bağlı)</label>
+      <textarea id="pN" maxlength="200" placeholder="Sitede IBAN'ın altında küçük yazıyla görünür."></textarea>
+      <button class="btn" id="paySave" type="submit" style="width:100%;margin-top:14px">Ödeme bilgilerini kaydet</button>
+      <p class="hint">Bu bilgiler sitedeki "Nasıl sipariş verilir?" bölümünde görünür. IBAN'ı silip kaydederseniz bölüm gizlenir.</p>
+    </form>
+
     <h2>Ürünler (<span id="cnt">0</span>)</h2>
     <div class="filter" id="flt"></div>
     <div class="list" id="list" style="margin-top:12px"></div>
@@ -228,10 +242,31 @@ textarea{min-height:80px;resize:vertical}
     }
   });
 
+  /* Havale / EFT bilgileri: settings.json */
+  var SET = {}, SSHA = '';
+  function ibanOk(ib) { if (!/^TR\d{24}$/.test(ib)) return false; var r = ib.slice(4) + ib.slice(0, 4), n = '', m = 0, i; for (i = 0; i < r.length; i++) n += isNaN(r[i]) ? (r.charCodeAt(i) - 55) : r[i]; for (i = 0; i < n.length; i++) m = (m * 10 + +n[i]) % 97; return m === 1; }
+  function loadSet() {
+    return gh('settings.json').then(function (j) { SSHA = j.sha; SET = JSON.parse(unb64(j.content)) || {}; }, function (e) { if (e && e.message === 'auth') throw e; SSHA = ''; SET = {}; })
+      .then(function () { var o = SET.odeme || {}; $('#pA').value = o.alici || ''; $('#pB').value = o.banka || ''; $('#pI').value = String(o.iban || '').replace(/(.{4})/g, '$1 ').trim(); $('#pN').value = o.not || ''; });
+  }
+  $('#payF').addEventListener('submit', function (e) {
+    e.preventDefault(); if (busy) return;
+    var ib = $('#pI').value.replace(/\s+/g, '').toUpperCase(), a = $('#pA').value.trim(), bk = $('#pB').value.trim(), nt = $('#pN').value.trim();
+    if (ib && !ibanOk(ib)) return msg('IBAN hatalı görünüyor. TR ile başlayan 26 karakteri kontrol edin.', 'bad', 5000);
+    if (ib && !a) return msg('Alıcı adını yazın.', 'bad');
+    busy = true; $('#paySave').disabled = true; $('#paySave').textContent = 'Kaydediliyor…';
+    var done = function (ok, er) { busy = false; $('#paySave').disabled = false; $('#paySave').textContent = 'Ödeme bilgilerini kaydet'; if (ok) msg(ib ? 'Ödeme bilgileri kaydedildi. Birkaç dakika içinde sitede görünür.' : 'IBAN kaldırıldı; bölüm sitede gizlenecek.', 'ok', 4500); else fail(er); };
+    loadSet().then(function () {
+      SET.odeme = { alici: a, banka: bk, iban: ib, not: nt };
+      var body = { message: 'Panel: ödeme bilgileri', content: b64(JSON.stringify(SET, null, 1) + '\n'), branch: BR }; if (SSHA) body.sha = SSHA;
+      return gh('settings.json', { method: 'PUT', body: body });
+    }).then(function (r) { SSHA = r.content.sha; return loadSet(); }).then(function () { done(true); }, function (er) { done(false, er); });
+  });
+
   function start() {
     $('#login').hidden = true; $('#app').hidden = false; $('#out').hidden = false; resetForm();
     msg('Ürünler yükleniyor…');
-    load().then(function () { msg('Hazır.', 'ok', 1500); }).catch(function (e) {
+    load().then(loadSet).then(function () { msg('Hazır.', 'ok', 1500); }).catch(function (e) {
       if (e && e.message === 'auth') { try { localStorage.removeItem('luna-panel-key'); } catch (x) {} KEY = ''; showLogin(); msg('Panel anahtarı geçersiz.', 'bad', 5000); }
       else msg('Ürünler yüklenemedi. İnternet bağlantınızı kontrol edin.', 'bad', 5000);
     });
