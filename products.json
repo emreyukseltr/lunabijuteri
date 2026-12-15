@@ -409,20 +409,6 @@
   "sold": false
  },
  {
-  "id": "yuzuk-kirmizi",
-  "n": "Kırmızı ve Açık Pembe Yüzük",
-  "c": "yuzuk",
-  "p": 150,
-  "img": "kirmizi-acik-pembe-yuzuk.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Kırmızı ve açık pembe inci boncuklardan esnek yüzük.",
-  "k": "ELK0030KAPY",
-  "sold": false
- },
- {
   "id": "fusya-gri",
   "n": "Fuşya Gri İnci Halka Küpe",
   "c": "kupe",
@@ -435,6 +421,20 @@
   "d": "Fuşya ve gri inci boncuklardan büyük halka küpe, altın renk kancalı. Fiyat çift içindir.",
   "sold": false,
   "k": "ELK0033FGİHK"
+ },
+ {
+  "id": "yuzuk-kirmizi",
+  "n": "Kırmızı ve Açık Pembe Yüzük",
+  "c": "yuzuk",
+  "p": 150,
+  "img": "kirmizi-acik-pembe-yuzuk.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Kırmızı ve açık pembe inci boncuklardan esnek yüzük.",
+  "k": "ELK0030KAPY",
+  "sold": false
  },
  {
   "id": "yuzuk-gri",
