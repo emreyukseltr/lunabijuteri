@@ -1,5 +1,21 @@
 [
  {
+  "id": "inci-set",
+  "n": "İnci Kolye Seti",
+  "c": "set",
+  "p": 650,
+  "img": "inci-kolye-seti.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "İnci boncuklu kolye, küpe ve yüzükten oluşan takı seti. Kolye uzatma zincirli, gümüş renk. Parçalar birlikte fiyatlandırılmıştır.",
+  "k": "ELK004İKS",
+  "b": "Set",
+  "sold": false,
+  "del": "2026-12-15T17:01:18.069Z"
+ },
+ {
   "id": "yuzuk-gri",
   "n": "Gri ve Kırmızı Boncuklu Yüzük",
   "c": "yuzuk",
