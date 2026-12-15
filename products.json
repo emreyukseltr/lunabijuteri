@@ -491,6 +491,20 @@
   "sold": false
  },
  {
+  "id": "pembe-kupe-kolye-ve-bileklik-seti",
+  "n": "Pembe Küpe Kolye ve Bileklik Seti",
+  "c": "set",
+  "p": 650,
+  "img": "pembe-kupe-kolye-ve-bileklik-seti-mxolg8us.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK0039PKKBS",
+  "sold": false
+ },
+ {
   "id": "inci-set",
   "n": "İnci Kolye Seti",
   "c": "set",
@@ -503,20 +517,6 @@
   "d": "İnci boncuklu kolye, küpe ve yüzükten oluşan takı seti. Kolye uzatma zincirli, gümüş renk. Parçalar birlikte fiyatlandırılmıştır.",
   "k": "ELK004İKS",
   "b": "Set",
-  "sold": false
- },
- {
-  "id": "pembe-kupe-kolye-ve-bileklik-seti",
-  "n": "Pembe Küpe Kolye ve Bileklik Seti",
-  "c": "set",
-  "p": 650,
-  "img": "pembe-kupe-kolye-ve-bileklik-seti-mxolg8us.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "",
-  "k": "ELK0039PKKBS",
   "sold": false
  },
  {
