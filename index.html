@@ -863,7 +863,8 @@ html.soon .has-bar .demo-back{transform:none}
   function drawPay(o) {
     var ib = String(o && o.iban || '').replace(/\s+/g, '').toUpperCase();
     if (!/^TR\d{24}$/.test(ib)) { $('#pay').hidden = true; return; }
-    $('#payA').textContent = o.alici || ''; $('#payB').textContent = o.banka || '';
+    var BK = {'00010':'Ziraat Bankası','00012':'Halkbank','00015':'VakıfBank','00032':'TEB','00046':'Akbank','00059':'Şekerbank','00062':'Garanti BBVA','00064':'İş Bankası','00067':'Yapı Kredi','00099':'ING','00103':'Fibabanka','00111':'QNB','00123':'HSBC','00134':'DenizBank','00146':'Odeabank','00203':'Albaraka Türk','00205':'Kuveyt Türk','00206':'Türkiye Finans','00209':'Ziraat Katılım','00210':'Vakıf Katılım'};
+    $('#payA').textContent = o.alici || ''; $('#payB').textContent = o.banka || BK[ib.slice(4, 9)] || ''; $('#payB').previousElementSibling.hidden = $('#payB').hidden = !$('#payB').textContent;
     $('#payI').textContent = ib.replace(/(.{4})/g, '$1 ').trim(); $('#payI').setAttribute('data-raw', ib);
     $('#payN').textContent = o.not || ''; $('#payN').hidden = !o.not; $('#pay').hidden = false;
   }

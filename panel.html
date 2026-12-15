@@ -94,7 +94,7 @@ textarea{min-height:80px;resize:vertical}
       <label for="pA">Alıcı adı soyadı</label>
       <input id="pA" maxlength="60" autocomplete="off" placeholder="Hesap sahibinin adı soyadı">
       <label for="pB">Banka</label>
-      <input id="pB" maxlength="40" autocomplete="off" placeholder="Örn. QNB">
+      <input id="pB" maxlength="40" autocomplete="off" placeholder="IBAN yazınca kendiliğinden dolar">
       <label for="pI">IBAN</label>
       <input id="pI" maxlength="40" autocomplete="off" inputmode="text" autocapitalize="characters" placeholder="TR00 0000 0000 0000 0000 0000 00">
       <label for="pN">Ek not (isteğe bağlı)</label>
@@ -244,6 +244,8 @@ textarea{min-height:80px;resize:vertical}
 
   /* Havale / EFT bilgileri: settings.json */
   var SET = {}, SSHA = '';
+  var BANKS = {'00010':'Ziraat Bankası','00012':'Halkbank','00015':'VakıfBank','00032':'TEB','00046':'Akbank','00059':'Şekerbank','00062':'Garanti BBVA','00064':'İş Bankası','00067':'Yapı Kredi','00099':'ING','00103':'Fibabanka','00111':'QNB','00123':'HSBC','00134':'DenizBank','00146':'Odeabank','00203':'Albaraka Türk','00205':'Kuveyt Türk','00206':'Türkiye Finans','00209':'Ziraat Katılım','00210':'Vakıf Katılım'}, autoB = '';
+  $('#pI').addEventListener('input', function () { var ib = this.value.replace(/\s+/g, '').toUpperCase(), nm = /^TR\d{7}/.test(ib) ? BANKS[ib.slice(4, 9)] : ''; var cur = $('#pB').value.trim(); if (nm && (!cur || cur === autoB)) { $('#pB').value = nm; autoB = nm; } });
   function ibanOk(ib) { if (!/^TR\d{24}$/.test(ib)) return false; var r = ib.slice(4) + ib.slice(0, 4), n = '', m = 0, i; for (i = 0; i < r.length; i++) n += isNaN(r[i]) ? (r.charCodeAt(i) - 55) : r[i]; for (i = 0; i < n.length; i++) m = (m * 10 + +n[i]) % 97; return m === 1; }
   function loadSet() {
     return gh('settings.json').then(function (j) { SSHA = j.sha; SET = JSON.parse(unb64(j.content)) || {}; }, function (e) { if (e && e.message === 'auth') throw e; SSHA = ''; SET = {}; })
