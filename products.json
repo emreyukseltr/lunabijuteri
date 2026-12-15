@@ -338,20 +338,6 @@
   "sold": false
  },
  {
-  "id": "yuzuk-gri",
-  "n": "Gri ve Kırmızı Boncuklu Yüzük",
-  "c": "yuzuk",
-  "p": 150,
-  "img": "gri-kirmizi-yuzuk.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Gri ve kırmızı inci boncuklardan esnek yüzük.",
-  "k": "ELK0027GKBY",
-  "sold": false
- },
- {
   "id": "inci-set",
   "n": "İnci Kolye Seti",
   "c": "set",
