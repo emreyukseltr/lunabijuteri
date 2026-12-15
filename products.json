@@ -194,19 +194,5 @@
   "d": "İnci ve açık mavi boncuklardan halka küpe, gümüş renk kancalı. Fiyat çift içindir.",
   "k": "ELK006İAMHK",
   "sold": false
- },
- {
-  "id": "yesil-beyaz-uzun",
-  "n": "Yeşil Beyaz Uzun Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "yesil-beyaz-uzun-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Fıstık yeşili boncuklar ve beyaz ara pullardan uzun sallantılı küpe, gümüş renk kancalı. Fiyat çift içindir.",
-  "k": "ELK008YBUK",
-  "sold": false
  }
 ]
