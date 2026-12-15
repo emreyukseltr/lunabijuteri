@@ -393,5 +393,19 @@
   "d": "",
   "k": "ELK0028PKKBS",
   "sold": false
+ },
+ {
+  "id": "yuzuk-lacivert",
+  "n": "Gri ve Lacivert Yüzük",
+  "c": "yuzuk",
+  "p": 150,
+  "img": "gri-lacivert-yuzuk.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Gri ve lacivert inci boncuklardan esnek yüzük.",
+  "k": "ELK0025GLY",
+  "sold": false
  }
 ]
