@@ -14,20 +14,6 @@
   "sold": false
  },
  {
-  "id": "mor-pembe",
-  "n": "Şeffaf Mor ve Pembe Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "seffaf-mor-pembe-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Şeffaf mor ve pembe boncuklardan halka küpe, gümüş renk kancalı. Fiyat çift içindir.",
-  "k": "ELK0011ŞMPK",
-  "sold": false
- },
- {
   "id": "mor-beyaz",
   "n": "Şeffaf Mor ve Beyaz Küpe",
   "c": "kupe",
