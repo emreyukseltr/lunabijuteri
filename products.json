@@ -435,20 +435,6 @@
   "sold": false
  },
  {
-  "id": "yuzuk-gri",
-  "n": "Gri ve Kırmızı Boncuklu Yüzük",
-  "c": "yuzuk",
-  "p": 150,
-  "img": "gri-kirmizi-yuzuk.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Gri ve kırmızı inci boncuklardan esnek yüzük.",
-  "k": "ELK0027GKBY",
-  "sold": false
- },
- {
   "id": "pembe-kupe-kolye-ve-bileklik-seti",
   "n": "Pembe Küpe Kolye ve Bileklik Seti",
   "c": "set",
