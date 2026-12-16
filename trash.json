@@ -1,5 +1,20 @@
 [
  {
+  "id": "inci-mavi",
+  "n": "İnci ve Açık Mavi Halka Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "inci-acik-mavi-halka-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "İnci ve açık mavi boncuklardan halka küpe, gümüş renk kancalı. Fiyat çift içindir.",
+  "k": "ELK0012İAMHK",
+  "sold": false,
+  "del": "2026-12-16T18:36:59.029Z"
+ },
+ {
   "id": "kalpli",
   "n": "Kalpli Altın Görünümlü Küpe",
   "c": "kupe",
