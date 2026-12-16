@@ -1,5 +1,20 @@
 [
  {
+  "id": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-2",
+  "n": "Mavi Boncuklu ve İncili Küpe ve Bileklik Seti",
+  "c": "set",
+  "p": 600,
+  "img": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-mxomaesa.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK0026MBİKBS",
+  "sold": false,
+  "del": "2026-12-16T18:38:09.191Z"
+ },
+ {
   "id": "inci-set",
   "n": "İnci Kolye Seti",
   "c": "set",
