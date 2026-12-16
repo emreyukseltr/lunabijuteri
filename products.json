@@ -351,20 +351,6 @@
   "sold": false
  },
  {
-  "id": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-2",
-  "n": "Mavi Boncuklu ve İncili Küpe ve Bileklik Seti",
-  "c": "set",
-  "p": 600,
-  "img": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-mxomaesa.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "",
-  "k": "ELK0027MBİKBS",
-  "sold": false
- },
- {
   "id": "mor-pembe-set",
   "n": "Mor ve Pembe Dönmeli Bileklik Küpe ve Kolye Seti",
   "c": "set",
@@ -377,6 +363,20 @@
   "d": "Mor ve pembe inci boncuklu kolye, bileklik ve küpeden oluşan set. Kolye ve bileklik uzatma zincirli. Parçalar birlikte fiyatlandırılmıştır.",
   "k": "ELK0028MPDBKKS",
   "b": "Set",
+  "sold": false
+ },
+ {
+  "id": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-2",
+  "n": "Mavi Boncuklu ve İncili Küpe ve Bileklik Seti",
+  "c": "set",
+  "p": 600,
+  "img": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-mxomaesa.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK0027MBİKBS",
   "sold": false
  },
  {
