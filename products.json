@@ -1,19 +1,5 @@
 [
  {
-  "id": "kalpli",
-  "n": "Kalpli Altın Görünümlü Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "kalpli-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Altın renk küçük kalp, altın renk kancalı sallantılı küpe. Fiyat çift içindir.",
-  "k": "ELK0011KK",
-  "sold": false
- },
- {
   "id": "inci-mavi",
   "n": "İnci ve Açık Mavi Halka Küpe",
   "c": "kupe",
