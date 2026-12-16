@@ -1,5 +1,20 @@
 [
  {
+  "id": "yesil-kirmizi",
+  "n": "Koyu Yeşil ve Kırmızı Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "koyu-yesil-kirmizi-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Koyu yeşil ve kırmızı boncuklardan halka küpe, altın renk kancalı. Fiyat çift içindir.",
+  "k": "ELK0013YPHK",
+  "sold": false,
+  "del": "2026-12-16T18:37:04.774Z"
+ },
+ {
   "id": "inci-mavi",
   "n": "İnci ve Açık Mavi Halka Küpe",
   "c": "kupe",
