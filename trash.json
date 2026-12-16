@@ -1,5 +1,20 @@
 [
  {
+  "id": "yesil-beyaz-uzun",
+  "n": "Yeşil Beyaz Uzun Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "yesil-beyaz-uzun-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Fıstık yeşili boncuklar ve beyaz ara pullardan uzun sallantılı küpe, gümüş renk kancalı. Fiyat çift içindir.",
+  "k": "ELK0017YBUK",
+  "sold": false,
+  "del": "2026-12-16T18:37:23.003Z"
+ },
+ {
   "id": "mor-pembe",
   "n": "Şeffaf Mor ve Pembe Küpe",
   "c": "kupe",
