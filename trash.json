@@ -1,5 +1,20 @@
 [
  {
+  "id": "kalpli",
+  "n": "Kalpli Altın Görünümlü Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "kalpli-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Altın renk küçük kalp, altın renk kancalı sallantılı küpe. Fiyat çift içindir.",
+  "k": "ELK0011KK",
+  "sold": false,
+  "del": "2026-12-16T18:36:54.203Z"
+ },
+ {
   "id": "turkuaz-kelebek",
   "n": "Turkuaz Kelebek Detaylı Hal Hal",
   "c": "halhal",
