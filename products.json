@@ -84,20 +84,6 @@
   "sold": false
  },
  {
-  "id": "pembe-ve-mavi-bileklik",
-  "n": "Pembe ve Mavi Bileklik",
-  "c": "bileklik",
-  "p": 250,
-  "img": "pembe-ve-mavi-bileklik-mxom6bla.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "",
-  "k": "ELK007PMB",
-  "sold": false
- },
- {
   "id": "kirmizi-beyaz",
   "n": "Kırmızı ve Beyaz Boncuklu Hal Hal",
   "c": "halhal",
@@ -109,6 +95,20 @@
   ],
   "d": "Kırmızı ve beyaz boncuklar sırayla dizili, uzatma zincirli hal hal.",
   "k": "ELK008KBBHH",
+  "sold": false
+ },
+ {
+  "id": "pembe-ve-mavi-bileklik",
+  "n": "Pembe ve Mavi Bileklik",
+  "c": "bileklik",
+  "p": 250,
+  "img": "pembe-ve-mavi-bileklik-mxom6bla.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK007PMB",
   "sold": false
  }
 ]
