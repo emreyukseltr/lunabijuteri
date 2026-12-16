@@ -1,20 +1,5 @@
 [
  {
-  "id": "inci-set",
-  "n": "İnci Kolye Seti",
-  "c": "set",
-  "p": 700,
-  "img": "inci-kolye-seti.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "İnci boncuklu kolye, küpe ve yüzükten oluşan takı seti. Kolye uzatma zincirli,  inci boncuklu Parçalar  ile birlikte fiyatlandırılmıştır.",
-  "k": "ELK0025İKS",
-  "b": "Set",
-  "sold": false
- },
- {
   "id": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-2",
   "n": "Mavi Boncuklu ve İncili Küpe ve Bileklik Seti",
   "c": "set",
