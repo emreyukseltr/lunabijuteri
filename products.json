@@ -154,20 +154,6 @@
   "sold": false
  },
  {
-  "id": "kirmizi-yesil-ve-pembe-kristal-kolye-kup",
-  "n": "Kırmızı Yeşil ve Pembe Kristal Kolye Küpe ve Bileklik Seti",
-  "c": "set",
-  "p": 700,
-  "img": "kirmizi-yesil-ve-pembe-kristal-kolye-kup-mxrccozt.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Kırmızı Yeşil ve Pembe Kristal Kolye Küpe ve Bileklik Seti",
-  "k": "ELK0012YPKKKBS",
-  "sold": false
- },
- {
   "id": "turkuaz-kelebek",
   "n": "Turkuaz Kelebek Detaylı Hal Hal",
   "c": "halhal",
@@ -179,6 +165,20 @@
   ],
   "d": "Turkuaz boncuklar ve ortasında kelebek detay. Uzatma zincirli hal hal.",
   "k": "ELK0025TKDHH",
+  "sold": false
+ },
+ {
+  "id": "kirmizi-yesil-ve-pembe-kristal-kolye-kup",
+  "n": "Kırmızı Yeşil ve Pembe Kristal Kolye Küpe ve Bileklik Seti",
+  "c": "set",
+  "p": 700,
+  "img": "kirmizi-yesil-ve-pembe-kristal-kolye-kup-mxrccozt.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Kırmızı Yeşil ve Pembe Kristal Kolye Küpe ve Bileklik Seti",
+  "k": "ELK0012YPKKKBS",
   "sold": false
  },
  {
