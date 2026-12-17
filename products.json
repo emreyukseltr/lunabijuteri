@@ -225,20 +225,6 @@
   "k": "ELK0015GİHK"
  },
  {
-  "id": "fusya-yesil",
-  "n": "Fuşya Yeşil Halka Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "fusya-yesil-halka-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Fuşya ve yeşil boncuklardan halka küpe, altın renk kancalı. Fiyat çift içindir.",
-  "sold": false,
-  "k": "ELK0016FYHK"
- },
- {
   "id": "mavi-set",
   "n": "Mavi Beyaz Küpe ve Bileklik Seti",
   "c": "set",
@@ -252,6 +238,20 @@
   "k": "ELK0026MBKBS",
   "b": "Set",
   "sold": false
+ },
+ {
+  "id": "fusya-yesil",
+  "n": "Fuşya Yeşil Halka Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "fusya-yesil-halka-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Fuşya ve yeşil boncuklardan halka küpe, altın renk kancalı. Fiyat çift içindir.",
+  "sold": false,
+  "k": "ELK0016FYHK"
  },
  {
   "id": "sari-yesil",
