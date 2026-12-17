@@ -253,20 +253,6 @@
   "k": "ELK0017YSHK"
  },
  {
-  "id": "damla-kupe",
-  "n": "Fuşya ve Mint Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "fusya-mint-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Fuşya ve mint boncuklardan damla küpe, altın renk kancalı. Fiyat çift içindir.",
-  "k": "ELK0018FMK",
-  "sold": false
- },
- {
   "id": "mavi-set",
   "n": "Mavi Beyaz Küpe ve Bileklik Seti",
   "c": "set",
@@ -279,6 +265,20 @@
   "d": "Mavi ve beyaz inci boncuklu bileklik ile küpeden oluşan set. Bileklik uzatma zincirli. Parçalar birlikte fiyatlandırılmıştır.",
   "k": "ELK0026MBKBS",
   "b": "Set",
+  "sold": false
+ },
+ {
+  "id": "damla-kupe",
+  "n": "Fuşya ve Mint Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "fusya-mint-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Fuşya ve mint boncuklardan damla küpe, altın renk kancalı. Fiyat çift içindir.",
+  "k": "ELK0018FMK",
   "sold": false
  },
  {
