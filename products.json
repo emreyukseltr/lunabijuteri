@@ -240,20 +240,6 @@
   "k": "ELK0017GİHK"
  },
  {
-  "id": "fusya-yesil",
-  "n": "Fuşya Yeşil Halka Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "fusya-yesil-halka-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Fuşya ve yeşil boncuklardan halka küpe, altın renk kancalı. Fiyat çift içindir.",
-  "sold": false,
-  "k": "ELK0018FYHK"
- },
- {
   "id": "turkuaz-kelebek",
   "n": "Turkuaz Kelebek Detaylı Hal Hal",
   "c": "halhal",
@@ -266,6 +252,20 @@
   "d": "Turkuaz boncuklar ve ortasında kelebek detay. Uzatma zincirli hal hal.",
   "k": "ELK0025TKDHH",
   "sold": false
+ },
+ {
+  "id": "fusya-yesil",
+  "n": "Fuşya Yeşil Halka Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "fusya-yesil-halka-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Fuşya ve yeşil boncuklardan halka küpe, altın renk kancalı. Fiyat çift içindir.",
+  "sold": false,
+  "k": "ELK0018FYHK"
  },
  {
   "id": "sari-yesil",
