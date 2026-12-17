@@ -140,20 +140,6 @@
   "sold": false
  },
  {
-  "id": "mor-ve-pembe-kolye-donmeli-bileklik-ve-k",
-  "n": "Mor ve Pembe Kolye Dönmeli Bileklik ve Küpe Seti",
-  "c": "kupe",
-  "p": 700,
-  "img": "mor-ve-pembe-kolye-donmeli-bileklik-ve-k-mxrcelmf.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Mor ve Pembe Kolye Dönmeli Bileklik ve Küpe Seti",
-  "k": "ELK0011MPKDBKS",
-  "sold": false
- },
- {
   "id": "turkuaz-kelebek",
   "n": "Turkuaz Kelebek Detaylı Hal Hal",
   "c": "halhal",
@@ -165,6 +151,20 @@
   ],
   "d": "Turkuaz boncuklar ve ortasında kelebek detay. Uzatma zincirli hal hal.",
   "k": "ELK0025TKDHH",
+  "sold": false
+ },
+ {
+  "id": "mor-ve-pembe-kolye-donmeli-bileklik-ve-k",
+  "n": "Mor ve Pembe Kolye Dönmeli Bileklik ve Küpe Seti",
+  "c": "kupe",
+  "p": 700,
+  "img": "mor-ve-pembe-kolye-donmeli-bileklik-ve-k-mxrcelmf.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Mor ve Pembe Kolye Dönmeli Bileklik ve Küpe Seti",
+  "k": "ELK0011MPKDBKS",
   "sold": false
  },
  {
