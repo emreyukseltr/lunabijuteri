@@ -197,21 +197,6 @@
   "sold": false
  },
  {
-  "id": "mavi-set",
-  "n": "Mavi Beyaz Küpe ve Bileklik Seti",
-  "c": "set",
-  "p": 450,
-  "img": "mavi-beyaz-kupe-bileklik-seti.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Mavi ve beyaz inci boncuklu bileklik ile küpeden oluşan set. Bileklik uzatma zincirli. Parçalar birlikte fiyatlandırılmıştır.",
-  "k": "ELK0016MBKBS",
-  "b": "Set",
-  "sold": false
- },
- {
   "id": "pembe-inci",
   "n": "Pembe İnci Halka Küpe",
   "c": "kupe",
