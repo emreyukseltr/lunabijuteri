@@ -254,20 +254,6 @@
   "k": "ELK0018FYHK"
  },
  {
-  "id": "sari-yesil",
-  "n": "Sarı Yeşil Halka Küpe",
-  "c": "kupe",
-  "p": 250,
-  "img": "sari-yesil-halka-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Sarı ve koyu yeşil boncuklardan halka küpe, altın renk kancalı. Fiyat çift içindir.",
-  "sold": false,
-  "k": "ELK0019YSHK"
- },
- {
   "id": "turkuaz-kelebek",
   "n": "Turkuaz Kelebek Detaylı Hal Hal",
   "c": "halhal",
@@ -280,6 +266,20 @@
   "d": "Turkuaz boncuklar ve ortasında kelebek detay. Uzatma zincirli hal hal.",
   "k": "ELK0025TKDHH",
   "sold": false
+ },
+ {
+  "id": "sari-yesil",
+  "n": "Sarı Yeşil Halka Küpe",
+  "c": "kupe",
+  "p": 250,
+  "img": "sari-yesil-halka-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Sarı ve koyu yeşil boncuklardan halka küpe, altın renk kancalı. Fiyat çift içindir.",
+  "sold": false,
+  "k": "ELK0019YSHK"
  },
  {
   "id": "damla-kupe",
