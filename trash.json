@@ -1,20 +1,5 @@
 [
  {
-  "id": "yuzuk-pembe",
-  "n": "Açık Pembe ve Koyu Pembe Yüzük",
-  "c": "yuzuk",
-  "p": 150,
-  "img": "acik-koyu-pembe-yuzuk.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Açık ve koyu pembe inci boncuklardan esnek yüzük.",
-  "k": "ELK0023APKPY",
-  "sold": false,
-  "del": "2026-12-17T09:26:32.181Z"
- },
- {
   "id": "mor-pembe",
   "n": "Şeffaf Mor ve Pembe Küpe",
   "c": "kupe",
