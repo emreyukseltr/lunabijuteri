@@ -324,20 +324,6 @@
   "sold": false
  },
  {
-  "id": "kalpli",
-  "n": "Kalpli Altın Görünümlü Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "kalpli-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Altın renk küçük kalp, altın renk kancalı sallantılı küpe. Fiyat çift içindir.",
-  "k": "ELK0024KK",
-  "sold": false
- },
- {
   "id": "turkuaz-kelebek",
   "n": "Turkuaz Kelebek Detaylı Hal Hal",
   "c": "halhal",
@@ -349,6 +335,20 @@
   ],
   "d": "Turkuaz boncuklar ve ortasında kelebek detay. Uzatma zincirli hal hal.",
   "k": "ELK0025TKDHH",
+  "sold": false
+ },
+ {
+  "id": "kalpli",
+  "n": "Kalpli Altın Görünümlü Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "kalpli-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Altın renk küçük kalp, altın renk kancalı sallantılı küpe. Fiyat çift içindir.",
+  "k": "ELK0024KK",
   "sold": false
  },
  {
