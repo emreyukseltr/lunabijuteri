@@ -168,20 +168,6 @@
   "sold": false
  },
  {
-  "id": "pembe-inci",
-  "n": "Pembe İnci Halka Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "pembe-inci-halka-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Pembe inci boncuklardan büyük halka küpe, gümüş renk kancalı. Fiyat çift içindir.",
-  "sold": false,
-  "k": "ELK0012PHK"
- },
- {
   "id": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-2",
   "n": "Mavi Boncuklu ve İncili Küpe ve Bileklik Seti",
   "c": "set",
@@ -194,6 +180,20 @@
   "d": "",
   "k": "ELK0013MBİKBS",
   "sold": false
+ },
+ {
+  "id": "pembe-inci",
+  "n": "Pembe İnci Halka Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "pembe-inci-halka-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Pembe inci boncuklardan büyük halka küpe, gümüş renk kancalı. Fiyat çift içindir.",
+  "sold": false,
+  "k": "ELK0012PHK"
  },
  {
   "id": "inci-set",
