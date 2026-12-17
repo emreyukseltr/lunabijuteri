@@ -197,20 +197,6 @@
   "sold": false
  },
  {
-  "id": "fusya-gri",
-  "n": "Fuşya Gri İnci Halka Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "fusya-gri-inci-halka-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Fuşya ve gri inci boncuklardan büyük halka küpe, altın renk kancalı. Fiyat çift içindir.",
-  "sold": false,
-  "k": "ELK0015GİHK"
- },
- {
   "id": "turuncu-kelebek",
   "n": "Turuncu Boncuklu Kelebek Hal Hal",
   "c": "halhal",
@@ -223,6 +209,20 @@
   "d": "Turuncu boncuklar ve ortasında altın renk kelebek. Uzatma zincirli hal hal.",
   "k": "ELK0024TBKHH",
   "sold": false
+ },
+ {
+  "id": "fusya-gri",
+  "n": "Fuşya Gri İnci Halka Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "fusya-gri-inci-halka-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Fuşya ve gri inci boncuklardan büyük halka küpe, altın renk kancalı. Fiyat çift içindir.",
+  "sold": false,
+  "k": "ELK0015GİHK"
  },
  {
   "id": "fusya-yesil",
