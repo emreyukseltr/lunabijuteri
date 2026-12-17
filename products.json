@@ -239,20 +239,6 @@
   "k": "ELK0017YSHK"
  },
  {
-  "id": "damla-kupe",
-  "n": "Fuşya ve Mint Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "fusya-mint-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Fuşya ve mint boncuklardan damla küpe, altın renk kancalı. Fiyat çift içindir.",
-  "k": "ELK0018FMK",
-  "sold": false
- },
- {
   "id": "turuncu-kelebek",
   "n": "Turuncu Boncuklu Kelebek Hal Hal",
   "c": "halhal",
@@ -264,6 +250,20 @@
   ],
   "d": "Turuncu boncuklar ve ortasında altın renk kelebek. Uzatma zincirli hal hal.",
   "k": "ELK0024TBKHH",
+  "sold": false
+ },
+ {
+  "id": "damla-kupe",
+  "n": "Fuşya ve Mint Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "fusya-mint-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Fuşya ve mint boncuklardan damla küpe, altın renk kancalı. Fiyat çift içindir.",
+  "k": "ELK0018FMK",
   "sold": false
  },
  {
