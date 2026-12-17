@@ -309,20 +309,6 @@
   "sold": false
  },
  {
-  "id": "yesil-beyaz-uzun",
-  "n": "Yeşil Beyaz Uzun Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "yesil-beyaz-uzun-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Fıstık yeşili boncuklar ve beyaz ara pullardan uzun sallantılı küpe, gümüş renk kancalı. Fiyat çift içindir.",
-  "k": "ELK0023YBUK",
-  "sold": false
- },
- {
   "id": "turuncu-kelebek",
   "n": "Turuncu Boncuklu Kelebek Hal Hal",
   "c": "halhal",
@@ -334,6 +320,20 @@
   ],
   "d": "Turuncu boncuklar ve ortasında altın renk kelebek. Uzatma zincirli hal hal.",
   "k": "ELK0024TBKHH",
+  "sold": false
+ },
+ {
+  "id": "yesil-beyaz-uzun",
+  "n": "Yeşil Beyaz Uzun Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "yesil-beyaz-uzun-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Fıstık yeşili boncuklar ve beyaz ara pullardan uzun sallantılı küpe, gümüş renk kancalı. Fiyat çift içindir.",
+  "k": "ELK0023YBUK",
   "sold": false
  },
  {
