@@ -14,20 +14,6 @@
   "sold": false
  },
  {
-  "id": "kirmizi-yesil-ve-pembe-kristal-kolye-kup",
-  "n": "Kırmızı Yeşil ve Pembe Kristal Kolye Küpe ve Bileklik Seti",
-  "c": "set",
-  "p": 700,
-  "img": "kirmizi-yesil-ve-pembe-kristal-kolye-kup-mxrccozt.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Kırmızı Yeşil ve Pembe Kristal Kolye Küpe ve Bileklik Seti",
-  "k": "ELK011KYPKKKBS",
-  "sold": false
- },
- {
   "id": "yesil-ve-inci-gozluk-askisi",
   "n": "Yeşil ve İnci Gözlük Askısı",
   "c": "gozluk",
@@ -39,6 +25,20 @@
   ],
   "d": "",
   "k": "ELK001YİGA",
+  "sold": false
+ },
+ {
+  "id": "kirmizi-yesil-ve-pembe-kristal-kolye-kup",
+  "n": "Kırmızı Yeşil ve Pembe Kristal Kolye Küpe ve Bileklik Seti",
+  "c": "set",
+  "p": 700,
+  "img": "kirmizi-yesil-ve-pembe-kristal-kolye-kup-mxrccozt.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Kırmızı Yeşil ve Pembe Kristal Kolye Küpe ve Bileklik Seti",
+  "k": "ELK011KYPKKKBS",
   "sold": false
  },
  {
