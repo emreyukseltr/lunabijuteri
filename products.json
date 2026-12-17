@@ -310,20 +310,6 @@
   "sold": false
  },
  {
-  "id": "mor-beyaz",
-  "n": "Şeffaf Mor ve Beyaz Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "seffaf-mor-beyaz-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Şeffaf mor ve beyaz boncuklardan damla küpe, altın renk kancalı. Fiyat çift içindir.",
-  "k": "ELK0023ŞMBK",
-  "sold": false
- },
- {
   "id": "turkuaz-kelebek",
   "n": "Turkuaz Kelebek Detaylı Hal Hal",
   "c": "halhal",
@@ -335,6 +321,20 @@
   ],
   "d": "Turkuaz boncuklar ve ortasında kelebek detay. Uzatma zincirli hal hal.",
   "k": "ELK0025TKDHH",
+  "sold": false
+ },
+ {
+  "id": "mor-beyaz",
+  "n": "Şeffaf Mor ve Beyaz Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "seffaf-mor-beyaz-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Şeffaf mor ve beyaz boncuklardan damla küpe, altın renk kancalı. Fiyat çift içindir.",
+  "k": "ELK0023ŞMBK",
   "sold": false
  },
  {
