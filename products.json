@@ -211,20 +211,6 @@
   "k": "ELK0012PHK"
  },
  {
-  "id": "fusya-gri",
-  "n": "Fuşya Gri İnci Halka Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "fusya-gri-inci-halka-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Fuşya ve gri inci boncuklardan büyük halka küpe, altın renk kancalı. Fiyat çift içindir.",
-  "sold": false,
-  "k": "ELK0015GİHK"
- },
- {
   "id": "mavi-set",
   "n": "Mavi Beyaz Küpe ve Bileklik Seti",
   "c": "set",
@@ -238,6 +224,20 @@
   "k": "ELK0026MBKBS",
   "b": "Set",
   "sold": false
+ },
+ {
+  "id": "fusya-gri",
+  "n": "Fuşya Gri İnci Halka Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "fusya-gri-inci-halka-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Fuşya ve gri inci boncuklardan büyük halka küpe, altın renk kancalı. Fiyat çift içindir.",
+  "sold": false,
+  "k": "ELK0015GİHK"
  },
  {
   "id": "fusya-yesil",
