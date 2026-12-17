@@ -168,20 +168,6 @@
   "k": "ELK0012PHK"
  },
  {
-  "id": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-2",
-  "n": "Mavi Boncuklu ve İncili Küpe ve Bileklik Seti",
-  "c": "set",
-  "p": 600,
-  "img": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-mxomaesa.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "",
-  "k": "ELK0013MBİKBS",
-  "sold": false
- },
- {
   "id": "turuncu-kelebek",
   "n": "Turuncu Boncuklu Kelebek Hal Hal",
   "c": "halhal",
@@ -193,6 +179,20 @@
   ],
   "d": "Turuncu boncuklar ve ortasında altın renk kelebek. Uzatma zincirli hal hal.",
   "k": "ELK0024TBKHH",
+  "sold": false
+ },
+ {
+  "id": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-2",
+  "n": "Mavi Boncuklu ve İncili Küpe ve Bileklik Seti",
+  "c": "set",
+  "p": 600,
+  "img": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-mxomaesa.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK0013MBİKBS",
   "sold": false
  },
  {
