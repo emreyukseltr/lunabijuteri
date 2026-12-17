@@ -196,21 +196,6 @@
   "sold": false
  },
  {
-  "id": "inci-set",
-  "n": "İnci Kolye Seti",
-  "c": "set",
-  "p": 700,
-  "img": "inci-kolye-seti.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "İnci boncuklu kolye, küpe ve yüzükten oluşan takı seti. Kolye uzatma zincirli,  inci boncuklu Parçalar  ile birlikte fiyatlandırılmıştır.",
-  "k": "ELK0015İKS-",
-  "b": "Set",
-  "sold": false
- },
- {
   "id": "mavi-set",
   "n": "Mavi Beyaz Küpe ve Bileklik Seti",
   "c": "set",
@@ -222,6 +207,21 @@
   ],
   "d": "Mavi ve beyaz inci boncuklu bileklik ile küpeden oluşan set. Bileklik uzatma zincirli. Parçalar birlikte fiyatlandırılmıştır.",
   "k": "ELK0016MBKBS",
+  "b": "Set",
+  "sold": false
+ },
+ {
+  "id": "inci-set",
+  "n": "İnci Kolye Seti",
+  "c": "set",
+  "p": 700,
+  "img": "inci-kolye-seti.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "İnci boncuklu kolye, küpe ve yüzükten oluşan takı seti. Kolye uzatma zincirli,  inci boncuklu Parçalar  ile birlikte fiyatlandırılmıştır.",
+  "k": "ELK0015İKS-",
   "b": "Set",
   "sold": false
  },
