@@ -197,6 +197,20 @@
   "sold": false
  },
  {
+  "id": "turkuaz-kelebek",
+  "n": "Turkuaz Kelebek Detaylı Hal Hal",
+  "c": "halhal",
+  "p": 250,
+  "img": "turkuaz-kelebek-halhal.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Turkuaz boncuklar ve ortasında kelebek detay. Uzatma zincirli hal hal.",
+  "k": "ELK0025TKDHH",
+  "sold": false
+ },
+ {
   "id": "mavi-set",
   "n": "Mavi Beyaz Küpe ve Bileklik Seti",
   "c": "set",
@@ -209,20 +223,6 @@
   "d": "Mavi ve beyaz inci boncuklu bileklik ile küpeden oluşan set. Bileklik uzatma zincirli. Parçalar birlikte fiyatlandırılmıştır.",
   "k": "ELK0015MBKBS",
   "b": "Set",
-  "sold": false
- },
- {
-  "id": "turkuaz-kelebek",
-  "n": "Turkuaz Kelebek Detaylı Hal Hal",
-  "c": "halhal",
-  "p": 250,
-  "img": "turkuaz-kelebek-halhal.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Turkuaz boncuklar ve ortasında kelebek detay. Uzatma zincirli hal hal.",
-  "k": "ELK0025TKDHH",
   "sold": false
  },
  {
