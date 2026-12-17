@@ -70,20 +70,6 @@
   "sold": false
  },
  {
-  "id": "mor-ve-pembe-kolye-donmeli-bileklik-ve-k",
-  "n": "Mor ve Pembe Kolye Dönmeli Bileklik ve Küpe Seti",
-  "c": "kupe",
-  "p": 700,
-  "img": "mor-ve-pembe-kolye-donmeli-bileklik-ve-k-mxrcelmf.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Mor ve Pembe Kolye Dönmeli Bileklik ve Küpe Seti",
-  "k": "ELK0012MPKDBKS",
-  "sold": false
- },
- {
   "id": "tesbih",
   "n": "Kadın 33'lük Tesbih",
   "c": "tesbih",
@@ -95,6 +81,20 @@
   ],
   "d": "Kırmızı inci boncuklar ve gümüş renk ara başlıklarla 33'lük tesbih.",
   "k": "ELK006KT",
+  "sold": false
+ },
+ {
+  "id": "mor-ve-pembe-kolye-donmeli-bileklik-ve-k",
+  "n": "Mor ve Pembe Kolye Dönmeli Bileklik ve Küpe Seti",
+  "c": "kupe",
+  "p": 700,
+  "img": "mor-ve-pembe-kolye-donmeli-bileklik-ve-k-mxrcelmf.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Mor ve Pembe Kolye Dönmeli Bileklik ve Küpe Seti",
+  "k": "ELK0012MPKDBKS",
   "sold": false
  },
  {
