@@ -140,20 +140,6 @@
   "sold": false
  },
  {
-  "id": "kalpli",
-  "n": "Kalpli Altın Görünümlü Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "kalpli-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Altın renk küçük kalp, altın renk kancalı sallantılı küpe. Fiyat çift içindir.",
-  "k": "ELK0024KK",
-  "sold": false
- },
- {
   "id": "inci-set",
   "n": "İnci Kolye Seti",
   "c": "set",
@@ -166,6 +152,20 @@
   "d": "İnci boncuklu kolye, küpe ve yüzükten oluşan takı seti. Kolye uzatma zincirli,  inci boncuklu Parçalar  ile birlikte fiyatlandırılmıştır.",
   "k": "ELK0015İKS-",
   "b": "Set",
+  "sold": false
+ },
+ {
+  "id": "kalpli",
+  "n": "Kalpli Altın Görünümlü Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "kalpli-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Altın renk küçük kalp, altın renk kancalı sallantılı küpe. Fiyat çift içindir.",
+  "k": "ELK0024KK",
   "sold": false
  },
  {
