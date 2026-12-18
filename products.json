@@ -238,20 +238,6 @@
   "sold": false
  },
  {
-  "id": "yuzuk-lacivert",
-  "n": "Gri ve Lacivert Yüzük",
-  "c": "yuzuk",
-  "p": 150,
-  "img": "gri-lacivert-yuzuk.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Gri ve lacivert inci boncuklardan esnek yüzük.",
-  "k": "ELK0030GLY",
-  "sold": false
- },
- {
   "id": "inci-set",
   "n": "İnci Kolye Seti",
   "c": "set",
@@ -264,6 +250,20 @@
   "d": "İnci boncuklu kolye, küpe ve yüzükten oluşan takı seti. Kolye uzatma zincirli,  inci boncuklu Parçalar  ile birlikte fiyatlandırılmıştır.",
   "k": "ELK0015İKS-",
   "b": "Set",
+  "sold": false
+ },
+ {
+  "id": "yuzuk-lacivert",
+  "n": "Gri ve Lacivert Yüzük",
+  "c": "yuzuk",
+  "p": 150,
+  "img": "gri-lacivert-yuzuk.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Gri ve lacivert inci boncuklardan esnek yüzük.",
+  "k": "ELK0030GLY",
   "sold": false
  }
 ]
