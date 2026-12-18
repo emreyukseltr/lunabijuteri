@@ -375,6 +375,116 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
 .mega{display:block;text-align:center;font:300 clamp(96px,30vw,420px)/.78 var(--serif);letter-spacing:-.06em;margin:0 0 -.08em;background:linear-gradient(180deg,var(--rose) 0%,var(--rose-deep) 55%,rgba(142,79,90,.08) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;user-select:none;pointer-events:none;overflow:hidden}
 .mega-w{overflow:hidden;padding-top:clamp(56px,9vw,96px)}
 #fBrand{display:none}
+/* Başlık eylemleri */
+.hact{grid-column:3;justify-self:end;display:flex;align-items:center;gap:16px}
+.fav-btn{position:relative;display:grid;place-items:center;width:36px;height:40px;border:0;background:none;color:inherit;padding:0}
+.fav-btn svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.4}
+.fav-btn .cnt{position:absolute;top:2px;right:-4px;min-width:16px;height:16px;line-height:16px;font-size:9.5px;padding:0 4px}
+.fav-btn.bump{animation:bump .45s var(--ease)}
+@media (max-width:359px){.hact{gap:8px}.nav-m{letter-spacing:.1em}}
+/* Araç çubuğu */
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.srch{flex:1 1 260px;position:relative;display:flex;align-items:center;min-width:0}
+.srch svg{position:absolute;left:16px;width:17px;height:17px;color:var(--stone);pointer-events:none}
+.srch input{width:100%;height:46px;padding:0 44px 0 44px;border-radius:999px;border:1px solid var(--hair);background:var(--paper);font:400 16px var(--sans);color:var(--ink);-webkit-appearance:none;appearance:none;transition:border-color .3s}
+.srch input::-webkit-search-cancel-button{display:none}
+.srch input:focus{outline:0;border-color:var(--rose)}
+.srch button{position:absolute;right:6px;width:34px;height:34px;border-radius:50%;border:0;background:var(--linen);font-size:16px;line-height:1}
+.srt{flex:0 1 auto;position:relative}
+.srt select{height:46px;padding:0 40px 0 18px;border-radius:999px;border:1px solid var(--hair);background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%231d1817' stroke-width='1.3'/%3E%3C/svg%3E") no-repeat right 16px center/11px;font:500 11px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink);-webkit-appearance:none;appearance:none;max-width:100%}
+@media (max-width:519px){.srt{flex:1 1 100%}.srt select{width:100%}}
+.chip sup{font-size:9px;letter-spacing:0;margin-left:5px;opacity:.6;vertical-align:super}
+/* Kart ekleri */
+.fav{position:absolute;top:8px;right:8px;z-index:1;width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,253,251,.88);display:grid;place-items:center;color:var(--ink);transition:transform .2s,background .3s}
+.fav svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.5;transition:fill .3s,stroke .3s}
+.fav[aria-pressed="true"] svg{fill:var(--rose-deep);stroke:var(--rose-deep)}
+.fav:active{transform:scale(.88)}
+.more{position:absolute;left:10px;bottom:10px;padding:5px 8px;background:rgba(29,24,23,.6);color:var(--paper);font:500 9px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;pointer-events:none}
+.price s,.sr2 s{color:var(--stone);margin-right:4px;font-size:.9em}
+.price s+span,.sr2 s+span{color:var(--rose-deep)}
+.lnk{border:0;background:none;padding:6px 0;font:500 11px/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--rose-deep);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.lnk.mute{color:var(--stone)}
+.empty-list .lnk{margin-top:10px;font-style:normal}
+/* Detay */
+.d-pic{position:relative}
+.gal{display:flex;width:100%;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.gal::-webkit-scrollbar{display:none}
+.gi{flex:0 0 100%;height:100%;padding:0;border:0;background:none;scroll-snap-align:start;cursor:zoom-in}
+.gi img{width:100%;height:100%;object-fit:cover;display:block}
+.dots{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:4px}
+.dots button{width:22px;height:22px;border:0;padding:0;background:none;display:grid;place-items:center}
+.dots button::before{content:"";width:6px;height:6px;border-radius:50%;background:rgba(255,253,251,.55);box-shadow:0 0 0 1px rgba(29,24,23,.15);transition:background .3s,width .3s}
+.dots button[aria-current]::before{background:var(--paper);width:16px;border-radius:3px}
+.zh{position:absolute;right:12px;bottom:12px;width:34px;height:34px;border-radius:50%;background:rgba(255,253,251,.85);display:grid;place-items:center;pointer-events:none}
+.zh svg{width:17px;height:17px}
+.d-acts{display:flex;gap:8px;margin-top:4px}
+.d-acts button{display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--hair);background:var(--paper);font:500 10.5px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase}
+.d-acts svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.5}
+.d-acts [aria-pressed="true"] svg{fill:var(--rose-deep);stroke:var(--rose-deep)}
+.off{font:500 10px/1 var(--sans);font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:var(--paper);background:var(--rose-deep);padding:4px 7px;margin-left:6px;vertical-align:middle}
+.d-body .price s{font-size:14px}
+.dst{margin-top:14px;padding:10px 14px;background:var(--blush);font-size:13.5px;color:var(--rose-deep)}
+.dsim{margin-top:28px;padding-top:20px;border-top:1px solid var(--hair)}
+.sim{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 10px}
+.sim button{display:grid;gap:6px;text-align:left;padding:0;border:0;background:none;min-width:0}
+.sp{display:block;aspect-ratio:4/5;background:var(--linen);overflow:hidden}
+.sp img,.sp svg{width:100%;height:100%;object-fit:cover;display:block}
+.sn{font:500 15px/1.2 var(--serif);font-variant-numeric:lining-nums;overflow-wrap:anywhere}
+.sr2{font-size:12.5px;color:var(--ink2)}
+@media (min-width:860px){.sim{grid-template-columns:repeat(4,minmax(0,1fr))}}
+/* Büyük fotoğraf */
+.zoom{position:fixed;inset:0;z-index:90;background:rgba(18,14,13,.96);display:flex;flex-direction:column}
+.zoom[hidden]{display:none}
+.zbar{display:flex;justify-content:space-between;align-items:center;padding:12px 14px calc(0px);padding-top:calc(12px + env(safe-area-inset-top,0px));color:var(--paper);font:500 11px var(--sans);letter-spacing:.14em}
+.zbar .x{background:transparent;color:var(--paper);border-color:rgba(255,253,251,.3)}
+.zbox{flex:1;overflow:hidden;display:flex;align-items:center;justify-content:center;cursor:zoom-in;touch-action:pan-y}
+.zbox img{max-width:100%;max-height:100%;object-fit:contain;user-select:none;-webkit-user-select:none}
+.zoom.zm .zbox{overflow:auto;display:block;cursor:zoom-out;touch-action:auto}
+.zoom.zm .zbox img{max-width:none;max-height:none;width:200%;}
+@media (min-width:860px){.zoom.zm .zbox img{width:min(200%,2400px)}}
+.znav{position:absolute;top:50%;width:46px;height:46px;margin-top:-23px;border-radius:50%;border:1px solid rgba(255,253,251,.3);background:rgba(18,14,13,.5);color:var(--paper);font-size:20px}
+#zPrev{left:12px}#zNext{right:12px}
+.zoom.zm .znav{display:none}
+/* Sepet ekleri */
+.ci .th{padding:0;border:0;cursor:pointer}
+.cship{padding:14px 20px 4px}
+.ship{font-size:13.5px;color:var(--ink2);margin:0 0 8px}
+.ship b{font-weight:500;color:var(--rose-deep)}
+.ship.ok{color:var(--rose-deep)}
+.meter{height:3px;background:var(--linen);overflow:hidden}
+.meter i{display:block;height:100%;background:linear-gradient(90deg,var(--rose),var(--rose-deep));transition:width .6s var(--ease)}
+.ci .lim{color:var(--rose-deep);margin-top:4px}
+.ci .fa{display:flex;gap:16px;margin-top:4px}
+.qty button[disabled]{opacity:.3;cursor:not-allowed}
+.row.sv{color:var(--rose-deep)}
+.fl-h{font:500 10.5px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--stone);margin-top:10px}
+.fl-h span{text-transform:none;letter-spacing:0;font-weight:300}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.seg label{position:relative}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg span{display:grid;place-items:center;height:46px;border-radius:999px;border:1px solid var(--hair);font-size:14px;cursor:pointer;transition:border-color .3s,background .3s}
+.seg input:checked+span{border-color:var(--ink);background:var(--ink);color:var(--paper)}
+.seg input:focus-visible+span{outline:1.5px solid var(--rose);outline-offset:2px}
+.chk{margin:4px 0;cursor:pointer}
+.fld .chk input{flex:none;width:20px;height:20px;min-height:0;padding:0;border-radius:4px;margin:0;accent-color:var(--rose-deep)}
+/* SSS */
+.faq{border-top:1px solid var(--hair)}
+.faq details{border-bottom:1px solid var(--hair)}
+.faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;cursor:pointer;font:400 clamp(20px,4.6vw,26px)/1.2 var(--serif)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:14px;height:14px;background:linear-gradient(var(--rose),var(--rose)) center/14px 1px no-repeat,linear-gradient(var(--rose),var(--rose)) center/1px 14px no-repeat;transition:transform .4s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 0 24px;max-width:46em;color:var(--ink2);font-weight:300;font-size:15px}
+@media (min-width:860px){.faq-w{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px;align-items:start}.faq-w .sec-h{position:sticky;top:110px}}
+/* Yorumlar */
+.revs{display:flex;gap:2px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 calc(var(--pad)*-1);padding:0 var(--pad)}
+.revs::-webkit-scrollbar{display:none}
+.rev{flex:0 0 min(84vw,380px);scroll-snap-align:start;margin:0;padding:32px 28px;background:var(--paper);border:1px solid var(--hair);display:flex;flex-direction:column;justify-content:space-between;gap:22px}
+.rev blockquote{margin:0;font:300 italic 22px/1.35 var(--serif)}
+.rev blockquote::before{content:"\201C";display:block;font:300 56px/.6 var(--serif);color:var(--rose);margin-bottom:8px;font-style:normal}
+.rev figcaption{font:500 11px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.rev figcaption span{display:block;color:var(--stone);margin-top:4px;letter-spacing:.1em}
+@media (min-width:860px){.revs{margin:0;padding:0;gap:20px}}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
   .hero h1 .w>span{transform:none}.lead,.cta,.hero-art{opacity:1}.rv-on .rv{opacity:1;transform:none}
@@ -383,16 +493,19 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
 </style>
 </head>
 <body>
-<div class="ann" role="note"><span class="a1">El yapımı takılar · Bursa</span><i class="a2">✦</i><span class="a2">750 TL üzeri kargo bizden</span><i class="a1">✦</i><span>Her alışveriş bir cana destek</span></div>
+<div class="ann" id="ann" role="note"><span class="a1">El yapımı takılar · Bursa</span><i class="a2">✦</i><span class="a2" id="annShip">750 TL üzeri kargo bizden</span><i class="a1">✦</i><span>Her alışveriş bir cana destek</span></div>
 <header class="top" id="top">
   <div class="wrap">
     <nav class="nav-d" aria-label="Menü"><a href="#koleksiyon">Koleksiyon</a><a href="#nasil">Sipariş</a><a href="#iletisim">İletişim</a></nav>
     <a class="nav-m" href="#koleksiyon">Koleksiyon</a>
     <a class="logo" href="#" aria-label="Ana sayfa"><span class="mono" id="mono">M</span><b data-brand>Mira Takı</b></a>
+    <div class="hact">
+    <button class="fav-btn" id="favBtn" type="button" aria-label="Favorilerim"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg><span class="cnt" id="favCnt" hidden>0</span></button>
     <button class="cart-btn" id="cartBtn" type="button" aria-label="Sepeti aç">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
       <span class="lbl">Sepet</span><span class="cnt" id="cnt">0</span>
     </button>
+    </div>
   </div>
 </header>
 
@@ -435,6 +548,10 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
       <div class="rv"><span class="idx"><b>01</b>Koleksiyon</span><h2 id="kT">Koleksiyon <em>2026</em></h2></div>
       <p class="sub" id="countTxt"></p>
     </div>
+    <div class="tools">
+      <label class="srch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><span class="sr">Takı ara</span><input id="q" type="search" placeholder="Takı ara: küpe, inci, mavi…" autocomplete="off" enterkeyhint="search"><button type="button" id="qx" hidden aria-label="Aramayı temizle">×</button></label>
+      <label class="srt"><span class="sr">Sırala</span><select id="sort"><option value="rec">Önerilen</option><option value="asc">Fiyat: artan</option><option value="desc">Fiyat: azalan</option><option value="disc">İndirimdekiler</option></select></label>
+    </div>
     <div class="chips" id="chips" role="toolbar" aria-label="Kategoriler"></div>
     <div class="grid" id="grid"></div>
     <p class="note">Ürün görselleri temsilidir.</p>
@@ -455,7 +572,7 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
       <li><b>Teslim alın</b><p>Onaylayalım, hediye paketinde kargoya verelim. Kapıda ya da havaleyle ödeyin.</p></li>
     </ol>
     <div class="info rv">
-      <div><h3>Kargo</h3><p>750 TL ve üzeri siparişlerde kargo bizden. Siparişler 1-2 iş günü içinde kargoda.</p></div>
+      <div><h3>Kargo</h3><p id="kargoP">750 TL ve üzeri siparişlerde kargo bizden. Siparişler 1-2 iş günü içinde kargoda.</p></div>
       <div><h3>Takı bakımı</h3><p>Parfüm ve kremden sonra takın, kuru bir bezle silin, kutusunda saklayın. Işıltısı uzun süre kalır.</p></div>
       <div><h3>Değişim</h3><p>Kullanılmamış ürünlerde 14 gün içinde değişim yapılır. Küpelerde hijyen nedeniyle değişim yoktur.</p></div>
     </div>
@@ -475,9 +592,33 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
   <button class="btn" type="button" id="appBtn">Yükle</button>
 </div></div>
 
+<section class="sec" id="yorum" hidden>
+  <div class="wrap">
+    <div class="sec-h"><div class="rv"><span class="idx"><b>✦</b>Sizden gelenler</span><h2>Takanların <em>sözleri</em></h2></div></div>
+    <div class="revs" id="revs"></div>
+  </div>
+</section>
+
+<section class="sec" id="sss">
+  <div class="wrap faq-w">
+    <div class="sec-h"><div class="rv"><span class="idx"><b>03</b>Merak edilenler</span><h2>Sık sorulan <em>sorular</em></h2></div></div>
+    <div class="faq rv">
+      <details><summary>Siparişimi nasıl veririm?</summary><p>Beğendiğiniz takıları sepete ekleyip "WhatsApp'tan sipariş ver"e dokunun. Sepetiniz ürün adları, kodları ve fiyatlarıyla hazır mesaj olarak bize gelir; onayladığımızda siparişiniz hazırlanmaya başlar.</p></details>
+      <details><summary>Ödemeyi nasıl yaparım?</summary><p>Havale / EFT ya da kapıda ödeme ile. Havale bilgilerimiz "Nasıl sipariş verilir?" bölümünde; ödemeyi yaptıktan sonra dekontu WhatsApp'tan iletmeniz yeterli.</p></details>
+      <details><summary>Kargo ücreti ne kadar, ne zaman gelir?</summary><p><span id="sssKargo">750 TL ve üzeri siparişlerde kargo bizden. Altındaki siparişlerde kargo ücretini onayda bildiririz.</span> Siparişler 1-2 iş günü içinde kargoya verilir; Bursa'dan Türkiye'nin her yerine gönderiyoruz.</p></details>
+      <details><summary>Siparişimi nasıl takip ederim?</summary><p>Siparişiniz kargoya verildiğinde kargo takip numaranızı WhatsApp'tan iletiyoruz.</p></details>
+      <details><summary>Değişim yapabilir miyim?</summary><p>Kullanılmamış ürünlerde 14 gün içinde değişim yapılır. Küpelerde hijyen nedeniyle değişim yoktur.</p></details>
+      <details><summary>Kişiye özel takı yaptırabilir miyim?</summary><p>Evet. İsme özel harf, taş rengi ya da set isteğinizi WhatsApp'tan yazın; size özel hazırlayalım.</p></details>
+      <details><summary>Hediye olarak gönderebilir miyim?</summary><p>Elbette. Sepette "Hediye paketi istiyorum"u işaretleyin, kart mesajınızı not kısmına yazın. Teslimat adresini alıcının adresi olarak yazabilirsiniz.</p></details>
+      <details><summary>Fotoğraftakinin aynısı mı gelir?</summary><p>Takılarımız tek tek elde yapıldığı için her parça birebir aynı olmayabilir; renk tonları ekrana göre biraz farklı görünebilir. Merak ettiğiniz bir ürünün güncel fotoğrafını WhatsApp'tan isteyebilirsiniz.</p></details>
+      <details><summary>Takılarımı nasıl korurum?</summary><p>Parfüm ve kremden sonra takın, kuru bir bezle silin, kutusunda saklayın. Suyla, terle ve deniz suyuyla uzun süre temas ettirmemeniz ışıltısını korur.</p></details>
+    </div>
+  </div>
+</section>
+
 <section class="band" id="iletisim">
   <div class="wrap">
-    <span class="idx rv" style="justify-content:center"><b>03</b>Size özel</span>
+    <span class="idx rv" style="justify-content:center"><b>04</b>Size özel</span>
     <h2 id="bT" class="rv">Aradığınızı <em>bulamadınız mı?</em></h2>
     <p id="bP">İsme özel harf, taş rengi ya da set isteği için yazın; size özel hazırlayalım.</p>
     <a class="btn" id="bC" data-wa="Merhaba, size özel bir takı yaptırmak istiyorum." href="#">WhatsApp'tan yazın</a>
@@ -513,7 +654,10 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
   <div class="in">
     <div class="d-pic" id="dPic"></div>
     <div class="d-body">
-      <div class="d-top"><h3 id="dName"></h3><span class="price" id="dPrice"></span></div>
+      <div class="d-top"><h3 id="dName"></h3><span class="price" id="dPrice"></span>
+        <div class="d-acts"><button type="button" id="dFav" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg>Favori</button><button type="button" id="dShare"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M6 11H5v10h14V11h-1"/></svg>Paylaş</button></div>
+      </div>
+      <p class="dst" id="dStock" hidden></p>
       <p class="d-desc" id="dDesc"></p>
       <p class="d-mat" id="dMat"></p>
       <div class="opt" id="dMetalWrap"><div class="opt-l">Renk</div><div class="sw" id="dMetal"></div></div>
@@ -523,6 +667,7 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
         <button class="btn" type="button" id="dAdd">Sepete ekle</button>
       </div>
       <a class="btn ghost block d-ask" id="dAsk" href="#">Bu ürünü WhatsApp'tan sor</a>
+      <div class="dsim" id="dSim"></div>
     </div>
   </div>
 </div>
@@ -537,6 +682,18 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
   <div class="grab"><h2 id="appH">Ana ekrana ekleyin</h2><button class="x" type="button" data-close aria-label="Kapat"><svg viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 3l10 10M13 3L3 13"/></svg></button></div>
   <ol class="isteps" id="appSteps"></ol>
   <p class="fine" style="margin:14px 20px 0">Ana ekranınızdaki simgeye dokununca site uygulama gibi tam ekran açılır.</p>
+</div>
+
+<div class="sheet" id="favs" role="dialog" aria-modal="true" aria-labelledby="favH">
+  <div class="grab"><h2 id="favH">Favorilerim</h2><button class="x" type="button" data-close aria-label="Kapat"><svg viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 3l10 10M13 3L3 13"/></svg></button></div>
+  <div id="favList"></div>
+  <div class="sum" id="favSum"></div>
+</div>
+
+<div class="zoom" id="zoom" hidden role="dialog" aria-modal="true" aria-label="Fotoğraf">
+  <div class="zbar"><span id="zCnt"></span><button class="x" type="button" id="zClose" aria-label="Kapat"><svg viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 3l10 10M13 3L3 13"/></svg></button></div>
+  <div class="zbox" id="zBox"><img id="zImg" alt=""></div>
+  <button class="znav" type="button" id="zPrev" aria-label="Önceki fotoğraf">‹</button><button class="znav" type="button" id="zNext" aria-label="Sonraki fotoğraf">›</button>
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -765,53 +922,140 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function pic(x, metal, letter, hero) { if (x.img) return '<img src="' + IMG + x.img + '" alt="' + esc(x.n) + '" loading="lazy" decoding="async">'; var o = {}; for (var k in (x.o || {})) o[k] = x.o[k]; o.letter = letter; o.hero = hero; return draw(x.t, metal, o); }
 
-  /* Kategoriler */
-  var cat = 'all';
-  $('#chips').innerHTML = CATS.map(function (c) { return '<button class="chip" type="button" data-c="' + c[0] + '" aria-pressed="' + (c[0] === cat) + '">' + c[1] + '</button>'; }).join('');
+  /* ---------- Yardımcılar ---------- */
+  var CN = {}; CATS.forEach(function (c) { CN[c[0]] = c[1]; });
+  var SHIPL = 750;
+  function norm(s) { return String(s || '').toLocaleLowerCase('tr').replace(/ı/g, 'i').replace(/ğ/g, 'g').replace(/ü/g, 'u').replace(/ş/g, 's').replace(/ö/g, 'o').replace(/ç/g, 'c').replace(/[^a-z0-9 ]+/g, ' '); }
+  function hasSt(x) { return typeof x.st === 'number'; }
+  function maxQ(x) { return hasSt(x) ? Math.max(0, Math.min(20, x.st)) : 20; }
+  function left(x) { return hasSt(x) && x.st > 0 && x.st <= 3 ? x.st : 0; }
+  function disc(x) { return x.op && x.op > x.p ? Math.round((1 - x.p / x.op) * 100) : 0; }
+  function isNew(x) { var t = Date.parse(x.t || ''); return t && Date.now() - t < 21 * 864e5; }
+  function imgs(x) { return [x.img].concat(Array.isArray(x.imgs) ? x.imgs : []).filter(Boolean); }
+  function priceHtml(x) { return SOON ? '' : (disc(x) ? '<s>' + tl(x.op) + '</s> ' : '') + '<span>' + tl(x.p) + '</span>'; }
+  function badge(x) {
+    if (SOON) return '<span class="badge">Yakında</span>';
+    if (x.sold) return '<span class="badge sold">Tükendi</span>';
+    if (disc(x)) return '<span class="badge hot">%' + disc(x) + ' indirim</span>';
+    if (left(x)) return '<span class="badge">Son ' + left(x) + ' adet</span>';
+    if (x.b) return '<span class="badge' + (x.hot ? ' hot' : '') + '">' + esc(x.b) + '</span>';
+    if (isNew(x)) return '<span class="badge">Yeni</span>';
+    return '';
+  }
+  var HEART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg>';
+
+  /* ---------- Favoriler ---------- */
+  var fav = [];
+  try { fav = JSON.parse(localStorage.getItem('luna-fav') || '[]').filter(function (id) { return typeof id === 'string'; }); } catch (e) { fav = []; }
+  function isFav(id) { return fav.indexOf(id) > -1; }
+  function saveFav() {
+    try { localStorage.setItem('luna-fav', JSON.stringify(fav)); } catch (e) {}
+    var n = fav.filter(function (id) { return byId[id]; }).length;
+    $('#favCnt').textContent = n; $('#favCnt').hidden = !n;
+  }
+  function togFav(id) {
+    var i = fav.indexOf(id);
+    if (i > -1) { fav.splice(i, 1); toast('Favorilerden çıkarıldı'); } else { fav.unshift(id); toast('Favorilere eklendi'); }
+    saveFav();
+    document.querySelectorAll('[data-fav="' + id + '"]').forEach(function (b) { b.setAttribute('aria-pressed', isFav(id)); });
+    var fb = $('#favBtn'); fb.classList.remove('bump'); void fb.offsetWidth; fb.classList.add('bump');
+    if (open === $('#favs')) drawFavs();
+  }
+  function drawFavs() {
+    var L = fav.filter(function (id) { return byId[id]; });
+    if (!L.length) { $('#favList').innerHTML = '<div class="empty"><p>Henüz favoriniz yok.</p><p class="fine" style="font-style:normal">Beğendiğiniz takılarda kalp simgesine dokunun; burada saklansın.</p><button class="btn" type="button" data-close>Takılara göz at</button></div>'; $('#favSum').innerHTML = ''; return; }
+    $('#favList').innerHTML = L.map(function (id) {
+      var x = byId[id];
+      return '<div class="ci"><button class="th" type="button" data-open="' + x.id + '" aria-label="' + esc(x.n) + ' detayını aç">' + pic(x, x.m[0], 'E') + '</button><div><b>' + esc(x.n) + '</b><small>' + esc(CN[x.c] || '') + (x.sold ? ' · Tükendi' : '') + '</small>' +
+        '<div class="fa">' + (x.sold ? '' : '<button class="lnk" type="button" data-fadd="' + x.id + '">Sepete ekle</button>') + '<button class="lnk mute" type="button" data-fav="' + x.id + '" aria-pressed="true">Kaldır</button></div></div><span class="p">' + priceHtml(x) + '</span></div>';
+    }).join('');
+    var t = ['Merhaba ' + BRAND + ', favori listem:', ''];
+    L.forEach(function (id, k) { var x = byId[id]; t.push((k + 1) + ') ' + x.n + (x.k ? ' [Kod: ' + x.k + ']' : '') + ' – ' + tl(x.p)); });
+    t.push('', 'Bu ürünler hakkında bilgi almak istiyorum.');
+    $('#favSum').innerHTML = '<a class="btn ghost block" href="' + waUrl(t.join('\n')) + '" target="_blank" rel="noopener">Listemi WhatsApp\'tan gönder</a><p class="fine">Favorileriniz bu cihazda saklanır.</p>';
+  }
+
+  /* ---------- Kategoriler, arama, sıralama ---------- */
+  var cat = 'all', qs = '', sortBy = 'rec';
+  function drawChips() {
+    var have = {}; P.forEach(function (x) { have[x.c] = (have[x.c] || 0) + 1; });
+    if (cat !== 'all' && !have[cat]) cat = 'all';
+    $('#chips').innerHTML = CATS.filter(function (c) { return c[0] === 'all' || have[c[0]]; }).map(function (c) {
+      return '<button class="chip" type="button" data-c="' + c[0] + '" aria-pressed="' + (c[0] === cat) + '">' + c[1] + '<sup>' + (c[0] === 'all' ? P.length : have[c[0]]) + '</sup></button>';
+    }).join('');
+  }
   $('#chips').addEventListener('click', function (e) {
     var b = e.target.closest('.chip'); if (!b) return;
     cat = b.getAttribute('data-c');
     this.querySelectorAll('.chip').forEach(function (c) { c.setAttribute('aria-pressed', c === b); });
     render();
   });
+  var qt = 0;
+  $('#q').addEventListener('input', function () { var v = this.value; clearTimeout(qt); qt = setTimeout(function () { qs = v; render(); }, 120); $('#qx').hidden = !v; });
+  $('#qx').addEventListener('click', function () { $('#q').value = ''; qs = ''; this.hidden = true; render(); $('#q').focus(); });
+  $('#sort').addEventListener('change', function () { sortBy = this.value; render(); });
 
-  var CN = {}; CATS.forEach(function (c) { CN[c[0]] = c[1]; });
   var PLUS = '<svg viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 3v12M3 9h12"/></svg>';
   function render() {
-    var list = P.filter(function (x) { return cat === 'all' || x.c === cat; });
+    var q = norm(qs).trim(), words = q ? q.split(/\s+/) : [];
+    var list = P.filter(function (x) {
+      if (cat !== 'all' && x.c !== cat) return false;
+      if (!words.length) return true;
+      var h = norm(x.n + ' ' + (x.k || '') + ' ' + (x.d || '') + ' ' + (CN[x.c] || ''));
+      return words.every(function (w) { return h.indexOf(w) > -1; });
+    });
+    if (sortBy === 'asc') list = list.slice().sort(function (a, b) { return a.p - b.p; });
+    else if (sortBy === 'desc') list = list.slice().sort(function (a, b) { return b.p - a.p; });
+    else if (sortBy === 'disc') list = list.slice().sort(function (a, b) { return disc(b) - disc(a); });
+    list = list.filter(function (x) { return !x.sold; }).concat(list.filter(function (x) { return x.sold; }));
     $('#countTxt').textContent = SOON ? 'Çok yakında' : list.length + ' ürün';
     $('#grid').innerHTML = list.map(function (x, i) {
-      return '<article class="card' + (x.sold ? ' is-sold' : '') + '" style="animation-delay:' + (i * 40) + 'ms">' +
-        '<div class="picbox">' + (SOON ? '<span class="badge">Yakında</span>' : x.sold ? '<span class="badge sold">Tükendi</span>' : x.b ? '<span class="badge' + (x.hot ? ' hot' : '') + '">' + x.b + '</span>' : '') +
-        '<button class="pic" type="button" data-open="' + x.id + '" style="background:' + x.tint + '" aria-label="' + esc(x.n) + ' detayını aç">' + pic(x, x.m[0], 'E') + '</button>' +
-        '<button class="plus" type="button" data-add="' + x.id + '"' + (x.sold ? ' disabled' : '') + ' aria-label="' + esc(x.n) + ' sepete ekle">' + PLUS + '</button></div>' +
-        '<div class="meta"><span class="cat">' + (CN[x.c] || '') + '</span><h3>' + esc(x.n) + (x.nm ? '' : '<span class="mat" role="img" aria-label="' + x.m.map(function (m) { return MET[m].n; }).join(', ') + '">' + x.m.map(function (m) { var c = MET[m].c; return '<i style="background:linear-gradient(135deg,' + c[0] + ',' + c[2] + ')"></i>'; }).join('') + '</span>') + '</h3><span class="price">' + (SOON ? '' : tl(x.p)) + '</span></div></article>';
-    }).join('') || '<p class="empty-list">' + (P.length ? 'Bu kategoride şu an ürün yok. Diğer kategorilere göz atabilirsiniz.' : 'Yeni ürünlerimiz çok yakında burada. Instagram hesabımızdan takip edebilirsiniz.') + '</p>';
+      return '<article class="card' + (x.sold ? ' is-sold' : '') + '" style="animation-delay:' + Math.min(i, 12) * 40 + 'ms">' +
+        '<div class="picbox">' + badge(x) +
+        '<button class="pic" type="button" data-open="' + x.id + '" aria-label="' + esc(x.n) + ' detayını aç">' + pic(x, x.m[0], 'E') + (imgs(x).length > 1 ? '<span class="more">' + imgs(x).length + ' fotoğraf</span>' : '') + '</button>' +
+        '<button class="fav" type="button" data-fav="' + x.id + '" aria-pressed="' + isFav(x.id) + '" aria-label="' + esc(x.n) + ' favorilere ekle">' + HEART + '</button>' +
+        (SOON ? '' : '<button class="plus" type="button" data-add="' + x.id + '"' + (x.sold ? ' disabled' : '') + ' aria-label="' + esc(x.n) + ' sepete ekle">' + PLUS + '</button>') + '</div>' +
+        '<div class="meta"><span class="cat">' + (CN[x.c] || '') + '</span><h3>' + esc(x.n) + '</h3><span class="price">' + priceHtml(x) + '</span></div></article>';
+    }).join('') || '<p class="empty-list">' + (words.length ? '"' + esc(qs.trim()) + '" için sonuç bulamadık.<br><button class="lnk" type="button" id="qReset">Aramayı temizle</button>' : P.length ? 'Bu kategoride şu an ürün yok. Diğer kategorilere göz atabilirsiniz.' : 'Yeni ürünlerimiz çok yakında burada. Instagram hesabımızdan takip edebilirsiniz.') + '</p>';
+    var r = $('#qReset'); if (r) r.addEventListener('click', function () { $('#qx').click(); });
   }
   /* Ürünleri products.json gelince göster; gelmezse 3,5 sn sonra yedek liste */
   var shown = false;
-  function first() { if (shown) return; shown = true; render(); }
+  function first() { if (shown) return; shown = true; ready(); }
   setTimeout(first, 3500);
-  $('#heroV').innerHTML = '<img src="' + IMG + 'damla-kupe-fusya-mint.jpg" alt="" decoding="async">';
+  var HERO = 'damla-kupe-fusya-mint.jpg', heroSet = '';
+  function drawHero() {
+    var x = heroSet && byId[heroSet], src = IMG + (x ? x.img : HERO);
+    var im = $('#heroV img');
+    if (im && im.getAttribute('src') === src) return;
+    $('#heroV').innerHTML = '<img src="' + src + '" alt="" decoding="async" fetchpriority="high">';
+  }
+  drawHero();
 
   /* ---------- Sepet ---------- */
   var cart = [];
   try { cart = JSON.parse(localStorage.getItem('ey-taki-cart') || '[]').filter(function (i) { return byId[i.id] && MET[i.m]; }); } catch (e) { cart = []; }
-  var gift = true;
+  var gift = false;
   function save() { try { localStorage.setItem('ey-taki-cart', JSON.stringify(cart)); } catch (e) {} }
   function key(i) { return i.id + '|' + i.m + '|' + (i.l || ''); }
+  function inCart(id) { return cart.reduce(function (s, c) { return s + (c.id === id ? c.q : 0); }, 0); }
   function add(id, m, l, qn) {
-    if (byId[id].sold) { toast(byId[id].n + ' şu an tükendi'); return; }
-    var it = { id: id, m: m, l: l || '', q: qn || 1 }, k = key(it), ex = cart.filter(function (c) { return key(c) === k; })[0];
-    if (ex) ex.q = Math.min(20, ex.q + it.q); else cart.push(it);
+    var x = byId[id];
+    if (x.sold) { toast(x.n + ' şu an tükendi'); return false; }
+    var room = maxQ(x) - inCart(id);
+    if (room <= 0) { toast(hasSt(x) ? 'Stokta ' + x.st + ' adet var; hepsi sepetinizde' : 'En fazla 20 adet eklenebilir'); return false; }
+    qn = Math.min(qn || 1, room);
+    var it = { id: id, m: m, l: l || '', q: qn }, k = key(it), ex = cart.filter(function (c) { return key(c) === k; })[0];
+    if (ex) ex.q += qn; else cart.push(it);
     save(); upd();
     var b = $('#cartBtn'); b.classList.remove('bump'); void b.offsetWidth; b.classList.add('bump');
-    toast(byId[id].n + ' sepete eklendi');
+    toast(x.n + ' sepete eklendi');
+    return true;
   }
   function totals() {
     var sub = cart.reduce(function (s, i) { return s + byId[i.id].p * i.q; }, 0), n = cart.reduce(function (s, i) { return s + i.q; }, 0);
-    var ship = 0;
-    return { sub: sub, n: n, ship: ship, tot: sub + ship };
+    var save_ = cart.reduce(function (s, i) { var x = byId[i.id]; return s + (disc(x) ? (x.op - x.p) * i.q : 0); }, 0);
+    return { sub: sub, n: n, tot: sub, saved: save_, free: SHIPL >= 0 && sub >= SHIPL };
   }
   function label(i) { if (byId[i.id].nm) return 'El yapımı'; return MET[i.m].n + (i.l ? ' · Harf: ' + i.l : ''); }
   function upd() {
@@ -823,36 +1067,54 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
     if ($('#cart').classList.contains('on')) drawCart();
   }
   var atFooter = false;
+  var form = { n: '', c: '', a: '', t: '', o: 'Havale / EFT' };
+  try { var sf = JSON.parse(localStorage.getItem('luna-form') || '{}'); ['n', 'c', 'a'].forEach(function (k) { if (typeof sf[k] === 'string') form[k] = clean(sf[k], 160); }); } catch (e) {}
+  function saveForm() { try { localStorage.setItem('luna-form', JSON.stringify({ n: form.n, c: form.c, a: form.a })); } catch (e) {} }
+  function shipBox(t) {
+    if (SHIPL < 0) return '';
+    if (SHIPL === 0) return '<p class="ship ok">Tüm siparişlerde kargo bizden.</p>';
+    if (t.free) return '<p class="ship ok">Kargo bizden. Siparişiniz ücretsiz gönderilecek.</p><div class="meter"><i style="width:100%"></i></div>';
+    return '<p class="ship">Ücretsiz kargoya <b>' + tl(SHIPL - t.sub) + '</b> kaldı</p><div class="meter"><i style="width:' + Math.round(t.sub / SHIPL * 100) + '%"></i></div>';
+  }
   function drawCart() {
     var t = totals();
     if (!cart.length) {
       $('#cartList').innerHTML = '<div class="empty"><p>Sepetiniz henüz boş.</p><button class="btn" type="button" data-close>Takılara göz at</button></div>';
       $('#cartSum').innerHTML = ''; return;
     }
-    $('#cartList').innerHTML = cart.map(function (i, k) {
-      var x = byId[i.id];
-      return '<div class="ci"><div class="th" style="background:' + x.tint + '">' + pic(x, i.m, i.l || 'E') + '</div><div><b>' + esc(x.n) + '</b><small>' + esc(label(i)) + '</small>' +
-        '<div class="qty"><button type="button" data-q="' + k + '" data-d="-1" aria-label="Azalt">' + (i.q === 1 ? '×' : '−') + '</button><span>' + i.q + '</span><button type="button" data-q="' + k + '" data-d="1" aria-label="Arttır">+</button></div></div>' +
+    $('#cartList').innerHTML = '<div class="cship">' + shipBox(t) + '</div>' + cart.map(function (i, k) {
+      var x = byId[i.id], full = inCart(i.id) >= maxQ(x);
+      return '<div class="ci"><button class="th" type="button" data-open="' + x.id + '" aria-label="' + esc(x.n) + ' detayını aç">' + pic(x, i.m, i.l || 'E') + '</button><div><b>' + esc(x.n) + '</b><small>' + esc(label(i)) + (x.k ? ' · ' + esc(x.k) : '') + '</small>' +
+        '<div class="qty"><button type="button" data-q="' + k + '" data-d="-1" aria-label="Azalt">' + (i.q === 1 ? '×' : '−') + '</button><span>' + i.q + '</span><button type="button" data-q="' + k + '" data-d="1" aria-label="Arttır"' + (full ? ' disabled' : '') + '>+</button></div>' + (full && hasSt(x) ? '<small class="lim">Stoktaki son adet</small>' : '') + '</div>' +
         '<span class="p">' + tl(x.p * i.q) + '</span></div>';
     }).join('');
-    var left = 750 - t.sub;
     $('#cartSum').innerHTML =
       '<div class="row"><span>Ara toplam</span><span>' + tl(t.sub) + '</span></div>' +
-      '<div class="row"><span>Kargo</span><span>Onayda bildirilir</span></div>' +
+      (t.saved ? '<div class="row sv"><span>İndirim kazancınız</span><span>' + tl(t.saved) + '</span></div>' : '') +
+      '<div class="row"><span>Kargo</span><span>' + (t.free ? 'Ücretsiz' : 'Onayda bildirilir') + '</span></div>' +
       '<div class="row tot"><span>Toplam</span><span>' + tl(t.tot) + '</span></div>' +
-      '<div class="fld"><input id="fName" autocomplete="name" placeholder="Ad Soyad (isteğe bağlı)" value="' + esc(form.n) + '"><input id="fCity" autocomplete="address-level2" placeholder="İl / İlçe (isteğe bağlı)" value="' + esc(form.c) + '"><textarea id="fNote" placeholder="Not: harf, hediye kartı mesajı…">' + esc(form.t) + '</textarea></div>' +
-      '<a class="btn wa block" id="order" href="#" target="_blank" rel="noopener" style="margin-top:14px">' +
+      '<div class="fld"><p class="fl-h">Teslimat bilgileri <span>(isteğe bağlı, sonra da yazabilirsiniz)</span></p>' +
+      '<input id="fName" autocomplete="name" placeholder="Ad Soyad" value="' + esc(form.n) + '">' +
+      '<input id="fCity" autocomplete="address-level2" placeholder="İl / İlçe" value="' + esc(form.c) + '">' +
+      '<textarea id="fAddr" autocomplete="street-address" placeholder="Açık adres">' + esc(form.a) + '</textarea>' +
+      '<div class="seg" role="radiogroup" aria-label="Ödeme tercihi">' + ['Havale / EFT', 'Kapıda ödeme'].map(function (o) { return '<label><input type="radio" name="fPay" value="' + o + '"' + (form.o === o ? ' checked' : '') + '><span>' + o + '</span></label>'; }).join('') + '</div>' +
+      '<label class="chk"><input type="checkbox" id="gift"' + (gift ? ' checked' : '') + '><span>Hediye paketi istiyorum</span></label>' +
+      '<textarea id="fNote" placeholder="Not: harf, renk tercihi, hediye kartı mesajı…">' + esc(form.t) + '</textarea></div>' +
+      '<a class="btn wa block" id="order" href="#" target="_blank" rel="noopener" style="margin-top:16px">' +
       '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>' +
-      "WhatsApp'tan sipariş ver</a><p class=\"fine\">Ödeme ve kargo bilgisi sipariş onayında netleşir.</p>";
+      "WhatsApp'tan sipariş ver</a><p class=\"fine\">Siparişiniz hazır mesaj olarak WhatsApp'a gelir; göndermeden önce kontrol edebilirsiniz. Ödeme ve kargo bilgisi onayda netleşir.</p>";
     setOrder();
   }
-  var form = { n: '', c: '', t: '' };
   function msg() {
     var t = totals(), L = ['Merhaba ' + BRAND + ', sitenizden sipariş vermek istiyorum:', ''];
     cart.forEach(function (i, k) { var x = byId[i.id]; L.push((k + 1) + ') ' + x.n + (x.k ? ' [Kod: ' + x.k + ']' : '') + ' – ' + label(i) + ' × ' + i.q + ' = ' + tl(x.p * i.q)); });
-    L.push('', 'Ara toplam: ' + tl(t.sub), 'Kargo: sipariş onayında bildirilsin', 'Toplam: ' + tl(t.tot));
-    if (form.n) L.push('', 'Ad Soyad: ' + form.n);
-    if (form.c) L.push((form.n ? '' : '\n') + 'İl / İlçe: ' + form.c);
+    L.push('', 'Ara toplam: ' + tl(t.sub), 'Kargo: ' + (t.free ? 'Ücretsiz' : 'sipariş onayında bildirilsin'), 'Toplam: ' + tl(t.tot));
+    L.push('');
+    if (form.n) L.push('Ad Soyad: ' + form.n);
+    if (form.c) L.push('İl / İlçe: ' + form.c);
+    if (form.a) L.push('Adres: ' + form.a);
+    L.push('Ödeme: ' + form.o);
+    if (gift) L.push('Hediye paketi: İstiyorum');
     if (form.t) L.push('Not: ' + form.t);
     return L.join('\n');
   }
@@ -860,76 +1122,182 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
   $('#cart').addEventListener('click', function (e) {
     var b = e.target.closest('[data-q]'); if (!b) return;
     var i = cart[+b.getAttribute('data-q')]; if (!i) return;
-    i.q += +b.getAttribute('data-d');
+    var d = +b.getAttribute('data-d'), x = byId[i.id];
+    if (d > 0 && inCart(i.id) >= maxQ(x)) { toast('Stokta ' + x.st + ' adet var'); return; }
+    i.q += d;
     if (i.q < 1) cart.splice(cart.indexOf(i), 1);
-    i.q = Math.min(20, i.q); save(); upd();
+    save(); upd();
   });
   $('#cart').addEventListener('input', function (e) {
     var id = e.target.id;
-    if (id === 'gift') gift = e.target.checked;
     if (id === 'fName') form.n = clean(e.target.value, 60);
     if (id === 'fCity') form.c = clean(e.target.value, 60);
+    if (id === 'fAddr') form.a = clean(e.target.value, 160);
     if (id === 'fNote') form.t = clean(e.target.value, 300);
+    saveForm(); setOrder();
+  });
+  $('#cart').addEventListener('change', function (e) {
+    if (e.target.id === 'gift') gift = e.target.checked;
+    if (e.target.name === 'fPay') form.o = e.target.value;
     setOrder();
   });
-  $('#cart').addEventListener('change', function (e) { if (e.target.id === 'gift') { gift = e.target.checked; setOrder(); } });
 
-  /* ---------- Katmanlar ---------- */
-  var open = null, lastFocus = null;
+  /* ---------- Katmanlar (geri tuşu katmanı kapatır) ---------- */
+  var open = null, lastFocus = null, pushed = false;
   function show(el) {
     if (open && open !== el) open.classList.remove('on');
     lastFocus = lastFocus || document.activeElement;
     open = el; el.classList.add('on'); el.scrollTop = 0;
     $('#scrim').classList.add('on'); document.documentElement.classList.add('lock');
+    if (!pushed) { try { history.pushState({ luna: 1 }, ''); pushed = true; } catch (e) {} }
     setTimeout(function () { var x = el.querySelector('[data-close]'); x && x.focus({ preventScroll: true }); }, 60);
   }
-  function hide() {
+  function hide(fromPop) {
     if (!open) return; open.classList.remove('on'); open = null;
     $('#scrim').classList.remove('on'); document.documentElement.classList.remove('lock');
     if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true }); lastFocus = null;
+    if (pushed) { pushed = false; if (fromPop !== true) try { history.back(); } catch (e) {} }
   }
+  addEventListener('popstate', function () { if (open) { pushed = false; hide(true); } });
   $('#scrim').addEventListener('click', hide);
-  document.addEventListener('click', function (e) { if (e.target.closest('[data-close]')) hide(); });
-  addEventListener('keydown', function (e) { if (e.key === 'Escape') hide(); });
+  document.addEventListener('click', function (e) {
+    var f = e.target.closest('[data-fav]'); if (f) { e.preventDefault(); togFav(f.getAttribute('data-fav')); return; }
+    var fa = e.target.closest('[data-fadd]'); if (fa) { var x = byId[fa.getAttribute('data-fadd')]; if (x.letter) openDetail(x.id); else add(x.id, x.m[0], '', 1); return; }
+    var o = e.target.closest('#favList [data-open], #cartList [data-open], [data-sim]'); if (o) { openDetail(o.getAttribute('data-open') || o.getAttribute('data-sim')); return; }
+    if (e.target.closest('[data-close]')) hide();
+  });
+  addEventListener('keydown', function (e) { if (e.key === 'Escape') { if (!$('#zoom').hidden) closeZoom(); else hide(); } });
   function openCart() { drawCart(); show($('#cart')); }
   $('#cartBtn').addEventListener('click', openCart);
   $('#barBtn').addEventListener('click', openCart);
+  $('#favBtn').addEventListener('click', function () { drawFavs(); show($('#favs')); });
 
-  /* Ürün detayı */
-  var cur = null, dm = '', dl = 'E', dq = 1;
+  /* ---------- Ürün detayı ---------- */
+  var cur = null, dm = '', dl = 'E', dq = 1, gi = 0;
   $('#dLetter').innerHTML = LETTERS.map(function (l) { return '<option' + (l === 'E' ? ' selected' : '') + '>' + l + '</option>'; }).join('');
   function dPaint() {
-    $('#dPic').style.background = cur.tint;
-    $('#dPic').innerHTML = pic(cur, dm, dl);
+    var im = imgs(cur);
+    if (cur.img) {
+      if ($('#dPic').getAttribute('data-id') !== cur.id) {
+        $('#dPic').setAttribute('data-id', cur.id);
+        $('#dPic').innerHTML = '<div class="gal" id="gal">' + im.map(function (s, k) { return '<button type="button" class="gi" data-z="' + k + '" aria-label="Fotoğrafı büyüt"><img src="' + IMG + esc(s) + '" alt="' + esc(cur.n) + (k ? ' – fotoğraf ' + (k + 1) : '') + '"' + (k ? ' loading="lazy"' : '') + ' decoding="async"></button>'; }).join('') + '</div>' +
+          (im.length > 1 ? '<div class="dots" id="dots">' + im.map(function (s, k) { return '<button type="button" data-g="' + k + '" aria-label="Fotoğraf ' + (k + 1) + '"' + (k === 0 ? ' aria-current="true"' : '') + '></button>'; }).join('') + '</div>' : '') +
+          '<span class="zh" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></svg></span>';
+      }
+    } else { $('#dPic').removeAttribute('data-id'); $('#dPic').innerHTML = pic(cur, dm, dl); }
+    var mq = maxQ(cur);
+    if (dq > mq) dq = Math.max(1, mq);
     $('#dQty').textContent = dq;
-    $('#dPrice').textContent = SOON ? 'Yakında' : tl(cur.p);
-    $('#dAdd').textContent = SOON ? 'Çıkınca haber ver' : cur.sold ? 'Tükendi' : 'Sepete ekle · ' + tl(cur.p * dq);
-    $('#dAdd').disabled = !SOON && !!cur.sold;
+    $('#dPlus').disabled = dq >= mq;
+    $('#dPrice').innerHTML = SOON ? 'Yakında' : priceHtml(cur) + (disc(cur) ? ' <em class="off">%' + disc(cur) + ' indirim</em>' : '');
+    $('#dStock').textContent = cur.sold ? 'Şu an tükendi. Yeniden geldiğinde haber verelim.' : left(cur) ? 'Stokta son ' + left(cur) + ' adet kaldı.' : '';
+    $('#dStock').hidden = !$('#dStock').textContent;
+    $('#dAdd').textContent = SOON ? 'Çıkınca haber ver' : cur.sold ? 'Gelince haber ver' : 'Sepete ekle · ' + tl(cur.p * dq);
+    $('#dAdd').classList.toggle('ghost', !SOON && !!cur.sold);
+    $('#dAdd').disabled = false;
+    $('#dFav').setAttribute('aria-pressed', isFav(cur.id)); $('#dFav').setAttribute('data-fav', cur.id);
     $('#dMetal').querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-m') === dm); });
     $('#dAsk').href = waUrl('Merhaba ' + BRAND + ', "' + cur.n + (cur.k ? ' [Kod: ' + cur.k + ']' : '') + ' (' + (cur.nm ? 'ürün' : MET[dm].n) + (cur.letter ? ', harf: ' + dl : '') + ')" hakkında bilgi almak istiyorum. Stokta var mı?');
     $('#dAsk').target = '_blank'; $('#dAsk').rel = 'noopener';
   }
+  function similar(x) {
+    var pool = P.filter(function (y) { return y.id !== x.id && !y.sold; });
+    var same = pool.filter(function (y) { return y.c === x.c; }), rest = pool.filter(function (y) { return y.c !== x.c; });
+    return same.concat(rest).slice(0, 4);
+  }
   function openDetail(id) {
-    cur = byId[id]; dm = cur.m[0]; dq = 1; dl = $('#dLetter').value || 'E';
-    $('#dName').textContent = cur.n; $('#dDesc').textContent = cur.d; $('#dMat').textContent = cur.mat || MAT;
+    if (!byId[id]) return;
+    cur = byId[id]; dm = cur.m[0]; dq = 1; dl = $('#dLetter').value || 'E'; gi = 0;
+    $('#dName').textContent = cur.n; $('#dDesc').textContent = cur.d || ''; $('#dDesc').hidden = !cur.d;
+    $('#dMat').textContent = (CN[cur.c] ? CN[cur.c] + ' · ' : '') + (cur.mat || MAT) + (cur.k ? ' · Kod: ' + cur.k : '');
     $('#dMetal').innerHTML = cur.m.map(function (m) { var c = MET[m].c; return '<button type="button" data-m="' + m + '"><i style="background:linear-gradient(135deg,' + c[0] + ',' + c[1] + ' 45%,' + c[2] + ')"></i>' + MET[m].n + '</button>'; }).join('');
     $('#dMetalWrap').hidden = cur.m.length < 2;
     $('#dLetterWrap').hidden = !cur.letter;
+    var sim = similar(cur);
+    $('#dSim').innerHTML = sim.length ? '<p class="opt-l">Bunları da sevebilirsiniz</p><div class="sim">' + sim.map(function (y) { return '<button type="button" data-sim="' + y.id + '"><span class="sp">' + pic(y, y.m[0], 'E') + '</span><span class="sn">' + esc(y.n) + '</span><span class="sr2">' + priceHtml(y) + '</span></button>'; }).join('') + '</div>' : '';
     dPaint(); show($('#detail'));
+    $('#detail').scrollTop = 0;
   }
+  $('#dPic').addEventListener('click', function (e) {
+    var d = e.target.closest('[data-g]'); if (d) { var g = $('#gal'); g.scrollTo({ left: g.clientWidth * +d.getAttribute('data-g'), behavior: 'smooth' }); return; }
+    var z = e.target.closest('[data-z]'); if (z) openZoom(+z.getAttribute('data-z'));
+  });
+  $('#dPic').addEventListener('scroll', function (e) {
+    var g = e.target; if (g.id !== 'gal') return;
+    var k = Math.round(g.scrollLeft / Math.max(1, g.clientWidth)); if (k === gi) return; gi = k;
+    document.querySelectorAll('#dots button').forEach(function (b, j) { if (j === k) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
+  }, true);
   $('#dMetal').addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; dm = b.getAttribute('data-m'); dPaint(); });
   $('#dLetter').addEventListener('change', function () { dl = this.value; dPaint(); });
   $('#dMinus').addEventListener('click', function () { dq = Math.max(1, dq - 1); dPaint(); });
-  $('#dPlus').addEventListener('click', function () { dq = Math.min(20, dq + 1); dPaint(); });
+  $('#dPlus').addEventListener('click', function () { var mq = maxQ(cur); if (dq >= mq) { if (hasSt(cur)) toast('Stokta ' + cur.st + ' adet var'); return; } dq++; dPaint(); });
   $('#dAdd').addEventListener('click', function () {
-    if (SOON) { window.open(waUrl('Merhaba ' + BRAND + ', "' + cur.n + '" satışa çıkınca bana haber verir misiniz? 🙏'), '_blank', 'noopener'); return; }
-    add(cur.id, dm, cur.letter ? dl : '', dq); hide();
+    if (SOON) { window.open(waUrl('Merhaba ' + BRAND + ', "' + cur.n + '" satışa çıkınca bana haber verir misiniz?'), '_blank', 'noopener'); return; }
+    if (cur.sold) { window.open(waUrl('Merhaba ' + BRAND + ', "' + cur.n + (cur.k ? ' [Kod: ' + cur.k + ']' : '') + '" yeniden stoğa girince bana haber verir misiniz?'), '_blank', 'noopener'); return; }
+    if (add(cur.id, dm, cur.letter ? dl : '', dq)) hide();
   });
+  function shareUrl(x) { return location.origin + location.pathname + '?urun=' + encodeURIComponent(x.id); }
+  $('#dShare').addEventListener('click', function () {
+    var u = shareUrl(cur), t = cur.n + ' – ' + BRAND;
+    if (navigator.share) { navigator.share({ title: t, text: t, url: u }).catch(function () {}); return; }
+    copy(u, 'Ürün bağlantısı kopyalandı');
+  });
+  function copy(t, okMsg) {
+    var done = function () { toast(okMsg); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(done, fallback); else fallback();
+    function fallback() { var a = document.createElement('textarea'); a.value = t; a.setAttribute('readonly', ''); a.style.position = 'fixed'; a.style.opacity = '0'; document.body.appendChild(a); a.select(); try { document.execCommand('copy'); done(); } catch (e) { toast(t); } a.remove(); }
+  }
   $('#grid').addEventListener('click', function (e) {
+    if (e.target.closest('[data-fav]')) return;
     var o = e.target.closest('[data-open]'), a = e.target.closest('[data-add]');
     if (o) openDetail(o.getAttribute('data-open'));
     else if (a) { var x = byId[a.getAttribute('data-add')]; if (x.letter) openDetail(x.id); else add(x.id, x.m[0], '', 1); }
   });
+
+  /* Büyük fotoğraf görünümü: dokununca 2 kat yakınlaşır */
+  var zi = 0;
+  function openZoom(k) {
+    var im = imgs(cur); zi = k;
+    $('#zImg').src = IMG + im[k]; $('#zImg').alt = cur.n;
+    $('#zoom').classList.remove('zm'); $('#zoom').hidden = false;
+    $('#zPrev').hidden = $('#zNext').hidden = im.length < 2;
+    $('#zCnt').textContent = im.length > 1 ? (k + 1) + ' / ' + im.length : '';
+    setTimeout(function () { $('#zClose').focus({ preventScroll: true }); }, 30);
+  }
+  function closeZoom() { $('#zoom').hidden = true; $('#zImg').removeAttribute('src'); }
+  function stepZoom(d) { var n = imgs(cur).length; openZoom((zi + d + n) % n); }
+  $('#zClose').addEventListener('click', closeZoom);
+  $('#zPrev').addEventListener('click', function () { stepZoom(-1); });
+  $('#zNext').addEventListener('click', function () { stepZoom(1); });
+  $('#zBox').addEventListener('click', function (e) {
+    var z = $('#zoom'), box = this;
+    if (z.classList.contains('zm')) { z.classList.remove('zm'); return; }
+    var r = box.getBoundingClientRect(), fx = (e.clientX - r.left) / r.width, fy = (e.clientY - r.top) / r.height;
+    z.classList.add('zm');
+    requestAnimationFrame(function () { box.scrollLeft = fx * (box.scrollWidth - box.clientWidth); box.scrollTop = fy * (box.scrollHeight - box.clientHeight); });
+  });
+  var zx = null;
+  $('#zBox').addEventListener('touchstart', function (e) { zx = e.touches.length === 1 && !$('#zoom').classList.contains('zm') ? e.touches[0].clientX : null; }, { passive: true });
+  $('#zBox').addEventListener('touchend', function (e) { if (zx === null || imgs(cur).length < 2) return; var dx = e.changedTouches[0].clientX - zx; if (Math.abs(dx) > 50) stepZoom(dx < 0 ? 1 : -1); zx = null; }, { passive: true });
+
+  /* Ürünler hazır olunca */
+  var deep = (new URLSearchParams(location.search).get('urun') || '').slice(0, 60), deepDone = false;
+  function ready() {
+    drawChips(); render(); saveFav(); drawHero(); ld();
+    if (deep && !deepDone && byId[deep]) { deepDone = true; setTimeout(function () { openDetail(deep); }, 300); }
+  }
+  /* Google için ürün bilgisi (yapılandırılmış veri) */
+  function ld() {
+    try {
+      var base = 'https://lunabijuteri.com/', old = document.getElementById('ldp'); if (old) old.remove();
+      var s = document.createElement('script'); s.type = 'application/ld+json'; s.id = 'ldp';
+      s.textContent = JSON.stringify({ '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: P.slice(0, 60).map(function (x, i) {
+        return { '@type': 'ListItem', position: i + 1, item: { '@type': 'Product', name: x.n, image: x.img ? base + 'img/' + x.img : undefined, description: x.d || undefined, sku: x.k || undefined, category: CN[x.c] || undefined, url: base + '?urun=' + encodeURIComponent(x.id),
+          brand: { '@type': 'Brand', name: BRAND }, offers: { '@type': 'Offer', price: x.p, priceCurrency: 'TRY', availability: 'https://schema.org/' + (x.sold ? 'OutOfStock' : 'InStock'), url: base + '?urun=' + encodeURIComponent(x.id) } } };
+      }) });
+      document.head.appendChild(s);
+    } catch (e) {}
+  }
 
   /* Havale / EFT bilgisi: panelden düzenlenen settings.json; gelmezse aşağıdaki yedek */
   var PAY = { alici: 'Melih MUTLU', banka: 'QNB', iban: 'TR600011100000000163418626', not: '' };
@@ -942,7 +1310,27 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
     $('#payN').textContent = o.not || ''; $('#payN').hidden = !o.not; $('#pay').hidden = false;
   }
   drawPay(PAY);
-  if (window.fetch) fetch('settings.json?v=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { if (j && j.odeme) drawPay(j.odeme); }).catch(function () {});
+  function shipLine() { return SHIPL > 0 ? tl(SHIPL) + ' ve üzeri siparişlerde kargo bizden.' : SHIPL === 0 ? 'Tüm siparişlerde kargo bizden.' : 'Kargo ücreti sipariş onayında bildirilir.'; }
+  function shipTexts() {
+    var a = $('#annShip'); if (a) a.textContent = SHIPL > 0 ? tl(SHIPL) + ' üzeri kargo bizden' : SHIPL === 0 ? 'Kargo bizden' : "Türkiye'nin her yerine kargo";
+    $('#kargoP').textContent = shipLine() + ' Siparişler 1-2 iş günü içinde kargoda.';
+    $('#sssKargo').textContent = shipLine() + (SHIPL > 0 ? ' Altındaki siparişlerde kargo ücretini onayda bildiririz.' : '');
+  }
+  function drawRev(list) {
+    var L = list.filter(function (r) { return r && r.t; }).slice(0, 12);
+    $('#yorum').hidden = !L.length;
+    $('#revs').innerHTML = L.map(function (r) { return '<figure class="rev"><blockquote>' + esc(clean(r.t, 400)) + '</blockquote><figcaption>' + esc(clean(r.a || 'Müşterimiz', 40)) + (r.s ? '<span>' + esc(clean(r.s, 50)) + '</span>' : '') + '</figcaption></figure>'; }).join('');
+  }
+  function applySet(j) {
+    if (!j) return;
+    if (j.odeme) drawPay(j.odeme);
+    var k = j.kargo; if (k && typeof k.limit === 'number' && k.limit >= -1) { SHIPL = Math.round(k.limit); shipTexts(); upd(); }
+    var a = (Array.isArray(j.duyuru) ? j.duyuru : j.duyuru ? [j.duyuru] : []).map(function (x) { return clean(String(x), 90); }).filter(Boolean).slice(0, 3);
+    if (a.length) $('#ann').innerHTML = a.map(function (x, i) { return (i ? '<i class="a2">✦</i>' : '') + '<span' + (i ? ' class="a2"' : '') + '>' + esc(x) + '</span>'; }).join('');
+    if (Array.isArray(j.yorumlar)) drawRev(j.yorumlar);
+    if (j.vitrin && typeof j.vitrin === 'string') { heroSet = j.vitrin; drawHero(); }
+  }
+  if (window.fetch) fetch('settings.json?v=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(applySet).catch(function () {});
   $('#payC').addEventListener('click', function () {
     var t = $('#payI').getAttribute('data-raw') || '';
     var done = function () { toast('IBAN kopyalandı'); };
@@ -957,8 +1345,8 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
     list = list.filter(function (x) { return x && x.id && x.n && x.c && typeof x.p === 'number'; });
     shown = true; P = list; byId = {};
     P.forEach(function (x, i) { if (!x.m || !x.m.length || !MET[x.m[0]]) x.m = ['silver']; if (x.nm === undefined) x.nm = 1; if (!x.d) x.d = ''; x.tint = TINTS[i % TINTS.length]; byId[x.id] = x; });
-    cart = cart.filter(function (i) { return byId[i.id] && !byId[i.id].sold; }); save(); upd(); render();
-  }).catch(first);
+    cart = cart.filter(function (i) { return byId[i.id] && !byId[i.id].sold; }); cart.forEach(function (i) { i.q = Math.min(i.q, maxQ(byId[i.id])); }); cart = cart.filter(function (i) { return i.q > 0; }); save(); upd(); ready();
+  }).catch(function (e) { if (window.console) console.error(e); first(); });
 
   /* Uygulama olarak yükleme (PWA) */
   var dp = null, ua = navigator.userAgent, IOS = /iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
