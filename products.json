@@ -1,20 +1,5 @@
 [
  {
-  "id": "inci-set",
-  "n": "İnci Kolye Seti",
-  "c": "set",
-  "p": 700,
-  "img": "inci-kolye-seti.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "İnci boncuklu kolye, küpe ve yüzükten oluşan takı seti. Kolye uzatma zincirli,  inci boncuklu Parçalar  ile birlikte fiyatlandırılmıştır.",
-  "k": "ELK004İKKYS",
-  "b": "Set",
-  "sold": false
- },
- {
   "id": "pembe-inci",
   "n": "Pembe İnci Halka Küpe",
   "c": "kupe",
