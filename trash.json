@@ -1,5 +1,20 @@
 [
  {
+  "id": "turkuaz-kelebek",
+  "n": "Turkuaz Kelebek Detaylı Hal Hal",
+  "c": "halhal",
+  "p": 250,
+  "img": "turkuaz-kelebek-halhal.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Turkuaz boncuklar ve ortasında kelebek detay. Uzatma zincirli hal hal.",
+  "k": "ELK0010TKDHH",
+  "sold": false,
+  "del": "2026-12-18T11:32:49.481Z"
+ },
+ {
   "id": "turuncu-kelebek",
   "n": "Turuncu Boncuklu Kelebek Hal Hal",
   "c": "halhal",
