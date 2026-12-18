@@ -150,21 +150,6 @@
   "del": "2026-12-18T18:00:27.226Z"
  },
  {
-  "id": "turuncu-kelebek",
-  "n": "Turuncu Boncuklu Kelebek Hal Hal",
-  "c": "halhal",
-  "p": 250,
-  "img": "turuncu-kelebek-halhal.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Turuncu boncuklar ve ortasında altın renk kelebek. Uzatma zincirli hal hal.",
-  "k": "ELK0022TBKHH",
-  "sold": false,
-  "del": "2026-12-18T18:00:21.124Z"
- },
- {
   "id": "mor-beyaz",
   "n": "Şeffaf Mor ve Beyaz Küpe",
   "c": "kupe",
