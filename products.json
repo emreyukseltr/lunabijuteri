@@ -222,5 +222,19 @@
   "d": "Gri ve lacivert inci boncuklardan esnek yüzük.",
   "k": "ELK0030GLY",
   "sold": false
+ },
+ {
+  "id": "yuzuk-kirmizi",
+  "n": "Kırmızı ve Açık Pembe Yüzük",
+  "c": "yuzuk",
+  "p": 150,
+  "img": "kirmizi-acik-pembe-yuzuk.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Kırmızı ve açık pembe inci boncuklardan esnek yüzük.",
+  "k": "ELK0028KAPY",
+  "sold": false
  }
 ]
