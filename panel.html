@@ -57,6 +57,16 @@ textarea{min-height:80px;resize:vertical}
 .filter button{flex:0 0 auto;border:1px solid var(--line);background:transparent;border-radius:999px;padding:9px 14px;font:500 10.5px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase}
 .filter button[aria-pressed="true"]{background:var(--ink);color:#fffdfb;border-color:var(--ink)}
 [hidden]{display:none!important}
+.xph{display:flex;flex-wrap:wrap;gap:20px 18px;padding-top:8px}
+.xph .t{position:relative;width:72px;height:90px;background:var(--linen) center/cover no-repeat;border:1px solid var(--line)}
+.xph .t button{position:absolute;top:-8px;right:-8px;width:26px;height:26px;border-radius:50%;border:0;background:var(--ink);color:#fffdfb;font-size:15px;line-height:26px;padding:0}
+.xph .t .mv{left:-8px;right:auto;font-size:12px}
+.xph .add{display:grid;place-items:center;width:72px;height:90px;border:1px dashed var(--mut);color:var(--mut);font-size:26px;margin:0;letter-spacing:0;cursor:pointer}
+.revl .it{grid-template-columns:1fr}
+.revl .it p{color:var(--ink);font-size:14.5px}
+.revl .it small{display:block;color:var(--mut);font-size:12.5px;margin-top:4px}
+.sec-h{font:400 22px/1.2 var(--serif);margin:26px 0 2px;letter-spacing:0;text-transform:none;color:var(--ink)}
+.card .sec-h:first-child{margin-top:0}
 .it.pick{grid-template-columns:28px 64px 1fr}
 .it .ck{width:22px;height:22px;margin:0;accent-color:var(--acc)}
 .bar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
@@ -104,7 +114,7 @@ details.paste summary{cursor:pointer;font:500 10.5px/1.4 var(--sans);letter-spac
   <button type="button" role="tab" data-t="urun" aria-selected="true">Ürünler &amp; stok</button>
   <button type="button" role="tab" data-t="siparis" aria-selected="false">Siparişler<span class="n" id="tnO">0</span></button>
   <button type="button" role="tab" data-t="uretim" aria-selected="false">Üretim<span class="n" id="tnU">0</span></button>
-  <button type="button" role="tab" data-t="odeme" aria-selected="false">Havale / EFT</button>
+  <button type="button" role="tab" data-t="odeme" aria-selected="false">Site ayarları</button>
 </div></nav>
 
 <main class="wrap">
@@ -151,6 +161,15 @@ details.paste summary{cursor:pointer;font:500 10.5px/1.4 var(--sans);letter-spac
         <div><label for="m">Renk</label><select id="m"><option value="gold">Altın renk</option><option value="silver">Gümüş renk</option></select></div>
         <div><label for="k">Stok kodu</label><input id="k" maxlength="30" placeholder="ELK0031"></div>
       </div>
+      <div class="row">
+        <div><label for="op">Eski fiyat (indirim)</label><input id="op" type="number" inputmode="numeric" min="0" step="1" placeholder="Boş = indirim yok"></div>
+        <div><label for="b">Rozet</label><select id="b"><option value="">Yok</option><option value="Çok sevilen">Çok sevilen</option><option value="Sınırlı üretim">Sınırlı üretim</option><option value="Hediyelik">Hediyelik</option><option value="Kişiye özel">Kişiye özel</option><option value="Yeni">Yeni</option></select></div>
+      </div>
+      <p class="hint" style="margin-top:6px">İndirim yapmak için eski fiyatı yazın: sitede üstü çizili görünür ve "%… indirim" etiketi kendiliğinden çıkar. Yeni eklenen ürünler 3 hafta boyunca "Yeni" etiketiyle görünür.</p>
+      <label>Ek fotoğraflar (isteğe bağlı, en fazla 5)</label>
+      <div class="xph" id="xph"></div>
+      <input id="xfile" type="file" accept="image/*" multiple hidden>
+      <p class="hint" style="margin-top:6px">Takının farklı açılardan ya da üzerinde çekilmiş fotoğrafları. Müşteri ürüne dokununca kaydırarak görür.</p>
       <label for="st">Stok adedi</label>
       <input id="st" type="number" inputmode="numeric" min="0" max="9999" step="1" placeholder="Boş bırakırsanız stok takibi yapılmaz">
       <p class="hint" style="margin-top:6px">Stok 0 olunca ürün sitede kendiliğinden "Tükendi" görünür. Siparişe göre ürettiğiniz ürünlerde boş bırakabilirsiniz.</p>
@@ -230,6 +249,38 @@ details.paste summary{cursor:pointer;font:500 10.5px/1.4 var(--sans);letter-spac
    </div>
 
    <div data-tab="odeme" hidden>
+    <h2>Site ayarları</h2>
+    <form class="card" id="siteF" novalidate>
+      <h3 class="sec-h">Duyuru şeridi</h3>
+      <p class="hint" style="margin-top:4px">Sitenin en üstünde kayan kısa yazılar. Örn. "Yılbaşına özel hediye paketi ücretsiz". Boş bırakırsanız kargo bilgisi görünür.</p>
+      <input id="a1" maxlength="80" placeholder="1. duyuru" style="margin-top:10px">
+      <input id="a2" maxlength="80" placeholder="2. duyuru (isteğe bağlı)" style="margin-top:8px">
+      <input id="a3" maxlength="80" placeholder="3. duyuru (isteğe bağlı)" style="margin-top:8px">
+
+      <h3 class="sec-h">Ücretsiz kargo</h3>
+      <label for="kL">Kaç TL ve üzeri siparişte kargo ücretsiz?</label>
+      <input id="kL" type="number" inputmode="numeric" min="0" step="1" placeholder="750">
+      <p class="hint" style="margin-top:6px">0 yazarsanız her sipariş ücretsiz kargo olur. Boş bırakırsanız ücretsiz kargo yazısı hiç görünmez. Sepette "ücretsiz kargoya … TL kaldı" çubuğu buna göre çalışır.</p>
+
+      <h3 class="sec-h">Giriş fotoğrafı</h3>
+      <label for="vU">Sitenin girişinde büyük görünen takı</label>
+      <select id="vU"></select>
+
+      <h3 class="sec-h">Müşteri yorumları</h3>
+      <p class="hint" style="margin-top:4px">Müşterilerinizin size gerçekten yazdığı yorumları ekleyin (izinleriyle). Hiç yorum yoksa bölüm sitede görünmez.</p>
+      <div class="list revl" id="revL" style="margin-top:10px"></div>
+      <label for="rT">Yorum</label>
+      <textarea id="rT" maxlength="240" style="min-height:60px" placeholder="Örn. Küpeler fotoğraftakinden de güzel geldi."></textarea>
+      <div class="row">
+        <div><label for="rA">Adı</label><input id="rA" maxlength="30" placeholder="Ayşe K."></div>
+        <div><label for="rS">Şehir / ürün</label><input id="rS" maxlength="40" placeholder="Bursa"></div>
+      </div>
+      <button class="btn sm sec" id="rAdd" type="button" style="margin-top:10px">+ Yorumu listeye ekle</button>
+
+      <button class="btn" id="siteSave" type="submit" style="width:100%;margin-top:22px">Site ayarlarını kaydet</button>
+      <p class="hint">Kaydettikten sonra birkaç dakika içinde sitede görünür.</p>
+    </form>
+
     <h2>Havale / EFT bilgileri</h2>
     <form class="card" id="payF" novalidate>
       <label for="pA">Alıcı adı soyadı</label>
@@ -255,7 +306,7 @@ details.paste summary{cursor:pointer;font:500 10.5px/1.4 var(--sans);letter-spac
   var CATS = [['kupe', 'Küpe'], ['bileklik', 'Bileklik'], ['halhal', 'Hal Hal'], ['yuzuk', 'Yüzük'], ['set', 'Set'], ['tesbih', 'Tesbih'], ['gozluk', 'Gözlük Askısı']];
   var CN = {}; CATS.forEach(function (c) { CN[c[0]] = c[1]; });
   var $ = function (s) { return document.querySelector(s); };
-  var KEY = '', P = [], SHA = '', edit = null, blob = null, flt = 'all', busy = false, T = [], TSHA = null, pick = null;
+  var KEY = '', P = [], SHA = '', edit = null, blob = null, XS = [], flt = 'all', busy = false, T = [], TSHA = null, pick = null;
 
   function msg(t, kind, ms) { var m = $('#msg'); m.textContent = t; m.className = 'msg on ' + (kind || ''); clearTimeout(msg.t); msg.t = setTimeout(function () { m.className = 'msg'; }, ms || 3200); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -351,7 +402,7 @@ details.paste summary{cursor:pointer;font:500 10.5px/1.4 var(--sans);letter-spac
     $('#list').innerHTML = P.map(function (x, i) { return [x, i]; }).filter(function (a) { return fltOk(a[0]); }).map(function (a) {
       var x = a[0], i = a[1];
       if (pick) return '<label class="it pick' + (x.sold ? ' sold' : '') + '" style="margin:0;color:inherit;font-weight:400"><input type="checkbox" class="ck" data-k="' + esc(x.id) + '"' + (pick[x.id] ? ' checked' : '') + '><img src="img/' + esc(x.img) + '" alt="" loading="lazy"><div><h3>' + esc(x.n) + '</h3><p>' + (x.p || 0).toLocaleString('tr-TR') + ' TL · ' + esc(CN[x.c] || x.c) + '</p></div></label>';
-      return '<div class="it' + (x.sold ? ' sold' : '') + '"><img src="img/' + esc(x.img) + '" alt="" loading="lazy"><div><h3>' + esc(x.n) + (x.sold ? '<span class="tag">Tükendi</span>' : '') + '</h3><p>' + (x.p || 0).toLocaleString('tr-TR') + ' TL · ' + esc(CN[x.c] || x.c) + (x.k ? ' · ' + esc(x.k) : '') + '</p>' + stPill(x, i) + '</div>' +
+      return '<div class="it' + (x.sold ? ' sold' : '') + '"><img src="img/' + esc(x.img) + '" alt="" loading="lazy"><div><h3>' + esc(x.n) + (x.sold ? '<span class="tag">Tükendi</span>' : '') + '</h3><p>' + (x.op > x.p ? '<s>' + x.op.toLocaleString('tr-TR') + '</s> ' : '') + (x.p || 0).toLocaleString('tr-TR') + ' TL · ' + esc(CN[x.c] || x.c) + (x.k ? ' · ' + esc(x.k) : '') + (x.b ? ' · ' + esc(x.b) : '') + (x.imgs && x.imgs.length ? ' · ' + (x.imgs.length + 1) + ' foto' : '') + '</p>' + stPill(x, i) + '</div>' +
         '<div class="acts"><button class="btn sm sec" data-e="' + i + '">Düzenle</button><button class="btn sm sec" data-s="' + i + '">' + (x.sold ? 'Satışa aç' : 'Tükendi yap') + '</button>' +
         (i > 0 ? '<button class="btn sm sec" data-u="' + i + '" aria-label="Yukarı taşı">↑</button>' : '') + '<button class="btn sm sec" data-x="' + i + '" style="color:var(--bad)">Sil</button></div></div>';
     }).join('') || (P.length ? '<p class="empty">Bu listede ürün yok.</p>' : '<p class="empty">Henüz ürün yok. Yukarıdan yeni ürün ekleyebilir ya da aşağıdaki "Silinen ürünler" bölümünden geri getirebilirsiniz.</p>');
@@ -359,13 +410,15 @@ details.paste summary{cursor:pointer;font:500 10.5px/1.4 var(--sans);letter-spac
   }
 
   function resetForm() {
-    edit = null; blob = null; $('#f').reset(); $('#c').value = 'kupe'; $('#m').value = 'gold';
+    edit = null; blob = null; XS = []; drawXS(); $('#f').reset(); $('#c').value = 'kupe'; $('#m').value = 'gold';
     var ph = $('#ph'); ph.style.backgroundImage = ''; ph.classList.remove('has');
     $('#fTitle').textContent = 'Yeni ürün ekle'; $('#save').textContent = 'Kaydet'; $('#cancel').hidden = true;
   }
   function fill(i) {
     var x = P[i]; edit = x.id; blob = null;
     $('#n').value = x.n; $('#p').value = x.p; $('#c').value = x.c; $('#m').value = (x.m && x.m[0]) || 'gold'; $('#k').value = x.k || ''; $('#d').value = x.d || ''; $('#st').value = hasSt(x) ? x.st : '';
+    $('#op').value = x.op || ''; $('#b').value = x.b || ''; if ($('#b').value !== (x.b || '')) { var oo = document.createElement('option'); oo.value = oo.textContent = x.b; $('#b').appendChild(oo); $('#b').value = x.b; }
+    XS = (Array.isArray(x.imgs) ? x.imgs : []).map(function (nm) { return { name: nm }; }); drawXS();
     var ph = $('#ph'); ph.style.backgroundImage = 'url("img/' + x.img + '")'; ph.classList.add('has');
     $('#fTitle').textContent = 'Ürünü düzenle'; $('#save').textContent = 'Değişiklikleri kaydet'; $('#cancel').hidden = false;
     scrollTo({ top: 0, behavior: 'smooth' });
@@ -385,6 +438,24 @@ details.paste summary{cursor:pointer;font:500 10.5px/1.4 var(--sans);letter-spac
   });
   $('#cancel').addEventListener('click', resetForm);
 
+  /* Ek fotoğraflar */
+  function drawXS() {
+    var h = XS.map(function (o, i) { return '<div class="t" style="background-image:url(\'' + (o.url || 'img/' + encodeURI(o.name)) + '\')"><button type="button" data-xr="' + i + '" aria-label="Fotoğrafı kaldır">×</button>' + (i ? '<button type="button" class="mv" data-xm="' + i + '" aria-label="Öne al">←</button>' : '') + '</div>'; }).join('');
+    if (XS.length < 5) h += '<label class="add" for="xfile" aria-label="Fotoğraf ekle">+</label>';
+    $('#xph').innerHTML = h;
+  }
+  drawXS();
+  $('#xfile').addEventListener('change', function () {
+    var fs = Array.prototype.slice.call(this.files || [], 0, 5 - XS.length); this.value = '';
+    fs.reduce(function (pr, f) { return pr.then(function () { return shrink(f).then(function (b) { XS.push({ blob: b, url: URL.createObjectURL(b) }); }); }); }, Promise.resolve())
+      .then(drawXS, function () { drawXS(); msg('Bir fotoğraf açılamadı, başka bir fotoğraf deneyin.', 'bad'); });
+  });
+  $('#xph').addEventListener('click', function (e) {
+    var r = e.target.closest('[data-xr]'), m = e.target.closest('[data-xm]');
+    if (r) { XS.splice(+r.getAttribute('data-xr'), 1); drawXS(); }
+    if (m) { var i = +m.getAttribute('data-xm'), t = XS[i - 1]; XS[i - 1] = XS[i]; XS[i] = t; drawXS(); }
+  });
+
   $('#f').addEventListener('submit', function (e) {
     e.preventDefault(); if (busy) return;
     var n = $('#n').value.trim(), p = Math.round(+$('#p').value);
@@ -395,17 +466,30 @@ details.paste summary{cursor:pointer;font:500 10.5px/1.4 var(--sans);letter-spac
     if (!data.k) delete data.k;
     var stRaw = $('#st').value.trim(), stv = stRaw === '' ? '' : Math.round(+stRaw);
     if (stv !== '' && !(stv >= 0 && stv <= 9999)) return msg('Stok adedini doğru yazın.', 'bad');
+    var opRaw = $('#op').value.trim(), opv = opRaw === '' ? 0 : Math.round(+opRaw), bv = $('#b').value;
+    if (opv && !(opv > p)) return msg('Eski fiyat, yeni fiyattan yüksek olmalı. İndirim yoksa boş bırakın.', 'bad', 5000);
     lock(true, 'Kaydediliyor…');
     var up = Promise.resolve(null);
     if (blob) {
       var name = slug(n) + '-' + Date.now().toString(36) + '.jpg';
       up = blobB64(blob).then(function (c) { return gh('img/' + name, { method: 'PUT', body: { message: 'Panel: foto ' + name, content: c, branch: BR } }); }).then(function () { return name; });
     }
+    var xsNames = [];
+    up = up.then(function (img) {
+      return XS.reduce(function (pr, o, i) {
+        return pr.then(function () {
+          if (!o.blob) { xsNames.push(o.name); return; }
+          var nm = slug(n) + '-' + Date.now().toString(36) + '-' + (i + 1) + '.jpg';
+          return blobB64(o.blob).then(function (c) { return gh('img/' + nm, { method: 'PUT', body: { message: 'Panel: ek foto ' + nm, content: c, branch: BR } }); }).then(function () { o.name = nm; delete o.blob; xsNames.push(nm); });
+        });
+      }, Promise.resolve()).then(function () { return img; });
+    });
+    function extra(x) { if (opv) x.op = opv; else delete x.op; if (bv) { x.b = bv; if (bv === 'Çok sevilen') x.hot = 1; else delete x.hot; } else { delete x.b; delete x.hot; } if (xsNames.length) x.imgs = xsNames.slice(); else delete x.imgs; }
     up.then(function (img) {
       var id = edit;
       return commit(edit ? 'ürün düzenlendi: ' + n : 'yeni ürün: ' + n, function () {
-        if (id) { var x = P.filter(function (y) { return y.id === id; })[0]; if (!x) throw new Error('kayıp'); var hadSt = hasSt(x); for (var k in data) x[k] = data[k]; if (!data.k) delete x.k; if (img) x.img = img; if (stv === '') { delete x.st; if (hadSt && x.sold) x.sold = false; } else { x.st = stv; x.sold = stv <= 0; } }
-        else { var nid = slug(n), j = 2; while (P.some(function (y) { return y.id === nid; })) nid = slug(n) + '-' + j++; P.unshift({ id: nid, n: data.n, c: data.c, p: data.p, img: img, nm: 1, m: data.m, d: data.d, k: data.k, sold: false }); if (!data.k) delete P[0].k; if (stv !== '') { P[0].st = stv; P[0].sold = stv <= 0; } }
+        if (id) { var x = P.filter(function (y) { return y.id === id; })[0]; if (!x) throw new Error('kayıp'); var hadSt = hasSt(x); for (var k in data) x[k] = data[k]; if (!data.k) delete x.k; if (img) x.img = img; extra(x); if (stv === '') { delete x.st; if (hadSt && x.sold) x.sold = false; } else { x.st = stv; x.sold = stv <= 0; } }
+        else { var nid = slug(n), j = 2; while (P.some(function (y) { return y.id === nid; })) nid = slug(n) + '-' + j++; P.unshift({ id: nid, n: data.n, c: data.c, p: data.p, img: img, nm: 1, m: data.m, d: data.d, k: data.k, sold: false, t: new Date().toISOString() }); if (!data.k) delete P[0].k; extra(P[0]); if (stv !== '') { P[0].st = stv; P[0].sold = stv <= 0; } }
       });
     }).then(function () { lock(false); msg(edit ? 'Ürün güncellendi. Birkaç dakika içinde sitede görünür.' : 'Ürün eklendi. Birkaç dakika içinde sitede görünür.', 'ok', 4500); resetForm(); })
       .catch(fail);
@@ -464,10 +548,48 @@ details.paste summary{cursor:pointer;font:500 10.5px/1.4 var(--sans);letter-spac
   var BANKS = {'00010':'Ziraat Bankası','00012':'Halkbank','00015':'VakıfBank','00032':'TEB','00046':'Akbank','00059':'Şekerbank','00062':'Garanti BBVA','00064':'İş Bankası','00067':'Yapı Kredi','00099':'ING','00103':'Fibabanka','00111':'QNB','00123':'HSBC','00134':'DenizBank','00146':'Odeabank','00203':'Albaraka Türk','00205':'Kuveyt Türk','00206':'Türkiye Finans','00209':'Ziraat Katılım','00210':'Vakıf Katılım'}, autoB = '';
   $('#pI').addEventListener('input', function () { var ib = this.value.replace(/\s+/g, '').toUpperCase(), nm = /^TR\d{7}/.test(ib) ? BANKS[ib.slice(4, 9)] : ''; var cur = $('#pB').value.trim(); if (nm && (!cur || cur === autoB)) { $('#pB').value = nm; autoB = nm; } });
   function ibanOk(ib) { if (!/^TR\d{24}$/.test(ib)) return false; var r = ib.slice(4) + ib.slice(0, 4), n = '', m = 0, i; for (i = 0; i < r.length; i++) n += isNaN(r[i]) ? (r.charCodeAt(i) - 55) : r[i]; for (i = 0; i < n.length; i++) m = (m * 10 + +n[i]) % 97; return m === 1; }
-  function loadSet() {
-    return gh('settings.json').then(function (j) { SSHA = j.sha; SET = JSON.parse(unb64(j.content)) || {}; }, function (e) { if (e && e.message === 'auth') throw e; SSHA = ''; SET = {}; })
-      .then(function () { var o = SET.odeme || {}; $('#pA').value = o.alici || ''; $('#pB').value = o.banka || ''; $('#pI').value = String(o.iban || '').replace(/(.{4})/g, '$1 ').trim(); $('#pN').value = o.not || ''; });
+  function getSet() {
+    return gh('settings.json').then(function (j) { SSHA = j.sha; SET = JSON.parse(unb64(j.content)) || {}; }, function (e) { if (e && e.message === 'auth') throw e; SSHA = ''; SET = {}; });
   }
+  function fillPay() { var o = SET.odeme || {}; $('#pA').value = o.alici || ''; $('#pB').value = o.banka || ''; $('#pI').value = String(o.iban || '').replace(/(.{4})/g, '$1 ').trim(); $('#pN').value = o.not || ''; }
+  var REV = [];
+  function fillSite() {
+    var d = SET.duyuru; d = Array.isArray(d) ? d : d ? [d] : [];
+    $('#a1').value = d[0] || ''; $('#a2').value = d[1] || ''; $('#a3').value = d[2] || '';
+    var k = SET.kargo, l = k && typeof k.limit === 'number' ? k.limit : 750; $('#kL').value = l < 0 ? '' : l;
+    $('#vU').innerHTML = '<option value="">Otomatik (ilk ürün)</option>' + P.filter(function (x) { return !x.sold; }).map(function (x) { return '<option value="' + esc(x.id) + '">' + esc(x.n) + '</option>'; }).join('');
+    $('#vU').value = SET.vitrin || ''; if ($('#vU').value !== (SET.vitrin || '')) $('#vU').value = '';
+    REV = (Array.isArray(SET.yorumlar) ? SET.yorumlar : []).map(function (r) { return { a: r.a || '', t: r.t || '', s: r.s || '' }; }); drawRev();
+  }
+  function drawRev() {
+    $('#revL').innerHTML = REV.map(function (r, i) { return '<div class="it"><div><p>“' + esc(r.t) + '”</p><small>' + esc(r.a) + (r.s ? ' · ' + esc(r.s) : '') + '</small></div><div class="acts"><button type="button" class="btn sm sec" data-rd="' + i + '" style="color:var(--bad)">Kaldır</button></div></div>'; }).join('') || '<p class="empty">Henüz yorum eklenmedi.</p>';
+  }
+  function loadSet() { return getSet().then(function () { fillPay(); fillSite(); }); }
+  function putSet(note) {
+    var body = { message: 'Panel: ' + note, content: b64(JSON.stringify(SET, null, 1) + '\n'), branch: BR }; if (SSHA) body.sha = SSHA;
+    return gh('settings.json', { method: 'PUT', body: body }).then(function (r) { SSHA = r.content.sha; });
+  }
+  $('#rAdd').addEventListener('click', function () {
+    var t = $('#rT').value.trim(), a = $('#rA').value.trim(), s = $('#rS').value.trim();
+    if (!t) return msg('Yorum metnini yazın.', 'bad'); if (!a) return msg('Yorumu yazan kişinin adını yazın.', 'bad');
+    REV.unshift({ a: a, t: t, s: s }); $('#rT').value = $('#rA').value = $('#rS').value = ''; drawRev(); msg('Listeye eklendi. Kaydetmeyi unutmayın.', 'ok');
+  });
+  $('#revL').addEventListener('click', function (e) { var b = e.target.closest('[data-rd]'); if (!b) return; REV.splice(+b.getAttribute('data-rd'), 1); drawRev(); msg('Kaldırıldı. Kaydetmeyi unutmayın.', 'ok'); });
+  $('#siteF').addEventListener('submit', function (e) {
+    e.preventDefault(); if (busy) return;
+    if ($('#rT').value.trim()) return msg('Yazdığınız yorumu önce "+ Yorumu listeye ekle" ile ekleyin.', 'bad', 5000);
+    var d = [$('#a1').value.trim(), $('#a2').value.trim(), $('#a3').value.trim()].filter(Boolean), kr = $('#kL').value.trim(), kl = kr === '' ? -1 : Math.round(+kr), v = $('#vU').value, rv = REV.slice();
+    if (!(kl >= -1)) return msg('Kargo tutarını doğru yazın.', 'bad');
+    busy = true; $('#siteSave').disabled = true; $('#siteSave').textContent = 'Kaydediliyor…';
+    var done = function (ok, er) { busy = false; $('#siteSave').disabled = false; $('#siteSave').textContent = 'Site ayarlarını kaydet'; if (ok) msg('Site ayarları kaydedildi. Birkaç dakika içinde sitede görünür.', 'ok', 4500); else fail(er); };
+    getSet().then(function () {
+      if (d.length) SET.duyuru = d; else delete SET.duyuru;
+      SET.kargo = { limit: kl };
+      if (v) SET.vitrin = v; else delete SET.vitrin;
+      if (rv.length) SET.yorumlar = rv; else delete SET.yorumlar;
+      return putSet('site ayarları');
+    }).then(function () { fillSite(); done(true); }, function (er) { done(false, er); });
+  });
   $('#payF').addEventListener('submit', function (e) {
     e.preventDefault(); if (busy) return;
     var ib = $('#pI').value.replace(/\s+/g, '').toUpperCase(), a = $('#pA').value.trim(), bk = $('#pB').value.trim(), nt = $('#pN').value.trim();
@@ -475,11 +597,10 @@ details.paste summary{cursor:pointer;font:500 10.5px/1.4 var(--sans);letter-spac
     if (ib && !a) return msg('Alıcı adını yazın.', 'bad');
     busy = true; $('#paySave').disabled = true; $('#paySave').textContent = 'Kaydediliyor…';
     var done = function (ok, er) { busy = false; $('#paySave').disabled = false; $('#paySave').textContent = 'Ödeme bilgilerini kaydet'; if (ok) msg(ib ? 'Ödeme bilgileri kaydedildi. Birkaç dakika içinde sitede görünür.' : 'IBAN kaldırıldı; bölüm sitede gizlenecek.', 'ok', 4500); else fail(er); };
-    loadSet().then(function () {
+    getSet().then(function () {
       SET.odeme = { alici: a, banka: bk, iban: ib, not: nt };
-      var body = { message: 'Panel: ödeme bilgileri', content: b64(JSON.stringify(SET, null, 1) + '\n'), branch: BR }; if (SSHA) body.sha = SSHA;
-      return gh('settings.json', { method: 'PUT', body: body });
-    }).then(function (r) { SSHA = r.content.sha; return loadSet(); }).then(function () { done(true); }, function (er) { done(false, er); });
+      return putSet('ödeme bilgileri');
+    }).then(function () { fillPay(); done(true); }, function (er) { done(false, er); });
   });
 
   /* Şifre ile giriş: erişim anahtarı panel-key.json içinde şifreyle kilitli durur (PBKDF2 + AES-GCM) */
@@ -629,10 +750,11 @@ details.paste summary{cursor:pointer;font:500 10.5px/1.4 var(--sans);letter-spac
       var y = (code && P.filter(function (z) { return (z.k || '').toLocaleUpperCase('tr') === code.toLocaleUpperCase('tr'); })[0]) || P.filter(function (z) { return z.n.toLocaleLowerCase('tr') === name.toLocaleLowerCase('tr'); })[0];
       if (y) { addLn(y.id, q); found++; } else miss.push(name);
     });
-    var ad = t.match(/Ad Soyad:\s*(.+)/), il = t.match(/İl \/ İlçe:\s*(.+)/), nt = t.match(/Not:\s*(.+)/);
+    var ad = t.match(/Ad Soyad:\s*(.+)/), il = t.match(/İl \/ İlçe:\s*(.+)/), adr = t.match(/Adres:\s*(.+)/), od = t.match(/Ödeme:\s*(.+)/), hp = /Hediye paketi:\s*İstiyorum/.test(t), nt = t.match(/Not:\s*(.+)/);
     if (ad) $('#oAd').value = ad[1].trim();
-    if (il) $('#oAdr').value = il[1].trim();
-    if (nt) $('#oNot').value = nt[1].trim();
+    if (il || adr) $('#oAdr').value = [adr && adr[1].trim(), il && il[1].trim()].filter(Boolean).join(' – ');
+    var notes = [od && 'Ödeme: ' + od[1].trim(), hp && 'Hediye paketi istiyor', nt && nt[1].trim()].filter(Boolean);
+    if (notes.length) $('#oNot').value = notes.join(' · ');
     if (!document.querySelector('#oLines .ln')) addLn();
     totTouched = false; calcTot();
     msg(found ? found + ' ürün eklendi.' + (miss.length ? ' Bulunamayan: ' + miss.join(', ') : ' Telefonu ve adresi kontrol edin.') : 'Mesajda ürün bulunamadı. Ürünleri elle seçin.', found ? 'ok' : 'bad', 5000);

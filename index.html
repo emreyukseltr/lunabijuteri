@@ -1112,7 +1112,7 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
     L.push('');
     if (form.n) L.push('Ad Soyad: ' + form.n);
     if (form.c) L.push('İl / İlçe: ' + form.c);
-    if (form.a) L.push('Adres: ' + form.a);
+    if (form.a) L.push('Adres: ' + form.a.replace(/\s*\n+\s*/g, ', '));
     L.push('Ödeme: ' + form.o);
     if (gift) L.push('Hediye paketi: İstiyorum');
     if (form.t) L.push('Not: ' + form.t);
