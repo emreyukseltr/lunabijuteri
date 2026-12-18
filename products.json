@@ -112,20 +112,6 @@
   "sold": false
  },
  {
-  "id": "halka-kupe",
-  "n": "Yeşil Beyaz Halka Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "yesil-beyaz-halka-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Yeşil boncuklar ve beyaz ara pullardan büyük halka küpe, gümüş renk kancalı. Fiyat çift içindir.",
-  "k": "ELK0022YBHK",
-  "sold": false
- },
- {
   "id": "inci-set",
   "n": "İnci Kolye Seti",
   "c": "set",
@@ -138,6 +124,20 @@
   "d": "İnci boncuklu kolye, küpe ve yüzükten oluşan takı seti. Kolye uzatma zincirli,  inci boncuklu Parçalar  ile birlikte fiyatlandırılmıştır.",
   "k": "ELK0015İKS-",
   "b": "Set",
+  "sold": false
+ },
+ {
+  "id": "halka-kupe",
+  "n": "Yeşil Beyaz Halka Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "yesil-beyaz-halka-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Yeşil boncuklar ve beyaz ara pullardan büyük halka küpe, gümüş renk kancalı. Fiyat çift içindir.",
+  "k": "ELK0022YBHK",
   "sold": false
  },
  {
