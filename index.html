@@ -6,7 +6,7 @@
 <title>Luna Bijuteri — El yapımı takılar · Bursa</title>
 <link rel="canonical" href="https://lunabijuteri.com/">
 <meta name="description" content="Luna Bijuteri: el yapımı kolye, küpe ve bileklikler. Her alışveriş bir cana destek; gelirlerimiz sokak hayvanlarının tedavi ve mama ihtiyaçlarına gidiyor.">
-<meta name="theme-color" content="#8e4f5a">
+<meta name="theme-color" content="#1a1514">
 <link rel="manifest" id="mf" href="img/luna.webmanifest">
 <link rel="apple-touch-icon" id="ati" href="img/luna-180.png">
 <meta name="mobile-web-app-capable" content="yes">
@@ -63,8 +63,10 @@ img,svg{display:block;max-width:100%}
 @media (max-width:519px){.ann .a1,.ann .a2{display:none}}
 
 /* Üst bar */
-.top{position:sticky;top:0;z-index:40;background:var(--porcelain);border-bottom:1px solid transparent;transition:border-color .3s}
-.top.sc{border-color:var(--hair)}
+.top{position:sticky;top:0;z-index:40;background:#1a1514;color:var(--paper);border-bottom:1px solid rgba(243,211,207,.12);transition:border-color .3s}
+.top.sc{border-color:rgba(243,211,207,.2)}
+.top .cnt{background:var(--paper);color:var(--ink)}
+.top .nav-d a:hover{border-color:#f3d3cf}
 .top .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;height:68px}
 .logo{grid-column:2;display:flex;align-items:center;justify-content:center;text-decoration:none;min-width:0}
 .mono{display:none}
@@ -88,27 +90,62 @@ img,svg{display:block;max-width:100%}
   .cart-btn .lbl{display:inline}
 }
 
-/* Hero */
-.hero{padding:28px 0 0}
-.hero .wrap{display:grid;gap:28px}
-.hero-t{animation:rise .9s var(--ease) both}
-.hero h1{font-weight:300;font-size:clamp(50px,15vw,112px);line-height:.95;letter-spacing:-.025em;margin:16px 0 20px}
-.hero h1 em{display:block}
-.lead{color:var(--ink2);font-size:15.5px;font-weight:300;max-width:30em}
-.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+/* Hero: gece vitrini + kemer çerçeve */
+.hero{position:relative;overflow:hidden;background:radial-gradient(60% 55% at 72% 46%,rgba(176,112,122,.38),transparent 70%),radial-gradient(50% 40% at 10% 100%,rgba(142,79,90,.28),transparent 70%),#1a1514;color:var(--paper);isolation:isolate}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.5;background-image:radial-gradient(rgba(255,240,236,.5) .6px,transparent .7px);background-size:22px 22px;-webkit-mask-image:radial-gradient(70% 60% at 70% 45%,#000,transparent 75%);mask-image:radial-gradient(70% 60% at 70% 45%,#000,transparent 75%)}
+.hero-in{display:grid;grid-template-areas:"t" "a" "r";gap:30px;padding-top:40px;padding-bottom:56px}
+.hero-t{grid-area:t}.hero-art{grid-area:a}.hero-r{grid-area:r}
+.hero .eyebrow{color:rgba(255,253,251,.66);display:flex;align-items:center;gap:12px}
+.hero .eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
+.hero h1{font-weight:300;font-size:clamp(52px,15.5vw,132px);line-height:.9;letter-spacing:-.035em;margin:18px 0 0;color:var(--paper)}
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em;margin-bottom:-.1em}
+.hero h1 .w>span{display:inline-block;transform:translateY(108%);animation:up 1.1s var(--ease) forwards}
+.hero h1 .w:nth-child(2)>span{animation-delay:.1s}.hero h1 .w:nth-child(3)>span{animation-delay:.2s}.hero h1 .w:nth-child(4)>span{animation-delay:.32s}
+.hero h1 em{display:block;font-weight:300}
+.hero h1 em>span{background:linear-gradient(100deg,#f6dcd7 0%,#d9a3a9 45%,#f6dcd7 70%,#c98f97 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:up 1.1s .32s var(--ease) forwards,sheen 6s ease-in-out 1.6s infinite}
+@keyframes sheen{50%{background-position:100% 0}}
+@keyframes up{to{transform:none}}
+.hero-art{position:relative;justify-self:center;width:min(66vw,420px);opacity:0;animation:fadeup 1.3s .25s var(--ease) forwards}
+.hero-v{position:relative;aspect-ratio:3/4;border-radius:999px 999px 0 0;overflow:hidden;background:#2a2120;box-shadow:0 40px 90px rgba(0,0,0,.45)}
+.hero-v img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.1);animation:settle 3s var(--ease) forwards}
+.hero-v::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,244,240,.35) 50%,transparent 65%);transform:translateX(-130%);animation:glint 2.4s 1.3s var(--ease) forwards}
+.hero-art::before{content:"";position:absolute;inset:-14px -14px 0;border:1px solid rgba(243,211,207,.35);border-bottom:0;border-radius:999px 999px 0 0;pointer-events:none}
+.hero-art .plate{position:absolute;left:-14px;right:-14px;bottom:-1px;height:1px;background:rgba(243,211,207,.35)}
+@keyframes glint{to{transform:translateX(130%)}}
+@keyframes settle{to{transform:scale(1)}}
+.lead{color:rgba(255,253,251,.76);font-size:15.5px;font-weight:300;max-width:30em;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;opacity:0;animation:fadeup 1s .75s var(--ease) forwards}
 @media (max-width:859px){.cta .btn{flex:1 1 200px}}
-.hero-v{position:relative;margin:0 calc(var(--pad)*-1);aspect-ratio:4/5;max-height:78svh;background:var(--linen);overflow:hidden;animation:fade 1.2s .15s var(--ease) both}
-.hero-v img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.04);animation:settle 2.4s var(--ease) both}
-.hero-v .cap{position:absolute;left:16px;bottom:14px;color:var(--paper);font:500 10.5px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+.hero .btn{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.hero .btn:hover{background:#f3d3cf;border-color:#f3d3cf}
+.hero .btn.ghost{background:transparent;color:var(--paper);border-color:rgba(255,253,251,.55)}
+.hero .btn.ghost:hover{background:var(--paper);color:var(--ink)}
+@keyframes fadeup{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 @keyframes rise{from{opacity:0;transform:translateY(8px)}}
 @keyframes fade{from{opacity:0}}
-@keyframes settle{to{transform:none}}
+.seal{position:absolute;left:-30px;bottom:18%;width:104px;height:104px;border-radius:50%;background:#1a1514;color:var(--paper);box-shadow:0 0 0 1px rgba(243,211,207,.3)}
+.seal svg{width:100%;height:100%;animation:spin 26s linear infinite}
+.seal text{font:500 9.4px var(--sans);letter-spacing:.3em;text-transform:uppercase;fill:currentColor}
+.seal b{position:absolute;inset:0;display:grid;place-items:center;font:300 italic 30px/1 var(--serif);color:#f3d3cf}
+@keyframes spin{to{transform:rotate(360deg)}}
+.cue{display:none}
+@media (max-width:400px){.seal{width:86px;height:86px;left:-18px}.seal b{font-size:24px}}
 @media (min-width:860px){
-  .hero{padding:56px 0 0}
-  .hero .wrap{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:64px;align-items:end}
-  .hero-v{margin:0;max-height:none}
-  .hero-t{padding-bottom:12px}
+  .hero-in{grid-template-areas:"t a" "r a";grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);column-gap:56px;row-gap:0;align-items:end;padding-top:72px;padding-bottom:88px;min-height:min(820px,calc(100svh - 116px))}
+  .hero-t{align-self:end}
+  .hero-r{align-self:start;padding-top:28px}
+  .hero-art{width:100%;max-width:440px;align-self:center;justify-self:end}
+  .seal{width:128px;height:128px;left:-64px}
 }
+
+/* Kayan dev şerit */
+.ticker{overflow:hidden;padding:clamp(28px,5vw,48px) 0;border-bottom:1px solid var(--hair);white-space:nowrap;user-select:none}
+.ticker-in{display:inline-flex;animation:tick 38s linear infinite;will-change:transform}
+.ticker.off .ticker-in{animation-play-state:paused}
+.ticker span{font:300 clamp(44px,9vw,104px)/1 var(--serif);letter-spacing:-.02em;padding-right:.35em}
+.ticker span:nth-child(4n+3){font-style:italic;color:transparent;-webkit-text-stroke:1px var(--rose)}
+.ticker i{font-style:normal;color:var(--rose);font-size:.5em;align-self:center;padding-right:.5em}
+@keyframes tick{to{transform:translateX(-50%)}}
 
 /* Butonlar */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 28px;border-radius:999px;border:1px solid var(--rose-deep);background:var(--rose-deep);color:var(--paper);text-decoration:none;font:500 12px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;text-align:center;transition:background .3s,color .3s,border-color .3s,transform .2s}
@@ -128,8 +165,7 @@ img,svg{display:block;max-width:100%}
 .trust li span{min-width:0;overflow-wrap:anywhere}
 .trust svg{flex:none;width:18px;height:18px;color:var(--rose);stroke-width:1.3}
 @media (min-width:860px){.trust{grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--hair)}.trust li{border-bottom:0;justify-content:center;padding:24px 8px}.trust li+li{border-left:1px solid var(--hair)}}
-.trust-w{margin-top:var(--gap)}
-@media (max-width:859px){.trust-w{margin-top:40px}}
+.trust-w{margin-top:0}
 
 /* Bir cana destek */
 .pati{display:grid;gap:18px;margin-top:var(--gap);padding:clamp(36px,6vw,64px) clamp(20px,5vw,64px);background:var(--blush);text-align:center;justify-items:center}
@@ -319,8 +355,29 @@ html.soon .cart-btn,html.soon .plus,html.soon .bar,html.soon .d-act .qty,html.so
 .toast{position:fixed;left:50%;top:calc(14px + env(safe-area-inset-top,0px));z-index:80;transform:translate(-50%,-16px);opacity:0;pointer-events:none;background:var(--ink);color:var(--paper);padding:12px 20px;border-radius:999px;font:400 13.5px/1.3 var(--sans);letter-spacing:.02em;transition:all .4s var(--ease);max-width:calc(100vw - 32px);text-align:center}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 
+/* İnce doku */
+body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .11 0 0 0 0 .09 0 0 0 0 .09 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+/* Bölüm numaraları */
+.idx{display:flex;align-items:center;gap:12px;font:500 11px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--stone);margin-bottom:14px}
+.idx b{font:300 italic 18px/1 var(--serif);letter-spacing:0;color:var(--rose);text-transform:none}
+.idx::after{content:"";flex:0 0 40px;height:1px;background:var(--hair)}
+/* Kaydırınca beliren */
+.rv-on .rv{opacity:0;transform:translateY(22px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv-on .rv.in{opacity:1;transform:none}
+/* Kart parlaması */
+.card .pic{position:relative}
+.card .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,250,246,.38) 48%,transparent 62%);transform:translateX(-130%);pointer-events:none}
+@media (hover:hover){.card .pic:hover::after{transform:translateX(130%);transition:transform 1.1s var(--ease)}}
+.card .meta h3{background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .6s var(--ease)}
+@media (hover:hover){.card:hover .meta h3{background-size:100% 1px}}
+.card .pic img{transition:transform 1.4s var(--ease),filter .6s}
+/* Dev imza */
+.mega{display:block;text-align:center;font:300 clamp(96px,30vw,420px)/.78 var(--serif);letter-spacing:-.06em;margin:0 0 -.08em;background:linear-gradient(180deg,var(--rose) 0%,var(--rose-deep) 55%,rgba(142,79,90,.08) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;user-select:none;pointer-events:none;overflow:hidden}
+.mega-w{overflow:hidden;padding-top:clamp(56px,9vw,96px)}
+#fBrand{display:none}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
+  .hero h1 .w>span{transform:none}.lead,.cta,.hero-art{opacity:1}.rv-on .rv{opacity:1;transform:none}
   html{scroll-behavior:auto}
 }
 </style>
@@ -341,22 +398,30 @@ html.soon .cart-btn,html.soon .plus,html.soon .bar,html.soon .d-act .qty,html.so
 
 <main>
 <section class="hero">
-  <div class="wrap">
+  <div class="hero-in wrap">
     <div class="hero-t">
       <p class="eyebrow" id="hEy">El yapımı · Bursa'dan tüm Türkiye'ye</p>
-      <h1 id="hT">Her gün takılacak <em>küçük ışıltılar.</em></h1>
+      <h1 id="hT"><span class="w"><span>Her</span></span> <span class="w"><span>gün</span></span> <span class="w"><span>takılacak</span></span> <em class="w"><span>küçük ışıltılar.</span></em></h1>
+    </div>
+    <div class="hero-art">
+      <div class="hero-v" id="heroV" aria-hidden="true"></div>
+      <i class="plate" aria-hidden="true"></i>
+      <div class="seal" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="sc" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs><text><textPath href="#sc" textLength="274" lengthAdjust="spacing">El yapımı · Bursa · Bir cana destek · </textPath></text></svg><b>L</b></div>
+    </div>
+    <div class="hero-r">
       <p class="lead" id="hL">Beğendiğiniz takıyı seçin, sepete ekleyin; siparişiniz ürün adı ve fiyatıyla tek dokunuşta WhatsApp'tan bize gelsin.</p>
       <div class="cta">
-        <a class="btn" id="hC" href="#koleksiyon">Koleksiyonu gör</a>
+        <a class="btn" id="hC" href="#koleksiyon">Koleksiyonu keşfet</a>
         <a class="btn ghost" id="hW" data-wa="Merhaba, takılarınız hakkında bilgi almak istiyorum." href="#">WhatsApp'tan yaz</a>
       </div>
     </div>
-    <div class="hero-v" id="heroV" aria-hidden="true"></div>
   </div>
 </section>
 
+<div class="ticker" id="ticker" aria-hidden="true"><div class="ticker-in"><span>Küpe</span><i>✦</i><span>Bileklik</span><i>✦</i><span>Hal Hal</span><i>✦</i><span>Gözlük Askısı</span><i>✦</i><span>Set</span><i>✦</i><span>Tesbih</span><i>✦</i><span>Küpe</span><i>✦</i><span>Bileklik</span><i>✦</i><span>Hal Hal</span><i>✦</i><span>Gözlük Askısı</span><i>✦</i><span>Set</span><i>✦</i><span>Tesbih</span><i>✦</i></div></div>
+
 <div class="wrap trust-w">
-  <ul class="trust">
+  <ul class="trust rv">
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 15.4 7.2 18l.9-5.4L4.2 8.7l5.4-.8z"/></svg><span>Tek tek el yapımı</span></li>
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13M3 12h18M12 8c-2-4-6-4-6-1.5S10 8 12 8zm0 0c2-4 6-4 6-1.5S14 8 12 8z"/></svg><span>Siparişiniz WhatsApp'tan</span></li>
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg><span id="shipTxt">Türkiye'nin her yerine kargo</span></li>
@@ -367,7 +432,7 @@ html.soon .cart-btn,html.soon .plus,html.soon .bar,html.soon .d-act .qty,html.so
 <section class="sec" id="koleksiyon">
   <div class="wrap">
     <div class="sec-h">
-      <div><span class="eyebrow">El yapımı · Bursa</span><h2 id="kT">Koleksiyon <em>2026</em></h2></div>
+      <div class="rv"><span class="idx"><b>01</b>Koleksiyon</span><h2 id="kT">Koleksiyon <em>2026</em></h2></div>
       <p class="sub" id="countTxt"></p>
     </div>
     <div class="chips" id="chips" role="toolbar" aria-label="Kategoriler"></div>
@@ -376,25 +441,25 @@ html.soon .cart-btn,html.soon .plus,html.soon .bar,html.soon .d-act .qty,html.so
   </div>
 </section>
 
-<div class="wrap"><div class="pati" id="pati" hidden>
+<div class="wrap"><div class="pati rv" id="pati" hidden>
     <svg viewBox="0 0 48 48" fill="currentColor" aria-hidden="true"><ellipse cx="13" cy="20" rx="4.6" ry="6"/><ellipse cx="21" cy="12" rx="4.6" ry="6.2"/><ellipse cx="31" cy="12" rx="4.6" ry="6.2"/><ellipse cx="38" cy="21" rx="4.4" ry="5.8"/><path d="M25 22c-7 0-13 8-13 14 0 4 3 6 6 6 3 0 4.5-1.6 7-1.6s4 1.6 7 1.6c3 0 6-2 6-6 0-6-6-14-13-14z"/></svg>
     <div><b>Her alışveriş, <em>bir cana destek.</em></b><p>Kâr amacı gütmeden, gelirlerimizi sokak hayvanlarının tedavi ve mama ihtiyaçları için kullanıyoruz.</p></div>
 </div></div>
 
 <section class="sec" id="nasil">
   <div class="wrap">
-    <div class="sec-h"><div><span class="eyebrow">Üç adımda</span><h2>Nasıl sipariş <em>verilir?</em></h2></div></div>
-    <ol class="steps">
+    <div class="sec-h"><div class="rv"><span class="idx"><b>02</b>Sipariş</span><h2>Nasıl sipariş <em>verilir?</em></h2></div></div>
+    <ol class="steps rv">
       <li><b>Seçin</b><p>Rengini, harfini ve adedini seçip takıyı sepete ekleyin.</p></li>
       <li><b>Gönderin</b><p>"WhatsApp'tan sipariş ver"e dokunun; sepetiniz hazır mesaj olarak bize gelir.</p></li>
       <li><b>Teslim alın</b><p>Onaylayalım, hediye paketinde kargoya verelim. Kapıda ya da havaleyle ödeyin.</p></li>
     </ol>
-    <div class="info">
+    <div class="info rv">
       <div><h3>Kargo</h3><p>750 TL ve üzeri siparişlerde kargo bizden. Siparişler 1-2 iş günü içinde kargoda.</p></div>
       <div><h3>Takı bakımı</h3><p>Parfüm ve kremden sonra takın, kuru bir bezle silin, kutusunda saklayın. Işıltısı uzun süre kalır.</p></div>
       <div><h3>Değişim</h3><p>Kullanılmamış ürünlerde 14 gün içinde değişim yapılır. Küpelerde hijyen nedeniyle değişim yoktur.</p></div>
     </div>
-    <div class="pay" id="pay" hidden>
+    <div class="pay rv" id="pay" hidden>
       <h3>Havale / EFT</h3>
       <p>Siparişiniz onaylandıktan sonra ödemeyi aşağıdaki hesaba yapıp dekontu WhatsApp'tan iletebilirsiniz.</p>
       <dl><dt>Alıcı</dt><dd id="payA"></dd><dt>Banka</dt><dd id="payB"></dd></dl>
@@ -412,14 +477,15 @@ html.soon .cart-btn,html.soon .plus,html.soon .bar,html.soon .d-act .qty,html.so
 
 <section class="band" id="iletisim">
   <div class="wrap">
-    <span class="eyebrow">Size özel</span>
-    <h2 id="bT">Aradığınızı <em>bulamadınız mı?</em></h2>
+    <span class="idx rv" style="justify-content:center"><b>03</b>Size özel</span>
+    <h2 id="bT" class="rv">Aradığınızı <em>bulamadınız mı?</em></h2>
     <p id="bP">İsme özel harf, taş rengi ya da set isteği için yazın; size özel hazırlayalım.</p>
     <a class="btn" id="bC" data-wa="Merhaba, size özel bir takı yaptırmak istiyorum." href="#">WhatsApp'tan yazın</a>
   </div>
 </section>
 </main>
 
+<div class="mega-w" aria-hidden="true"><span class="mega">Luna</span></div>
 <footer>
   <div class="wrap">
     <div id="fBrand"><b style="font:600 24px/1 var(--serif);color:var(--ink)" data-brand>Mira Takı</b></div>
@@ -499,7 +565,8 @@ html.soon .cart-btn,html.soon .plus,html.soon .bar,html.soon .d-act .qty,html.so
   var LG = (q.get('lg') || '').replace(/[^a-z0-9-]/g, '').slice(0, 40);
   if (LG) {
     var src = 'img/' + LG + '.png';
-    $('.logo').innerHTML = '<img class="logo-img" src="' + src + '" alt="">';
+    $('.logo').innerHTML = '<img class="logo-img" src="img/' + LG + '-cream.png" alt="">';
+    $('.logo img').onerror = function () { this.onerror = null; this.src = src; };
     $('.logo img').alt = BRAND;
     $('#fBrand').innerHTML = '<img class="f-logo" src="' + src + '" alt="">';
   }
@@ -914,6 +981,17 @@ html.soon .cart-btn,html.soon .plus,html.soon .bar,html.soon .d-act .qty,html.so
   var top = $('#top');
   addEventListener('scroll', function () { top.classList.toggle('sc', scrollY > 8); }, { passive: true });
   if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { atFooter = es[0].isIntersecting; upd(); }).observe(document.querySelector('footer'));
+  /* Kaydırınca belirme (betik çalışmazsa içerik görünür kalır) */
+  (function () {
+    var els = document.querySelectorAll('.rv');
+    if (!('IntersectionObserver' in window)) return;
+    document.documentElement.classList.add('rv-on');
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+    els.forEach(function (el) { io.observe(el); });
+    setTimeout(function () { els.forEach(function (el) { if (el.getBoundingClientRect().top < innerHeight) el.classList.add('in'); }); }, 2500);
+    var tk = $('#ticker');
+    new IntersectionObserver(function (es) { tk.classList.toggle('off', !es[0].isIntersecting); }).observe(tk);
+  })();
   upd();
 })();
 </script>
