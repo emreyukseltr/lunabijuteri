@@ -365,20 +365,6 @@
   "sold": false
  },
  {
-  "id": "siyah-ve-kirmizi-kristal-gozluk-askisi",
-  "n": "Siyah ve Kırmızı Kristal Gözlük Askısı",
-  "c": "gozluk",
-  "p": 250,
-  "img": "siyah-ve-kirmizi-kristal-gozluk-askisi-mxolo7t9.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "",
-  "k": "ELK0029SKKGA",
-  "sold": false
- },
- {
   "id": "yesil-ve-inci-gozluk-askisi",
   "n": "Yeşil ve İnci Gözlük Askısı",
   "c": "gozluk",
@@ -390,6 +376,20 @@
   ],
   "d": "",
   "k": "ELK001YİGA",
+  "sold": false
+ },
+ {
+  "id": "siyah-ve-kirmizi-kristal-gozluk-askisi",
+  "n": "Siyah ve Kırmızı Kristal Gözlük Askısı",
+  "c": "gozluk",
+  "p": 250,
+  "img": "siyah-ve-kirmizi-kristal-gozluk-askisi-mxolo7t9.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK0029SKKGA",
   "sold": false
  }
 ]
