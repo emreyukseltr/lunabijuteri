@@ -138,5 +138,19 @@
   "d": "Turkuaz boncuklar ve ortasında kelebek detay. Uzatma zincirli hal hal.",
   "k": "ELK0010KDHH",
   "sold": false
+ },
+ {
+  "id": "pembe-kupe-kolye-ve-bileklik-seti",
+  "n": "Pembe Küpe Kolye ve Bileklik Seti",
+  "c": "set",
+  "p": 600,
+  "img": "pembe-kupe-kolye-ve-bileklik-seti-mxolg8us.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK001PKKBS",
+  "sold": false
  }
 ]
