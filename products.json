@@ -196,20 +196,6 @@
   "sold": false
  },
  {
-  "id": "yuzuk-kirmizi",
-  "n": "Kırmızı ve Açık Pembe Yüzük",
-  "c": "yuzuk",
-  "p": 150,
-  "img": "kirmizi-acik-pembe-yuzuk.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Kırmızı ve açık pembe inci boncuklardan esnek yüzük.",
-  "k": "ELK0028KAPY",
-  "sold": false
- },
- {
   "id": "inci-set",
   "n": "İnci Kolye Seti",
   "c": "set",
@@ -222,6 +208,20 @@
   "d": "İnci boncuklu kolye, küpe ve yüzükten oluşan takı seti. Kolye uzatma zincirli,  inci boncuklu Parçalar  ile birlikte fiyatlandırılmıştır.",
   "k": "ELK0015İKS-",
   "b": "Set",
+  "sold": false
+ },
+ {
+  "id": "yuzuk-kirmizi",
+  "n": "Kırmızı ve Açık Pembe Yüzük",
+  "c": "yuzuk",
+  "p": 150,
+  "img": "kirmizi-acik-pembe-yuzuk.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Kırmızı ve açık pembe inci boncuklardan esnek yüzük.",
+  "k": "ELK0028KAPY",
   "sold": false
  },
  {
