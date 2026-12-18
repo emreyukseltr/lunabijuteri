@@ -425,6 +425,7 @@ html.soon .has-bar .demo-back{transform:none}
     <div class="fl">
       <a data-wa="Merhaba," href="#">WhatsApp</a>
       <a id="igLink" href="#" target="_blank" rel="noopener" hidden>Instagram</a>
+      <a href="https://www.facebook.com/bijuteriluna/" target="_blank" rel="noopener">Facebook</a>
       <a href="https://www.tiktok.com/@luna_bijuteri_bursa" target="_blank" rel="noopener">TikTok</a>
       <a href="#koleksiyon">Koleksiyon</a>
     </div>
@@ -780,7 +781,7 @@ html.soon .has-bar .demo-back{transform:none}
   var form = { n: '', c: '', t: '' };
   function msg() {
     var t = totals(), L = ['Merhaba ' + BRAND + ', sitenizden sipariş vermek istiyorum:', ''];
-    cart.forEach(function (i, k) { var x = byId[i.id]; L.push((k + 1) + ') ' + x.n + ' – ' + label(i) + ' × ' + i.q + ' = ' + tl(x.p * i.q)); });
+    cart.forEach(function (i, k) { var x = byId[i.id]; L.push((k + 1) + ') ' + x.n + (x.k ? ' [Kod: ' + x.k + ']' : '') + ' – ' + label(i) + ' × ' + i.q + ' = ' + tl(x.p * i.q)); });
     L.push('', 'Ara toplam: ' + tl(t.sub), 'Kargo: sipariş onayında bildirilsin', 'Toplam: ' + tl(t.tot));
     if (form.n) L.push('', 'Ad Soyad: ' + form.n);
     if (form.c) L.push((form.n ? '' : '\n') + 'İl / İlçe: ' + form.c);
@@ -837,7 +838,7 @@ html.soon .has-bar .demo-back{transform:none}
     $('#dAdd').textContent = SOON ? 'Çıkınca haber ver' : cur.sold ? 'Tükendi' : 'Sepete ekle · ' + tl(cur.p * dq);
     $('#dAdd').disabled = !SOON && !!cur.sold;
     $('#dMetal').querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-m') === dm); });
-    $('#dAsk').href = waUrl('Merhaba ' + BRAND + ', "' + cur.n + ' (' + (cur.nm ? 'ürün' : MET[dm].n) + (cur.letter ? ', harf: ' + dl : '') + ')" hakkında bilgi almak istiyorum. Stokta var mı?');
+    $('#dAsk').href = waUrl('Merhaba ' + BRAND + ', "' + cur.n + (cur.k ? ' [Kod: ' + cur.k + ']' : '') + ' (' + (cur.nm ? 'ürün' : MET[dm].n) + (cur.letter ? ', harf: ' + dl : '') + ')" hakkında bilgi almak istiyorum. Stokta var mı?');
     $('#dAsk').target = '_blank'; $('#dAsk').rel = 'noopener';
   }
   function openDetail(id) {
