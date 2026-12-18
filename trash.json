@@ -1,5 +1,20 @@
 [
  {
+  "id": "pembe-ve-mavi-bileklik",
+  "n": "Pembe ve Mavi Bileklik",
+  "c": "bileklik",
+  "p": 250,
+  "img": "pembe-ve-mavi-bileklik-mxom6bla.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK007PMB",
+  "sold": false,
+  "del": "2026-12-18T11:32:39.328Z"
+ },
+ {
   "id": "kirmizi-beyaz",
   "n": "Kırmızı ve Beyaz Boncuklu Hal Hal",
   "c": "halhal",
