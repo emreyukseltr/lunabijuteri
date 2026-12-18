@@ -485,6 +485,23 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
 .rev figcaption{font:500 11px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase}
 .rev figcaption span{display:block;color:var(--stone);margin-top:4px;letter-spacing:.1em}
 @media (min-width:860px){.revs{margin:0;padding:0;gap:20px}}
+/* İkinci foto, son bakılanlar, imleç */
+.pic .alt{position:absolute;inset:0;opacity:0;transition:opacity .7s var(--ease)}
+@media (hover:hover){.card .pic:hover .alt{opacity:1}}
+.seen{margin-top:64px;padding-top:28px;border-top:1px solid var(--hair)}
+.seen .sub{margin-bottom:16px}
+.seen-r{display:flex;align-items:flex-start;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}
+.seen-r::-webkit-scrollbar{display:none}
+.seen-r button{display:block;flex:0 0 116px;scroll-snap-align:start;border:0;background:none;padding:0;text-align:left;color:inherit;cursor:pointer}
+.seen-r img{width:116px;height:145px;object-fit:cover;display:block;background:var(--linen);transition:opacity .3s}
+.seen-r button:hover img{opacity:.85}
+.seen-r .sn{display:block;font:400 15px/1.2 var(--serif);margin-top:9px;overflow-wrap:anywhere}
+.seen-r .sr2{display:block;font-size:12.5px;color:var(--stone);margin-top:3px;font-variant-numeric:lining-nums}
+.privacy{font-size:12px;color:var(--stone);margin:14px 0 0;font-weight:300}
+#cur{position:fixed;left:0;top:0;z-index:100;width:36px;height:36px;margin:-18px 0 0 -18px;border-radius:50%;border:1px solid var(--rose);pointer-events:none;display:grid;place-items:center;font:500 10px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:transparent;opacity:0;transition:width .45s var(--ease),height .45s var(--ease),margin .45s var(--ease),background .45s,color .3s,opacity .3s,border-color .3s}
+#cur.on{opacity:1}
+#cur.big{width:86px;height:86px;margin:-43px 0 0 -43px;background:rgba(142,79,90,.88);border-color:transparent;color:var(--paper)}
+#cur.sm{width:14px;height:14px;margin:-7px 0 0 -7px;background:var(--rose);border-color:transparent}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
   .hero h1 .w>span{transform:none}.lead,.cta,.hero-art{opacity:1}.rv-on .rv{opacity:1;transform:none}
@@ -554,6 +571,7 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
     </div>
     <div class="chips" id="chips" role="toolbar" aria-label="Kategoriler"></div>
     <div class="grid" id="grid"></div>
+    <div class="seen" id="seen" hidden><p class="sub">Son baktıklarınız</p><div class="seen-r" id="seenR"></div></div>
     <p class="note">Ürün görselleri temsilidir.</p>
   </div>
 </section>
@@ -638,6 +656,7 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
       <a href="#koleksiyon">Koleksiyon</a>
     </div>
     <p class="credit">© <span id="yr">2026</span> <span data-brand>Mira Takı</span> · Tasarım &amp; geliştirme: <a href="https://eystudios.com.tr" target="_blank" rel="noopener">EY Studios</a></p>
+    <p class="privacy">Sepetiniz, favorileriniz ve teslimat bilgileriniz yalnızca bu cihazda saklanır; siparişiniz WhatsApp'tan size gösterilerek gönderilir. Sitemizde reklam ya da takip çerezi yoktur.</p>
   </div>
 </footer>
 
@@ -1012,7 +1031,7 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
     $('#grid').innerHTML = list.map(function (x, i) {
       return '<article class="card' + (x.sold ? ' is-sold' : '') + '" style="animation-delay:' + Math.min(i, 12) * 40 + 'ms">' +
         '<div class="picbox">' + badge(x) +
-        '<button class="pic" type="button" data-open="' + x.id + '" aria-label="' + esc(x.n) + ' detayını aç">' + pic(x, x.m[0], 'E') + (imgs(x).length > 1 ? '<span class="more">' + imgs(x).length + ' fotoğraf</span>' : '') + '</button>' +
+        '<button class="pic" type="button" data-open="' + x.id + '" aria-label="' + esc(x.n) + ' detayını aç">' + pic(x, x.m[0], 'E') + (imgs(x).length > 1 ? '<img class="alt" src="' + IMG + esc(imgs(x)[1]) + '" alt="" loading="lazy" decoding="async">' : '') + (imgs(x).length > 1 ? '<span class="more">' + imgs(x).length + ' fotoğraf</span>' : '') + '</button>' +
         '<button class="fav" type="button" data-fav="' + x.id + '" aria-pressed="' + isFav(x.id) + '" aria-label="' + esc(x.n) + ' favorilere ekle">' + HEART + '</button>' +
         (SOON ? '' : '<button class="plus" type="button" data-add="' + x.id + '"' + (x.sold ? ' disabled' : '') + ' aria-label="' + esc(x.n) + ' sepete ekle">' + PLUS + '</button>') + '</div>' +
         '<div class="meta"><span class="cat">' + (CN[x.c] || '') + '</span><h3>' + esc(x.n) + '</h3><span class="price">' + priceHtml(x) + '</span></div></article>';
@@ -1207,7 +1226,7 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
   }
   function openDetail(id) {
     if (!byId[id]) return;
-    cur = byId[id]; dm = cur.m[0]; dq = 1; dl = $('#dLetter').value || 'E'; gi = 0;
+    cur = byId[id]; dm = cur.m[0]; dq = 1; dl = $('#dLetter').value || 'E'; gi = 0; markSeen(id);
     $('#dName').textContent = cur.n; $('#dDesc').textContent = cur.d || ''; $('#dDesc').hidden = !cur.d;
     $('#dMat').textContent = (CN[cur.c] ? CN[cur.c] + ' · ' : '') + (cur.mat || MAT) + (cur.k ? ' · Kod: ' + cur.k : '');
     $('#dMetal').innerHTML = cur.m.map(function (m) { var c = MET[m].c; return '<button type="button" data-m="' + m + '"><i style="background:linear-gradient(135deg,' + c[0] + ',' + c[1] + ' 45%,' + c[2] + ')"></i>' + MET[m].n + '</button>'; }).join('');
@@ -1283,9 +1302,38 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
   /* Ürünler hazır olunca */
   var deep = (new URLSearchParams(location.search).get('urun') || '').slice(0, 60), deepDone = false;
   function ready() {
-    drawChips(); render(); saveFav(); drawHero(); ld();
+    drawChips(); render(); saveFav(); drawHero(); ld(); drawSeen();
     if (deep && !deepDone && byId[deep]) { deepDone = true; setTimeout(function () { openDetail(deep); }, 300); }
   }
+  /* Son baktıklarınız: bu cihazda saklanır */
+  var seen = [];
+  try { seen = JSON.parse(localStorage.getItem('luna-seen') || '[]'); if (!Array.isArray(seen)) seen = []; } catch (e) { seen = []; }
+  function markSeen(id) {
+    seen = [id].concat(seen.filter(function (s) { return s !== id; })).slice(0, 10);
+    try { localStorage.setItem('luna-seen', JSON.stringify(seen)); } catch (e) {}
+    clearTimeout(markSeen.t); markSeen.t = setTimeout(drawSeen, 400);
+  }
+  function drawSeen() {
+    var l = seen.filter(function (s) { return byId[s]; }).map(function (s) { return byId[s]; });
+    $('#seen').hidden = l.length < 2 || SOON;
+    $('#seenR').innerHTML = l.map(function (y) { return '<button type="button" data-sim="' + y.id + '"><img src="' + IMG + esc(y.img) + '" alt="" loading="lazy" decoding="async"><span class="sn">' + esc(y.n) + '</span><span class="sr2">' + (y.sold ? 'Tükendi' : priceHtml(y)) + '</span></button>'; }).join('');
+  }
+  /* Masaüstü imleç */
+  (function () {
+    if (!matchMedia('(hover:hover) and (pointer:fine)').matches || matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+    var c = document.createElement('div'); c.id = 'cur'; c.setAttribute('aria-hidden', 'true'); c.textContent = 'Gör'; document.body.appendChild(c);
+    var x = -99, y = -99, cx = -99, cy = -99, raf = 0;
+    function step() { cx += (x - cx) * .2; cy += (y - cy) * .2; c.style.transform = 'translate3d(' + cx.toFixed(1) + 'px,' + cy.toFixed(1) + 'px,0)'; raf = Math.abs(x - cx) + Math.abs(y - cy) > .3 ? requestAnimationFrame(step) : 0; }
+    addEventListener('pointermove', function (e) {
+      if (e.pointerType !== 'mouse') return; x = e.clientX; y = e.clientY; if (cx < -90) { cx = x; cy = y; }
+      c.classList.add('on'); var t = e.target.closest ? e.target : null;
+      c.classList.toggle('big', !!(t && t.closest('.card .pic, .gal, .hero-v')));
+      c.classList.toggle('sm', !c.classList.contains('big') && !!(t && t.closest('a, button, summary, label, select, input, textarea')));
+      if (!raf) raf = requestAnimationFrame(step);
+    }, { passive: true });
+    document.addEventListener('mouseleave', function () { c.classList.remove('on'); });
+    addEventListener('scroll', function () { c.classList.remove('big'); }, { passive: true });
+  })();
   /* Google için ürün bilgisi (yapılandırılmış veri) */
   function ld() {
     try {
@@ -1296,6 +1344,13 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
           brand: { '@type': 'Brand', name: BRAND }, offers: { '@type': 'Offer', price: x.p, priceCurrency: 'TRY', availability: 'https://schema.org/' + (x.sold ? 'OutOfStock' : 'InStock'), url: base + '?urun=' + encodeURIComponent(x.id) } } };
       }) });
       document.head.appendChild(s);
+      if (!document.getElementById('ldf')) {
+        var f = document.createElement('script'); f.type = 'application/ld+json'; f.id = 'ldf';
+        f.textContent = JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: Array.prototype.map.call(document.querySelectorAll('#sss details'), function (d) {
+          return { '@type': 'Question', name: d.querySelector('summary').textContent.trim(), acceptedAnswer: { '@type': 'Answer', text: d.querySelector('p').textContent.trim() } };
+        }) });
+        document.head.appendChild(f);
+      }
     } catch (e) {}
   }
 
