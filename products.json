@@ -239,20 +239,6 @@
   "sold": false
  },
  {
-  "id": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-2",
-  "n": "Mavi Boncuklu ve İncili Küpe ve Bileklik Seti",
-  "c": "set",
-  "p": 600,
-  "img": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-mxomaesa.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "",
-  "k": "ELK0014MBİKBS",
-  "sold": false
- },
- {
   "id": "yuzuk-lacivert",
   "n": "Gri ve Lacivert Yüzük",
   "c": "yuzuk",
@@ -264,6 +250,20 @@
   ],
   "d": "Gri ve lacivert inci boncuklardan esnek yüzük.",
   "k": "ELK0030GLY",
+  "sold": false
+ },
+ {
+  "id": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-2",
+  "n": "Mavi Boncuklu ve İncili Küpe ve Bileklik Seti",
+  "c": "set",
+  "p": 600,
+  "img": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-mxomaesa.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK0014MBİKBS",
   "sold": false
  }
 ]
