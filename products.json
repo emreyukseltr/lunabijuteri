@@ -98,20 +98,6 @@
   "k": "ELK0020FYHK"
  },
  {
-  "id": "damla-kupe",
-  "n": "Fuşya ve Mint Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "fusya-mint-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Fuşya ve mint boncuklardan damla küpe, altın renk kancalı. Fiyat çift içindir.",
-  "k": "ELK0021FMK",
-  "sold": false
- },
- {
   "id": "inci-set",
   "n": "İnci Kolye Seti",
   "c": "set",
@@ -124,6 +110,20 @@
   "d": "İnci boncuklu kolye, küpe ve yüzükten oluşan takı seti. Kolye uzatma zincirli,  inci boncuklu Parçalar  ile birlikte fiyatlandırılmıştır.",
   "k": "ELK0015İKS-",
   "b": "Set",
+  "sold": false
+ },
+ {
+  "id": "damla-kupe",
+  "n": "Fuşya ve Mint Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "fusya-mint-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Fuşya ve mint boncuklardan damla küpe, altın renk kancalı. Fiyat çift içindir.",
+  "k": "ELK0021FMK",
   "sold": false
  },
  {
