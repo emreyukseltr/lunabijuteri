@@ -196,21 +196,6 @@
   "st": 1
  },
  {
-  "id": "mavi-beyaz",
-  "n": "Mavi Beyaz Boncuklu Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "mavi-beyaz-boncuk-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Mavi ve beyaz boncuklardan minik halka küpe, altın renk kancalı. Fiyat çift içindir.",
-  "k": "ELK0016MBBK",
-  "sold": false,
-  "st": 1
- },
- {
   "id": "mor-ve-pembe-kolye-donmeli-bileklik-ve-k",
   "n": "Mor ve Pembe Kolye Dönmeli Bileklik ve Küpe Seti",
   "c": "kupe",
@@ -222,6 +207,21 @@
   ],
   "d": "Mor ve Pembe Kolye Dönmeli Bileklik ve Küpe Seti",
   "k": "ELK003MPKDBKS",
+  "sold": false,
+  "st": 1
+ },
+ {
+  "id": "mavi-beyaz",
+  "n": "Mavi Beyaz Boncuklu Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "mavi-beyaz-boncuk-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Mavi ve beyaz boncuklardan minik halka küpe, altın renk kancalı. Fiyat çift içindir.",
+  "k": "ELK0016MBBK",
   "sold": false,
   "st": 1
  },
