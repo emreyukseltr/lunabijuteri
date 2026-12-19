@@ -90,21 +90,6 @@
   "del": "2026-12-18T18:00:51.214Z"
  },
  {
-  "id": "mavi-beyaz",
-  "n": "Mavi Beyaz Boncuklu Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "mavi-beyaz-boncuk-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Mavi ve beyaz boncuklardan minik halka küpe, altın renk kancalı. Fiyat çift içindir.",
-  "k": "ELK0016MBBK",
-  "sold": false,
-  "del": "2026-12-18T18:00:39.248Z"
- },
- {
   "id": "yesil-beyaz-uzun",
   "n": "Yeşil Beyaz Uzun Küpe",
   "c": "kupe",
