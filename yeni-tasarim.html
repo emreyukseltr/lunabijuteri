@@ -487,6 +487,13 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
 .rev figcaption{font:500 11px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase}
 .rev figcaption span{display:block;color:var(--stone);margin-top:4px;letter-spacing:.1em}
 @media (min-width:860px){.revs{margin:0;padding:0;gap:20px}}
+.kup{display:flex;gap:8px;margin-top:14px}
+.kup input{flex:1;min-width:0;height:46px;padding:0 18px;border-radius:999px;border:1px solid var(--hair);background:var(--porcelain);font:400 16px var(--sans);color:var(--ink);text-transform:uppercase;letter-spacing:.06em}
+.kup input::placeholder{text-transform:none;letter-spacing:0}
+.kup .btn{min-height:46px;padding:0 20px;flex:none;background:transparent;color:var(--ink);border-color:var(--ink)}
+.kmsg{font-size:13px;color:var(--rose-deep);margin:6px 4px 0}
+.kmsg.bad{color:#a23b2e}
+.fine a{color:inherit}
 /* İkinci foto, son bakılanlar */
 .pic .alt{position:absolute;inset:0;opacity:0;transition:opacity .7s var(--ease)}
 @media (hover:hover){.card .pic:hover .alt{opacity:1}}
@@ -590,7 +597,7 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
     <div class="info rv">
       <div><h3>Kargo</h3><p id="kargoP">750 TL ve üzeri siparişlerde kargo bizden. Siparişler 1-2 iş günü içinde kargoda.</p></div>
       <div><h3>Takı bakımı</h3><p>Parfüm ve kremden sonra takın, kuru bir bezle silin, kutusunda saklayın. Işıltısı uzun süre kalır.</p></div>
-      <div><h3>Değişim</h3><p>Kullanılmamış ürünlerde 14 gün içinde değişim yapılır. Küpelerde hijyen nedeniyle değişim yoktur.</p></div>
+      <div><h3>İade ve değişim</h3><p>Kullanılmamış ürünlerde teslimden itibaren 14 gün içinde iade ya da değişim. Hijyen nedeniyle paketi açılmış küpelerde ve kişiye özel takılarda iade yoktur. <a href="/kosullar">Ayrıntılar</a></p></div>
     </div>
     <div class="pay rv" id="pay" hidden>
       <h3>Havale / EFT</h3>
@@ -623,7 +630,7 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
       <details><summary>Ödemeyi nasıl yaparım?</summary><p>Havale / EFT ya da kapıda ödeme ile. Havale bilgilerimiz "Nasıl sipariş verilir?" bölümünde; ödemeyi yaptıktan sonra dekontu WhatsApp'tan iletmeniz yeterli.</p></details>
       <details><summary>Kargo ücreti ne kadar, ne zaman gelir?</summary><p><span id="sssKargo">750 TL ve üzeri siparişlerde kargo bizden. Altındaki siparişlerde kargo ücretini onayda bildiririz.</span> Siparişler 1-2 iş günü içinde kargoya verilir; Bursa'dan Türkiye'nin her yerine gönderiyoruz.</p></details>
       <details><summary>Siparişimi nasıl takip ederim?</summary><p>Siparişiniz kargoya verildiğinde kargo takip numaranızı WhatsApp'tan iletiyoruz.</p></details>
-      <details><summary>Değişim yapabilir miyim?</summary><p>Kullanılmamış ürünlerde 14 gün içinde değişim yapılır. Küpelerde hijyen nedeniyle değişim yoktur.</p></details>
+      <details><summary>İade ya da değişim yapabilir miyim?</summary><p>Evet. Ürünü teslim aldığınız günden itibaren 14 gün içinde, gerekçe göstermeden cayma hakkınızı kullanabilirsiniz: WhatsApp'tan yazmanız yeterli. Kullanılmamış ürün bize ulaşınca ödemeniz 14 gün içinde iade edilir ya da dilerseniz başka bir ürünle değiştiririz. Hijyen nedeniyle paketi açılmış küpelerde ve size özel hazırlanan takılarda iade ve değişim yapılamaz. Ayrıntılar "Satış ve iade koşulları" sayfasında.</p></details>
       <details><summary>Kişiye özel takı yaptırabilir miyim?</summary><p>Evet. İsme özel harf, taş rengi ya da set isteğinizi WhatsApp'tan yazın; size özel hazırlayalım.</p></details>
       <details><summary>Hediye olarak gönderebilir miyim?</summary><p>Elbette. Sepette "Hediye paketi istiyorum"u işaretleyin, kart mesajınızı not kısmına yazın. Teslimat adresini alıcının adresi olarak yazabilirsiniz.</p></details>
       <details><summary>Fotoğraftakinin aynısı mı gelir?</summary><p>Takılarımız tek tek elde yapıldığı için her parça birebir aynı olmayabilir; renk tonları ekrana göre biraz farklı görünebilir. Merak ettiğiniz bir ürünün güncel fotoğrafını WhatsApp'tan isteyebilirsiniz.</p></details>
@@ -652,6 +659,8 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
       <a href="https://www.facebook.com/bijuteriluna/" target="_blank" rel="noopener">Facebook</a>
       <a href="https://www.tiktok.com/@luna_bijuteri_bursa" target="_blank" rel="noopener">TikTok</a>
       <a href="#koleksiyon">Koleksiyon</a>
+      <a href="/kosullar">Satış ve iade koşulları</a>
+      <a href="/gizlilik">Aydınlatma metni</a>
     </div>
     <p class="credit">© <span id="yr">2026</span> <span data-brand>Mira Takı</span> · Tasarım &amp; geliştirme: <a href="https://eystudios.com.tr" target="_blank" rel="noopener">EY Studios</a></p>
     <p class="privacy">Sepetiniz, favorileriniz ve teslimat bilgileriniz yalnızca bu cihazda saklanır; siparişiniz WhatsApp'tan size gösterilerek gönderilir. Sitemizde reklam ya da takip çerezi yoktur.</p>
@@ -941,7 +950,8 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
 
   /* ---------- Yardımcılar ---------- */
   var CN = {}; CATS.forEach(function (c) { CN[c[0]] = c[1]; });
-  var SHIPL = 750;
+  var SHIPL = 750, SHIPF = 0, KUP = [], kup = '';
+  try { kup = localStorage.getItem('luna-kup') || ''; } catch (e) {}
   function norm(s) { return String(s || '').toLocaleLowerCase('tr').replace(/ı/g, 'i').replace(/ğ/g, 'g').replace(/ü/g, 'u').replace(/ş/g, 's').replace(/ö/g, 'o').replace(/ç/g, 'c').replace(/[^a-z0-9 ]+/g, ' '); }
   function hasSt(x) { return typeof x.st === 'number'; }
   function maxQ(x) { return hasSt(x) ? Math.max(0, Math.min(20, x.st)) : 20; }
@@ -1075,7 +1085,15 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
   function totals() {
     var sub = cart.reduce(function (s, i) { return s + byId[i.id].p * i.q; }, 0), n = cart.reduce(function (s, i) { return s + i.q; }, 0);
     var save_ = cart.reduce(function (s, i) { var x = byId[i.id]; return s + (disc(x) ? (x.op - x.p) * i.q : 0); }, 0);
-    return { sub: sub, n: n, tot: sub, saved: save_, free: SHIPL >= 0 && sub >= SHIPL };
+    var free = SHIPL >= 0 && sub >= SHIPL, ship = free ? 0 : SHIPF > 0 ? SHIPF : null;
+    var kc = kupOf(kup), kd = 0, kw = '';
+    if (kc) { if (sub >= (kc.alt || 0)) kd = Math.min(sub, kc.y ? Math.round(sub * kc.y / 100) : (kc.tl || 0)); else kw = 'Bu kod ' + tl(kc.alt) + ' ve üzeri siparişlerde geçerli'; }
+    return { sub: sub, n: n, tot: sub - kd + (ship || 0), saved: save_, free: free, ship: ship, kd: kd, kc: kc, kw: kw };
+  }
+  function kupOf(code) {
+    var f = function (v) { return String(v || '').replace(/\s+/g, '').toLocaleUpperCase('tr').replace(/[ÇĞİÖŞÜ]/g, function (c) { return { 'Ç': 'C', 'Ğ': 'G', 'İ': 'I', 'Ö': 'O', 'Ş': 'S', 'Ü': 'U' }[c]; }); };
+    code = f(code); if (!code) return null;
+    return KUP.filter(function (c) { return f(c.k) === code; })[0] || null;
   }
   function label(i) { if (byId[i.id].nm) return 'El yapımı'; return MET[i.m].n + (i.l ? ' · Harf: ' + i.l : ''); }
   function upd() {
@@ -1111,8 +1129,10 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
     $('#cartSum').innerHTML =
       '<div class="row"><span>Ara toplam</span><span>' + tl(t.sub) + '</span></div>' +
       (t.saved ? '<div class="row sv"><span>İndirim kazancınız</span><span>' + tl(t.saved) + '</span></div>' : '') +
-      '<div class="row"><span>Kargo</span><span>' + (t.free ? 'Ücretsiz' : 'Onayda bildirilir') + '</span></div>' +
+      (t.kd ? '<div class="row sv"><span>İndirim kodu (' + esc(t.kc.k) + ')</span><span>−' + tl(t.kd) + '</span></div>' : '') +
+      '<div class="row"><span>Kargo</span><span>' + (t.free ? 'Ücretsiz' : t.ship ? tl(t.ship) : 'Onayda bildirilir') + '</span></div>' +
       '<div class="row tot"><span>Toplam</span><span>' + tl(t.tot) + '</span></div>' +
+      (KUP.length ? '<div class="kup"><input id="kupI" placeholder="İndirim kodu" autocomplete="off" autocapitalize="characters" value="' + esc(kup) + '"><button type="button" class="btn ghost" id="kupB">Uygula</button></div>' + (kup && !t.kc ? '<p class="kmsg bad">Bu kod geçerli değil</p>' : t.kw ? '<p class="kmsg bad">' + esc(t.kw) + '</p>' : t.kd ? '<p class="kmsg">İndirim uygulandı</p>' : '') : '') +
       '<div class="fld"><p class="fl-h">Teslimat bilgileri <span>(isteğe bağlı, sonra da yazabilirsiniz)</span></p>' +
       '<input id="fName" autocomplete="name" placeholder="Ad Soyad" value="' + esc(form.n) + '">' +
       '<input id="fCity" autocomplete="address-level2" placeholder="İl / İlçe" value="' + esc(form.c) + '">' +
@@ -1122,13 +1142,15 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
       '<textarea id="fNote" placeholder="Not: harf, renk tercihi, hediye kartı mesajı…">' + esc(form.t) + '</textarea></div>' +
       '<a class="btn wa block" id="order" href="#" target="_blank" rel="noopener" style="margin-top:16px">' +
       '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>' +
-      "WhatsApp'tan sipariş ver</a><p class=\"fine\">Siparişiniz hazır mesaj olarak WhatsApp'a gelir; göndermeden önce kontrol edebilirsiniz. Ödeme ve kargo bilgisi onayda netleşir.</p>";
+      "WhatsApp'tan sipariş ver</a><p class=\"fine\">Siparişiniz hazır mesaj olarak WhatsApp'a gelir; göndermeden önce kontrol edebilirsiniz. Ödeme ve kargo bilgisi onayda netleşir. Sipariş vererek <a href=\"/kosullar\" target=\"_blank\">Satış ve iade koşulları</a> ile <a href=\"/gizlilik\" target=\"_blank\">Aydınlatma metni</a>'ni okumuş olursunuz.</p>";
     setOrder();
   }
   function msg() {
     var t = totals(), L = ['Merhaba ' + BRAND + ', sitenizden sipariş vermek istiyorum:', ''];
     cart.forEach(function (i, k) { var x = byId[i.id]; L.push((k + 1) + ') ' + x.n + (x.k ? ' [Kod: ' + x.k + ']' : '') + ' – ' + label(i) + ' × ' + i.q + ' = ' + tl(x.p * i.q)); });
-    L.push('', 'Ara toplam: ' + tl(t.sub), 'Kargo: ' + (t.free ? 'Ücretsiz' : 'sipariş onayında bildirilsin'), 'Toplam: ' + tl(t.tot));
+    L.push('', 'Ara toplam: ' + tl(t.sub));
+    if (t.kd) L.push('İndirim kodu: ' + t.kc.k + ' (−' + tl(t.kd) + ')');
+    L.push('Kargo: ' + (t.free ? 'Ücretsiz' : t.ship ? tl(t.ship) : 'sipariş onayında bildirilsin'), 'Toplam: ' + tl(t.tot) + (t.ship === null && !t.free ? ' + kargo' : ''));
     L.push('');
     if (form.n) L.push('Ad Soyad: ' + form.n);
     if (form.c) L.push('İl / İlçe: ' + form.c);
@@ -1140,6 +1162,7 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
   }
   function setOrder() { var o = $('#order'); if (o) o.href = waUrl(msg()); }
   $('#cart').addEventListener('click', function (e) {
+    if (e.target.closest('#kupB')) { kup = String($('#kupI').value || '').trim().toLocaleUpperCase('tr'); try { localStorage.setItem('luna-kup', kup); } catch (er) {} drawCart(); upd(); return; }
     var b = e.target.closest('[data-q]'); if (!b) return;
     var i = cart[+b.getAttribute('data-q')]; if (!i) return;
     var d = +b.getAttribute('data-d'), x = byId[i.id];
@@ -1350,11 +1373,11 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
     $('#payN').textContent = o.not || ''; $('#payN').hidden = !o.not; $('#pay').hidden = false;
   }
   drawPay(PAY);
-  function shipLine() { return SHIPL > 0 ? tl(SHIPL) + ' ve üzeri siparişlerde kargo bizden.' : SHIPL === 0 ? 'Tüm siparişlerde kargo bizden.' : 'Kargo ücreti sipariş onayında bildirilir.'; }
+  function shipLine() { return SHIPL > 0 ? tl(SHIPL) + ' ve üzeri siparişlerde kargo bizden.' : SHIPL === 0 ? 'Tüm siparişlerde kargo bizden.' : SHIPF > 0 ? 'Kargo ücreti ' + tl(SHIPF) + '.' : 'Kargo ücreti sipariş onayında bildirilir.'; }
   function shipTexts() {
     var a = $('#annShip'); if (a) a.textContent = SHIPL > 0 ? tl(SHIPL) + ' üzeri kargo bizden' : SHIPL === 0 ? 'Kargo bizden' : "Türkiye'nin her yerine kargo";
     $('#kargoP').textContent = shipLine() + ' Siparişler 1-2 iş günü içinde kargoda.';
-    $('#sssKargo').textContent = shipLine() + (SHIPL > 0 ? ' Altındaki siparişlerde kargo ücretini onayda bildiririz.' : '');
+    $('#sssKargo').textContent = shipLine() + (SHIPL > 0 ? (SHIPF > 0 ? ' Altındaki siparişlerde kargo ücreti ' + tl(SHIPF) + '.' : ' Altındaki siparişlerde kargo ücretini onayda bildiririz.') : '');
   }
   function drawRev(list) {
     var L = list.filter(function (r) { return r && r.t; }).slice(0, 12);
@@ -1364,7 +1387,12 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
   function applySet(j) {
     if (!j) return;
     if (j.odeme) drawPay(j.odeme);
-    var k = j.kargo; if (k && typeof k.limit === 'number' && k.limit >= -1) { SHIPL = Math.round(k.limit); shipTexts(); upd(); }
+    var k = j.kargo; if (k && typeof k.limit === 'number' && k.limit >= -1) SHIPL = Math.round(k.limit);
+    if (k && typeof k.ucret === 'number' && k.ucret > 0) SHIPF = Math.round(k.ucret);
+    if (k) shipTexts();
+    if (Array.isArray(j.kupon)) KUP = j.kupon.filter(function (c) { return c && c.k && (c.y > 0 || c.tl > 0); }).map(function (c) { return { k: String(c.k).toLocaleUpperCase('tr'), y: Math.min(90, +c.y || 0), tl: +c.tl || 0, alt: +c.alt || 0 }; });
+    if (Array.isArray(j.kat)) { var addC = false; j.kat.forEach(function (c) { if (c && c.id && c.n && !CN[c.id]) { CATS.push([String(c.id), clean(String(c.n), 30)]); CN[c.id] = clean(String(c.n), 30); addC = true; } }); if (addC && shown) { drawChips(); render(); } }
+    upd();
     var a = (Array.isArray(j.duyuru) ? j.duyuru : j.duyuru ? [j.duyuru] : []).map(function (x) { return clean(String(x), 90); }).filter(Boolean).slice(0, 3);
     if (a.length) $('#ann').innerHTML = a.map(function (x, i) { return (i ? '<i class="a2">✦</i>' : '') + '<span' + (i ? ' class="a2"' : '') + '>' + esc(x) + '</span>'; }).join('');
     if (Array.isArray(j.yorumlar)) drawRev(j.yorumlar);
