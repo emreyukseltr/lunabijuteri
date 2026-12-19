@@ -523,7 +523,7 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
   <div class="wrap">
     <nav class="nav-d" aria-label="Menü"><a href="#koleksiyon">Koleksiyon</a><a href="#nasil">Sipariş</a><a href="#iletisim">İletişim</a></nav>
     <a class="nav-m" href="#koleksiyon">Koleksiyon</a>
-    <a class="logo" href="#" aria-label="Ana sayfa"><span class="mono" id="mono">M</span><b data-brand>Mira Takı</b></a>
+    <a class="logo" href="#" aria-label="Ana sayfa"><img class="logo-img" src="img/luna-logo.webp" width="160" height="160" alt="Luna Bijuteri" onerror="this.onerror=null;this.src='img/luna-logo.png'"><span class="mono" id="mono" hidden>L</span></a>
     <div class="hact">
     <button class="fav-btn" id="favBtn" type="button" aria-label="Favorilerim"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg><span class="cnt" id="favCnt" hidden>0</span></button>
     <button class="cart-btn" id="cartBtn" type="button" aria-label="Sepeti aç">
@@ -655,7 +655,7 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
 <div class="mega-w" aria-hidden="true"><span class="mega">Luna</span></div>
 <footer>
   <div class="wrap">
-    <div id="fBrand"><b style="font:600 24px/1 var(--serif);color:var(--ink)" data-brand>Mira Takı</b></div>
+    <div id="fBrand"><img class="f-logo" src="img/luna-logo.webp" width="96" height="96" loading="lazy" alt="Luna Bijuteri" onerror="this.onerror=null;this.src='img/luna-logo.png'"></div>
     <div class="fl">
       <a data-wa="Merhaba," href="#">WhatsApp</a>
       <a id="igLink" href="#" target="_blank" rel="noopener" hidden>Instagram</a>
@@ -665,7 +665,7 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
       <a href="/kosullar">Satış ve iade koşulları</a>
       <a href="/gizlilik">Aydınlatma metni</a>
     </div>
-    <p class="credit">© <span id="yr">2026</span> <span data-brand>Mira Takı</span> · Tasarım &amp; geliştirme: <a href="https://eystudios.com.tr" target="_blank" rel="noopener">EY Studios</a></p>
+    <p class="credit">© <span id="yr">2026</span> <span data-brand>Luna Bijuteri</span> · Tasarım &amp; geliştirme: <a href="https://eystudios.com.tr" target="_blank" rel="noopener">EY Studios</a></p>
     <p class="privacy">Sepetiniz, favorileriniz ve teslimat bilgileriniz yalnızca bu cihazda saklanır; siparişiniz WhatsApp'tan size gösterilerek gönderilir. Sitemizde reklam ya da takip çerezi yoktur.</p>
   </div>
 </footer>
@@ -736,7 +736,7 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
   /* Linkten kişiselleştirme: ?m=Marka&ig=instagram_kullanici&c=Şehir */
   var q = new URLSearchParams('m=Luna+Bijuteri&ig=luna_bijuteri_bursa&c=Bursa&y=0&t=pembe&pati=1&lg=luna');
   function clean(v, n) { return (v || '').replace(/[<>{}\\]/g, '').replace(/\s+/g, ' ').trim().slice(0, n); }
-  var BRAND = clean(q.get('m'), 40) || 'Mira Takı';
+  var BRAND = clean(q.get('m'), 40) || 'Luna Bijuteri';
   var IG = (q.get('ig') || '').replace(/[^A-Za-z0-9._]/g, '').slice(0, 30);
   var CITY = clean(q.get('c'), 24);
   document.querySelectorAll('[data-brand]').forEach(function (e) { e.textContent = BRAND; });
