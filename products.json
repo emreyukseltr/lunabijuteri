@@ -240,20 +240,6 @@
   "sold": false
  },
  {
-  "id": "yuzuk-gri",
-  "n": "Gri ve Kırmızı Boncuklu Yüzük",
-  "c": "yuzuk",
-  "p": 150,
-  "img": "gri-kirmizi-yuzuk.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Gri ve kırmızı inci boncuklardan esnek yüzük.",
-  "k": "ELK0019GKBY",
-  "sold": false
- },
- {
   "id": "yesil-beyaz-uzun",
   "n": "Yeşil Beyaz Uzun Küpe",
   "c": "kupe",
@@ -265,6 +251,20 @@
   ],
   "d": "Fıstık yeşili boncuklar ve beyaz ara pullardan uzun sallantılı küpe, gümüş renk kancalı. Fiyat çift içindir.",
   "k": "ELK0015YBUK",
+  "sold": false
+ },
+ {
+  "id": "yuzuk-gri",
+  "n": "Gri ve Kırmızı Boncuklu Yüzük",
+  "c": "yuzuk",
+  "p": 150,
+  "img": "gri-kirmizi-yuzuk.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Gri ve kırmızı inci boncuklardan esnek yüzük.",
+  "k": "ELK0019GKBY",
   "sold": false
  },
  {
