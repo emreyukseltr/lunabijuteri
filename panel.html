@@ -8,7 +8,7 @@
 <link rel="icon" type="image/png" href="img/luna-fav.png">
 <meta name="theme-color" content="#f7f2ee">
 <script>
-try{history.scrollRestoration='manual';if(location.hash)history.replaceState(null,'',location.pathname+location.search)}catch(e){}
+try{history.scrollRestoration='manual';if(location.hash)history.replaceState(null,'',location.pathname+location.search);if(location.protocol!='file:'&&/\.html$/.test(location.pathname))history.replaceState(null,'',location.pathname.replace(/(^|\/)index\.html$/,'$1').replace(/\.html$/,'')+location.search+location.hash);}catch(e){}
 addEventListener('pageshow',function(){var h=document.documentElement,b=h.style.scrollBehavior;h.style.scrollBehavior='auto';scrollTo(0,0);h.style.scrollBehavior=b});
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -130,7 +130,7 @@ details.paste summary{cursor:pointer;font:500 10.5px/1.4 var(--sans);letter-spac
     </div>
   </section>
 
-  <!-- Kurulum (EY Studios): panel.html?kurulum -->
+  <!-- Kurulum (EY Studios): /panel?kurulum -->
   <section id="setup" hidden>
     <h2>Panel şifresi kurulumu</h2>
     <form class="card" id="setF" novalidate>
@@ -1026,7 +1026,7 @@ details.paste summary{cursor:pointer;font:500 10.5px/1.4 var(--sans);letter-spac
     var body;
     lockKey(tok, p1).then(function (j) { body = j; return gh('panel-key.json').then(function (x) { return x.sha; }, function (er) { if (er && er.message === 'auth') throw er; return ''; }); })
       .then(function (sha) { var o = { message: 'Panel: şifre kuruldu', content: b64(JSON.stringify(body) + '\n'), branch: BR }; if (sha) o.sha = sha; return gh('panel-key.json', { method: 'PUT', body: o }); })
-      .then(function () { $('#setF').reset(); KEY = ''; b.disabled = false; b.textContent = 'Şifreyi kur'; msg('Kuruldu. Birkaç dakika sonra panele bu şifreyle girilebilir.', 'ok', 7000); setTimeout(function () { location.replace('panel.html'); }, 4000); },
+      .then(function () { $('#setF').reset(); KEY = ''; b.disabled = false; b.textContent = 'Şifreyi kur'; msg('Kuruldu. Birkaç dakika sonra panele bu şifreyle girilebilir.', 'ok', 7000); setTimeout(function () { location.replace('panel'); }, 4000); },
         function (er) { KEY = ''; b.disabled = false; b.textContent = 'Şifreyi kur'; msg(er && er.message === 'auth' ? 'GitHub anahtarı geçersiz ya da yetkisi yok.' : 'Kurulamadı: ' + (er && er.message || ''), 'bad', 6000); });
   });
   $('#out').addEventListener('click', function () { if (!confirm('Bu telefondan çıkış yapılsın mı? Tekrar girmek için şifreniz gerekir.')) return; try { localStorage.removeItem('luna-panel-key'); } catch (e) {} KEY = ''; showLogin(); });
