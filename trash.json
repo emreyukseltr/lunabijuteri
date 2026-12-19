@@ -1,20 +1,5 @@
 [
  {
-  "id": "yuzuk-pembe",
-  "n": "Açık Pembe ve Koyu Pembe Yüzük",
-  "c": "yuzuk",
-  "p": 150,
-  "img": "acik-koyu-pembe-yuzuk.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Açık ve koyu pembe inci boncuklardan esnek yüzük.",
-  "k": "ELK0017APKPY",
-  "sold": false,
-  "del": "2026-12-19T15:53:04.838Z"
- },
- {
   "id": "yuzuk-kirmizi",
   "n": "Kırmızı ve Açık Pembe Yüzük",
   "c": "yuzuk",
