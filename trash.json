@@ -1,5 +1,21 @@
 [
  {
+  "id": "damla-kupe",
+  "n": "Fuşya ve Mint Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "fusya-mint-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Fuşya ve mint boncuklardan damla küpe, altın renk kancalı. Fiyat çift içindir.",
+  "k": "ELK0014FMK",
+  "sold": false,
+  "st": 1,
+  "del": "2026-12-19T16:02:52.696Z"
+ },
+ {
   "id": "mor-ve-pembe-kolye-donmeli-bileklik-ve-k",
   "n": "Mor ve Pembe Kolye Dönmeli Bileklik ve Küpe Seti",
   "c": "kupe",
