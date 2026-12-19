@@ -1,21 +1,5 @@
 [
  {
-  "id": "yesil-ve-inci-gozluk-askisi",
-  "n": "Yeşil ve İnci Gözlük Askısı",
-  "c": "gozluk",
-  "p": 250,
-  "img": "yesil-ve-inci-gozluk-askisi-mxom39ly.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "",
-  "k": "ELK001YİGA",
-  "sold": false,
-  "b": "Yeni",
-  "st": 1
- },
- {
   "id": "siyah-kristal-ve-beyaz-kare-boncuklu-goz",
   "n": "Siyah Kristal ve Beyaz Kare Boncuklu Gözlük Askısı",
   "c": "gozluk",
