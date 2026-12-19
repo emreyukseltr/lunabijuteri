@@ -261,6 +261,40 @@ details.paste summary{cursor:pointer;font:500 10.5px/1.4 var(--sans);letter-spac
       <label for="kL">Kaç TL ve üzeri siparişte kargo ücretsiz?</label>
       <input id="kL" type="number" inputmode="numeric" min="0" step="1" placeholder="750">
       <p class="hint" style="margin-top:6px">0 yazarsanız her sipariş ücretsiz kargo olur. Boş bırakırsanız ücretsiz kargo yazısı hiç görünmez. Sepette "ücretsiz kargoya … TL kaldı" çubuğu buna göre çalışır.</p>
+      <label for="kF">Kargo ücreti (TL, isteğe bağlı)</label>
+      <input id="kF" type="number" inputmode="numeric" min="0" step="1" placeholder="Boş = onayda bildirilir">
+      <p class="hint" style="margin-top:6px">Yazarsanız sepette ve sipariş mesajında kargo ücreti olarak görünür ve toplama eklenir.</p>
+
+      <h3 class="sec-h">İndirim kodları</h3>
+      <p class="hint" style="margin-top:4px">Örn. YILBASI10 kodu ile %10 indirim. Müşteri kodu sepette yazar; sipariş mesajında kod ve indirim görünür. Kodu silince geçersiz olur.</p>
+      <div class="list revl" id="kupL" style="margin-top:10px"></div>
+      <div class="row">
+        <div><label for="cK">Kod</label><input id="cK" maxlength="20" autocapitalize="characters" placeholder="YILBASI10"></div>
+        <div><label for="cT">İndirim</label><select id="cT"><option value="y">Yüzde (%)</option><option value="tl">Tutar (TL)</option></select></div>
+      </div>
+      <div class="row">
+        <div><label for="cV">Miktar</label><input id="cV" type="number" inputmode="numeric" min="1" step="1" placeholder="10"></div>
+        <div><label for="cA">En az sepet (TL)</label><input id="cA" type="number" inputmode="numeric" min="0" step="1" placeholder="0"></div>
+      </div>
+      <button class="btn sm sec" id="cAdd" type="button" style="margin-top:10px">+ Kodu listeye ekle</button>
+
+      <h3 class="sec-h">Kategoriler</h3>
+      <p class="hint" style="margin-top:4px">Hazır kategoriler: Küpe, Bileklik, Hal Hal, Yüzük, Set, Tesbih, Gözlük Askısı. Yenisini buradan ekleyin (örn. Kolye). İçinde ürün olan kategori silinemez; ürünü olmayan kategori sitede görünmez.</p>
+      <div class="list revl" id="katL" style="margin-top:10px"></div>
+      <label for="kN">Yeni kategori adı</label>
+      <input id="kN" maxlength="24" placeholder="Kolye">
+      <button class="btn sm sec" id="kAdd" type="button" style="margin-top:10px">+ Kategoriyi listeye ekle</button>
+
+      <h3 class="sec-h">Satıcı bilgileri</h3>
+      <p class="hint" style="margin-top:4px">"Satış ve iade koşulları" ile "Aydınlatma metni" sayfalarında görünür. Yasa gereği satıcının adı soyadı ve açık adresi yazılmalıdır.</p>
+      <label for="sAd">Ad soyad / unvan</label>
+      <input id="sAd" maxlength="80" autocomplete="off">
+      <label for="sAdr">Açık adres</label>
+      <textarea id="sAdr" maxlength="200" style="min-height:60px"></textarea>
+      <div class="row">
+        <div><label for="sEp">E-posta (isteğe bağlı)</label><input id="sEp" type="email" maxlength="80" autocomplete="off"></div>
+        <div><label for="sVg">Vergi bilgisi (isteğe bağlı)</label><input id="sVg" maxlength="80" autocomplete="off" placeholder="Vergi dairesi / no"></div>
+      </div>
 
       <h3 class="sec-h">Giriş fotoğrafı</h3>
       <label for="vU">Sitenin girişinde büyük görünen takı</label>
@@ -560,11 +594,46 @@ details.paste summary{cursor:pointer;font:500 10.5px/1.4 var(--sans);letter-spac
     $('#vU').innerHTML = '<option value="">Otomatik (ilk ürün)</option>' + P.filter(function (x) { return !x.sold; }).map(function (x) { return '<option value="' + esc(x.id) + '">' + esc(x.n) + '</option>'; }).join('');
     $('#vU').value = SET.vitrin || ''; if ($('#vU').value !== (SET.vitrin || '')) $('#vU').value = '';
     REV = (Array.isArray(SET.yorumlar) ? SET.yorumlar : []).map(function (r) { return { a: r.a || '', t: r.t || '', s: r.s || '' }; }); drawRev();
+    $('#kF').value = k && k.ucret > 0 ? k.ucret : '';
+    KUPS = (Array.isArray(SET.kupon) ? SET.kupon : []).map(function (c) { return { k: c.k, y: c.y || 0, tl: c.tl || 0, alt: c.alt || 0 }; }); drawKup();
+    KATS = (Array.isArray(SET.kat) ? SET.kat : []).filter(function (c) { return c && c.id && c.n; }).map(function (c) { return { id: c.id, n: c.n }; }); drawKat();
+    var sc = SET.satici || {}; $('#sAd').value = sc.ad || ''; $('#sAdr').value = sc.adres || ''; $('#sEp').value = sc.eposta || ''; $('#sVg').value = sc.vergi || '';
+  }
+  var KUPS = [], KATS = [], BASECATS = CATS.slice();
+  function applyKats(list) {
+    CATS = BASECATS.concat((list || []).map(function (c) { return [c.id, c.n]; }));
+    CN = {}; CATS.forEach(function (c) { CN[c[0]] = c[1]; });
+    var cur = $('#c').value; $('#c').innerHTML = CATS.map(function (c) { return '<option value="' + c[0] + '">' + esc(c[1]) + '</option>'; }).join(''); if (cur && CN[cur]) $('#c').value = cur;
+    draw(); drawTrash();
+  }
+  function drawKup() {
+    $('#kupL').innerHTML = KUPS.map(function (c, i) { return '<div class="it"><div><p><b>' + esc(c.k) + '</b> · ' + (c.y ? '%' + c.y : c.tl + ' TL') + ' indirim</p><small>' + (c.alt ? c.alt + ' TL ve üzeri sepette' : 'Her sepette') + '</small></div><div class="acts"><button type="button" class="btn sm sec" data-cd="' + i + '" style="color:var(--bad)">Kaldır</button></div></div>'; }).join('') || '<p class="empty">İndirim kodu yok.</p>';
+  }
+  function drawKat() {
+    $('#katL').innerHTML = KATS.map(function (c, i) { var n = P.filter(function (x) { return x.c === c.id; }).length; return '<div class="it"><div><p><b>' + esc(c.n) + '</b></p><small>' + n + ' ürün</small></div><div class="acts">' + (n ? '' : '<button type="button" class="btn sm sec" data-kd="' + i + '" style="color:var(--bad)">Kaldır</button>') + '</div></div>'; }).join('') || '<p class="empty">Eklenmiş kategori yok.</p>';
   }
   function drawRev() {
     $('#revL').innerHTML = REV.map(function (r, i) { return '<div class="it"><div><p>“' + esc(r.t) + '”</p><small>' + esc(r.a) + (r.s ? ' · ' + esc(r.s) : '') + '</small></div><div class="acts"><button type="button" class="btn sm sec" data-rd="' + i + '" style="color:var(--bad)">Kaldır</button></div></div>'; }).join('') || '<p class="empty">Henüz yorum eklenmedi.</p>';
   }
-  function loadSet() { return getSet().then(function () { fillPay(); fillSite(); }); }
+  function loadSet() { return getSet().then(function () { applyKats(Array.isArray(SET.kat) ? SET.kat.filter(function (c) { return c && c.id && c.n; }) : []); fillPay(); fillSite(); }); }
+  $('#cAdd').addEventListener('click', function () {
+    var k = $('#cK').value.trim().toLocaleUpperCase('tr').replace(/\s+/g, ''), t = $('#cT').value, v = Math.round(+$('#cV').value), a = Math.round(+$('#cA').value) || 0;
+    if (!/^[A-Z0-9ÇĞİÖŞÜ]{3,20}$/.test(k)) return msg('Kod 3-20 harf ya da rakam olmalı (boşluksuz).', 'bad', 5000);
+    if (!(v > 0) || (t === 'y' && v > 90)) return msg(t === 'y' ? 'Yüzdeyi 1 ile 90 arasında yazın.' : 'İndirim tutarını yazın.', 'bad');
+    if (KUPS.some(function (c) { return c.k === k; })) return msg('Bu kod zaten listede.', 'bad');
+    var o = { k: k, alt: a }; o[t] = v; if (!o.y) o.y = 0; if (!o.tl) o.tl = 0;
+    KUPS.unshift(o); $('#cK').value = $('#cV').value = $('#cA').value = ''; drawKup(); msg('Listeye eklendi. Kaydetmeyi unutmayın.', 'ok');
+  });
+  $('#kupL').addEventListener('click', function (e) { var b = e.target.closest('[data-cd]'); if (!b) return; KUPS.splice(+b.getAttribute('data-cd'), 1); drawKup(); msg('Kaldırıldı. Kaydetmeyi unutmayın.', 'ok'); });
+  $('#kAdd').addEventListener('click', function () {
+    var n = $('#kN').value.trim().replace(/\s+/g, ' '); if (!n) return msg('Kategori adını yazın.', 'bad');
+    n = n.charAt(0).toLocaleUpperCase('tr') + n.slice(1);
+    var all = BASECATS.concat(KATS.map(function (c) { return [c.id, c.n]; }));
+    if (all.some(function (c) { return c[1].toLocaleLowerCase('tr') === n.toLocaleLowerCase('tr'); })) return msg('Bu kategori zaten var.', 'bad');
+    var id = slug(n), j = 2; while (all.some(function (c) { return c[0] === id; })) id = slug(n) + '-' + j++;
+    KATS.push({ id: id, n: n }); $('#kN').value = ''; drawKat(); msg('Listeye eklendi. Kaydedince ürün eklerken seçebilirsiniz.', 'ok', 4500);
+  });
+  $('#katL').addEventListener('click', function (e) { var b = e.target.closest('[data-kd]'); if (!b) return; KATS.splice(+b.getAttribute('data-kd'), 1); drawKat(); msg('Kaldırıldı. Kaydetmeyi unutmayın.', 'ok'); });
   function putSet(note) {
     var body = { message: 'Panel: ' + note, content: b64(JSON.stringify(SET, null, 1) + '\n'), branch: BR }; if (SSHA) body.sha = SSHA;
     return gh('settings.json', { method: 'PUT', body: body }).then(function (r) { SSHA = r.content.sha; });
@@ -578,17 +647,26 @@ details.paste summary{cursor:pointer;font:500 10.5px/1.4 var(--sans);letter-spac
   $('#siteF').addEventListener('submit', function (e) {
     e.preventDefault(); if (busy) return;
     if ($('#rT').value.trim()) return msg('Yazdığınız yorumu önce "+ Yorumu listeye ekle" ile ekleyin.', 'bad', 5000);
+    if ($('#cK').value.trim()) return msg('Yazdığınız indirim kodunu önce "+ Kodu listeye ekle" ile ekleyin.', 'bad', 5000);
+    if ($('#kN').value.trim()) return msg('Yazdığınız kategoriyi önce "+ Kategoriyi listeye ekle" ile ekleyin.', 'bad', 5000);
+    var kfr = $('#kF').value.trim(), kf = kfr === '' ? 0 : Math.round(+kfr), kups = KUPS.slice(), kats = KATS.slice();
+    var sat = { ad: $('#sAd').value.trim(), adres: $('#sAdr').value.trim(), eposta: $('#sEp').value.trim(), vergi: $('#sVg').value.trim() };
+    if (!(kf >= 0)) return msg('Kargo ücretini doğru yazın.', 'bad');
     var d = [$('#a1').value.trim(), $('#a2').value.trim(), $('#a3').value.trim()].filter(Boolean), kr = $('#kL').value.trim(), kl = kr === '' ? -1 : Math.round(+kr), v = $('#vU').value, rv = REV.slice();
     if (!(kl >= -1)) return msg('Kargo tutarını doğru yazın.', 'bad');
     busy = true; $('#siteSave').disabled = true; $('#siteSave').textContent = 'Kaydediliyor…';
     var done = function (ok, er) { busy = false; $('#siteSave').disabled = false; $('#siteSave').textContent = 'Site ayarlarını kaydet'; if (ok) msg('Site ayarları kaydedildi. Birkaç dakika içinde sitede görünür.', 'ok', 4500); else fail(er); };
     getSet().then(function () {
       if (d.length) SET.duyuru = d; else delete SET.duyuru;
-      SET.kargo = { limit: kl };
+      SET.kargo = { limit: kl }; if (kf > 0) SET.kargo.ucret = kf;
+      if (kups.length) SET.kupon = kups; else delete SET.kupon;
+      var used = {}; P.forEach(function (x) { used[x.c] = 1; }); (SET.kat || []).forEach(function (c) { if (used[c.id] && !kats.some(function (y) { return y.id === c.id; })) kats.push(c); });
+      if (kats.length) SET.kat = kats; else delete SET.kat;
+      Object.keys(sat).forEach(function (k) { if (!sat[k]) delete sat[k]; }); if (Object.keys(sat).length) SET.satici = sat; else delete SET.satici;
       if (v) SET.vitrin = v; else delete SET.vitrin;
       if (rv.length) SET.yorumlar = rv; else delete SET.yorumlar;
       return putSet('site ayarları');
-    }).then(function () { fillSite(); done(true); }, function (er) { done(false, er); });
+    }).then(function () { applyKats(SET.kat || []); fillSite(); done(true); }, function (er) { done(false, er); });
   });
   $('#payF').addEventListener('submit', function (e) {
     e.preventDefault(); if (busy) return;
@@ -672,7 +750,16 @@ details.paste summary{cursor:pointer;font:500 10.5px/1.4 var(--sans);letter-spac
   function loadPriv() {
     return Promise.all([privGet('siparisler.json'), privGet('uretim.json')]).then(function (r) {
       OSHA = r[0].sha; O = r[0].d || []; USHA = r[1].sha; U = r[1].d || []; privOk = true; drawO(); drawU();
+      purgeOld();
     });
+  }
+  /* KVKK: tamamlanan/iptal siparişlerde telefon ve adres 90 gün sonra silinir; ad kısaltılır */
+  var KEEP = 90 * 864e5;
+  function oldDone(o) { if (o.durum !== 'tamam' && o.durum !== 'iptal') return false; var last = o.upd || (o.log && o.log.length ? o.log[o.log.length - 1][1] : 0) || o.t || 0; return last && Date.now() - last > KEEP && (o.tel || o.adres || (o.ad && !o.anon)); }
+  function shortName(n) { var w = String(n || '').trim().split(/\s+/).filter(Boolean); if (!w.length) return ''; return w[0] + (w.length > 1 ? ' ' + w[w.length - 1].charAt(0).toLocaleUpperCase('tr') + '.' : ''); }
+  function purgeOld() {
+    if (!O.some(oldDone)) return;
+    oCommit('KVKK: eski siparişlerde kişisel bilgiler silindi', function () { O.forEach(function (o) { if (!oldDone(o)) return; o.tel = ''; o.adres = ''; o.ad = shortName(o.ad); o.anon = Date.now(); }); }).catch(function () {});
   }
   function privFail(e) {
     $('#olist').innerHTML = $('#ulist').innerHTML = '<p class="empty">Sipariş ve üretim kayıtları yüklenemedi. ' + (e && e.message === 'auth' ? 'Bu alana erişim izni yok; EY Studios ile iletişime geçin.' : 'İnternet bağlantınızı kontrol edip sayfayı yenileyin.') + '</p>';
