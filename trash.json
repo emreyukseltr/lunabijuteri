@@ -1,5 +1,20 @@
 [
  {
+  "id": "yuzuk-gri",
+  "n": "Gri ve Kırmızı Boncuklu Yüzük",
+  "c": "yuzuk",
+  "p": 150,
+  "img": "gri-kirmizi-yuzuk.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Gri ve kırmızı inci boncuklardan esnek yüzük.",
+  "k": "ELK0018GKBY",
+  "sold": false,
+  "del": "2026-12-19T16:03:20.257Z"
+ },
+ {
   "id": "yuzuk-lacivert",
   "n": "Gri ve Lacivert Yüzük",
   "c": "yuzuk",
