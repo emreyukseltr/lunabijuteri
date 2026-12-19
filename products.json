@@ -252,19 +252,5 @@
   "d": "Gri ve kırmızı inci boncuklardan esnek yüzük.",
   "k": "ELK0019GKBY",
   "sold": false
- },
- {
-  "id": "yuzuk-pembe",
-  "n": "Açık Pembe ve Koyu Pembe Yüzük",
-  "c": "yuzuk",
-  "p": 150,
-  "img": "acik-koyu-pembe-yuzuk.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Açık ve koyu pembe inci boncuklardan esnek yüzük.",
-  "k": "ELK0017APKPY",
-  "sold": false
  }
 ]
