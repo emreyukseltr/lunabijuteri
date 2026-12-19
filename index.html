@@ -6,7 +6,7 @@
 <title>Luna Bijuteri — El yapımı takılar · Bursa</title>
 <link rel="canonical" href="https://lunabijuteri.com/">
 <meta name="description" content="Luna Bijuteri: el yapımı kolye, küpe ve bileklikler. Her alışveriş bir cana destek; gelirlerimiz sokak hayvanlarının tedavi ve mama ihtiyaçlarına gidiyor.">
-<meta name="theme-color" content="#1a1514">
+<meta name="theme-color" content="#f8e6e9">
 <link rel="manifest" id="mf" href="img/luna.webmanifest">
 <link rel="apple-touch-icon" id="ati" href="img/luna-180.png">
 <meta name="mobile-web-app-capable" content="yes">
@@ -65,10 +65,10 @@ img,svg{display:block;max-width:100%}
 @media (max-width:519px){.ann .a1,.ann .a2{display:none}}
 
 /* Üst bar */
-.top{position:sticky;top:0;z-index:40;background:#1a1514;color:var(--paper);border-bottom:1px solid rgba(243,211,207,.12);transition:border-color .3s}
-.top.sc{border-color:rgba(243,211,207,.2)}
-.top .cnt{background:var(--paper);color:var(--ink)}
-.top .nav-d a:hover{border-color:#f3d3cf}
+.top{position:sticky;top:0;z-index:40;background:#f8e6e9;color:var(--ink);border-bottom:1px solid rgba(142,79,90,.14);transition:border-color .3s,box-shadow .3s}
+.top.sc{border-color:rgba(142,79,90,.2);box-shadow:0 6px 24px rgba(142,79,90,.08)}
+.top .cnt{background:var(--rose-deep);color:var(--paper)}
+.top .nav-d a:hover{border-color:var(--rose)}
 .top .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;height:68px}
 .logo{grid-column:2;display:flex;align-items:center;justify-content:center;text-decoration:none;min-width:0}
 .mono{display:none}
@@ -93,43 +93,43 @@ img,svg{display:block;max-width:100%}
 }
 
 /* Hero: gece vitrini + kemer çerçeve */
-.hero{position:relative;overflow:hidden;background:radial-gradient(60% 55% at 72% 46%,rgba(176,112,122,.38),transparent 70%),radial-gradient(50% 40% at 10% 100%,rgba(142,79,90,.28),transparent 70%),#1a1514;color:var(--paper);isolation:isolate}
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.5;background-image:radial-gradient(rgba(255,240,236,.5) .6px,transparent .7px);background-size:22px 22px;-webkit-mask-image:radial-gradient(70% 60% at 70% 45%,#000,transparent 75%);mask-image:radial-gradient(70% 60% at 70% 45%,#000,transparent 75%)}
+.hero{position:relative;overflow:hidden;background:radial-gradient(60% 55% at 72% 46%,rgba(236,178,189,.55),transparent 70%),radial-gradient(50% 45% at 8% 100%,rgba(222,150,166,.32),transparent 70%),linear-gradient(180deg,#fbeef0 0%,#f5dde2 100%);color:var(--ink);isolation:isolate}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.55;background-image:radial-gradient(rgba(142,79,90,.32) .6px,transparent .7px);background-size:22px 22px;-webkit-mask-image:radial-gradient(70% 60% at 70% 45%,#000,transparent 75%);mask-image:radial-gradient(70% 60% at 70% 45%,#000,transparent 75%)}
 .hero-in{display:grid;grid-template-areas:"t" "a" "r";gap:30px;padding-top:40px;padding-bottom:56px}
 .hero-t{grid-area:t}.hero-art{grid-area:a}.hero-r{grid-area:r}
-.hero .eyebrow{color:rgba(255,253,251,.66);display:flex;align-items:center;gap:12px}
+.hero .eyebrow{color:#8a6168;display:flex;align-items:center;gap:12px}
 .hero .eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
-.hero h1{font-weight:300;font-size:clamp(52px,15.5vw,132px);line-height:.9;letter-spacing:-.035em;margin:18px 0 0;color:var(--paper)}
+.hero h1{font-weight:300;font-size:clamp(52px,15.5vw,132px);line-height:.9;letter-spacing:-.035em;margin:18px 0 0;color:var(--ink)}
 .hero h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em;margin-bottom:-.1em}
 .hero h1 .w>span{display:inline-block;transform:translateY(108%);animation:up 1.1s var(--ease) forwards}
 .hero h1 .w:nth-child(2)>span{animation-delay:.1s}.hero h1 .w:nth-child(3)>span{animation-delay:.2s}.hero h1 .w:nth-child(4)>span{animation-delay:.32s}
 .hero h1 em{display:block;font-weight:300}
-.hero h1 em>span{background:linear-gradient(100deg,#f6dcd7 0%,#d9a3a9 45%,#f6dcd7 70%,#c98f97 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:up 1.1s .32s var(--ease) forwards,sheen 6s ease-in-out 1.6s infinite}
+.hero h1 em>span{background:linear-gradient(100deg,#a65f6b 0%,#c98f97 40%,#8e4f5a 70%,#b0707a 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:up 1.1s .32s var(--ease) forwards,sheen 6s ease-in-out 1.6s infinite}
 @keyframes sheen{50%{background-position:100% 0}}
 @keyframes up{to{transform:none}}
 .hero-art{position:relative;justify-self:center;width:min(66vw,420px);opacity:0;animation:fadeup 1.3s .25s var(--ease) forwards}
 .hv-b{display:block;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer}
-.hero-v{position:relative;aspect-ratio:3/4;border-radius:999px 999px 0 0;overflow:hidden;background:#2a2120;box-shadow:0 40px 90px rgba(0,0,0,.45)}
+.hero-v{position:relative;aspect-ratio:3/4;border-radius:999px 999px 0 0;overflow:hidden;background:#f3dfe2;box-shadow:0 40px 90px rgba(142,79,90,.28)}
 .hero-v img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.1);animation:settle 3s var(--ease) forwards}
 .hero-v::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,244,240,.35) 50%,transparent 65%);transform:translateX(-130%);animation:glint 2.4s 1.3s var(--ease) forwards}
-.hero-art::before{content:"";position:absolute;inset:-14px -14px 0;border:1px solid rgba(243,211,207,.35);border-bottom:0;border-radius:999px 999px 0 0;pointer-events:none}
-.hero-art .plate{position:absolute;left:-14px;right:-14px;bottom:-1px;height:1px;background:rgba(243,211,207,.35)}
+.hero-art::before{content:"";position:absolute;inset:-14px -14px 0;border:1px solid rgba(142,79,90,.32);border-bottom:0;border-radius:999px 999px 0 0;pointer-events:none}
+.hero-art .plate{position:absolute;left:-14px;right:-14px;bottom:-1px;height:1px;background:rgba(142,79,90,.32)}
 @keyframes glint{to{transform:translateX(130%)}}
 @keyframes settle{to{transform:scale(1)}}
-.lead{color:rgba(255,253,251,.76);font-size:15.5px;font-weight:300;max-width:30em;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+.lead{color:rgba(29,24,23,.74);font-size:15.5px;font-weight:300;max-width:30em;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;opacity:0;animation:fadeup 1s .75s var(--ease) forwards}
 @media (max-width:859px){.cta .btn{flex:1 1 200px}}
-.hero .btn{background:var(--paper);color:var(--ink);border-color:var(--paper)}
-.hero .btn:hover{background:#f3d3cf;border-color:#f3d3cf}
-.hero .btn.ghost{background:transparent;color:var(--paper);border-color:rgba(255,253,251,.55)}
-.hero .btn.ghost:hover{background:var(--paper);color:var(--ink)}
+.hero .btn{background:var(--rose-deep);color:var(--paper);border-color:var(--rose-deep)}
+.hero .btn:hover{background:var(--ink);border-color:var(--ink)}
+.hero .btn.ghost{background:rgba(255,253,251,.5);color:var(--ink);border-color:rgba(29,24,23,.35)}
+.hero .btn.ghost:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 @keyframes fadeup{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 @keyframes rise{from{opacity:0;transform:translateY(8px)}}
 @keyframes fade{from{opacity:0}}
-.seal{position:absolute;left:-30px;bottom:18%;width:104px;height:104px;border-radius:50%;background:#1a1514;color:var(--paper);box-shadow:0 0 0 1px rgba(243,211,207,.3)}
+.seal{position:absolute;left:-30px;bottom:18%;width:104px;height:104px;border-radius:50%;background:var(--paper);color:var(--rose-deep);box-shadow:0 0 0 1px rgba(142,79,90,.25),0 12px 30px rgba(142,79,90,.18)}
 .seal svg{width:100%;height:100%;animation:spin 26s linear infinite}
 .seal text{font:500 9.4px var(--sans);letter-spacing:.3em;text-transform:uppercase;fill:currentColor}
-.seal b{position:absolute;inset:0;display:grid;place-items:center;font:300 italic 30px/1 var(--serif);color:#f3d3cf}
+.seal b{position:absolute;inset:0;display:grid;place-items:center;font:300 italic 30px/1 var(--serif);color:var(--rose-deep)}
 .seal b img{width:54px;height:54px;border-radius:50%;display:block}
 @keyframes spin{to{transform:rotate(360deg)}}
 .cue{display:none}
