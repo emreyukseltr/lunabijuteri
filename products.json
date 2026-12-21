@@ -372,6 +372,20 @@
   "k": "ELK006PHK"
  },
  {
+  "id": "fusya-gri",
+  "n": "Fuşya Gri İnci Halka Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "fusya-gri-inci-halka-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Fuşya ve gri inci boncuklardan büyük halka küpe, altın renk kancalı. Fiyat çift içindir.",
+  "sold": false,
+  "k": "ELK007GİHK"
+ },
+ {
   "id": "papatya",
   "n": "Papatyalı Hal Hal",
   "c": "halhal",
@@ -386,20 +400,6 @@
   "b": "Çok sevilen",
   "hot": 1,
   "sold": false
- },
- {
-  "id": "fusya-gri",
-  "n": "Fuşya Gri İnci Halka Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "fusya-gri-inci-halka-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Fuşya ve gri inci boncuklardan büyük halka küpe, altın renk kancalı. Fiyat çift içindir.",
-  "sold": false,
-  "k": "ELK007GİHK"
  },
  {
   "id": "fusya-yesil",
