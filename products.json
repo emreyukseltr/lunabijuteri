@@ -199,21 +199,6 @@
   "st": 1
  },
  {
-  "id": "petrol",
-  "n": "Koyu Yeşil Damla Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "koyu-yesil-damla-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Koyu yeşil boncuklardan damla şeklinde, altın renk kancalı küpe. Fiyat çift içindir.",
-  "k": "ELK013KYK",
-  "sold": false,
-  "st": 1
- },
- {
   "id": "mor-beyaz",
   "n": "Şeffaf Mor ve Beyaz Küpe",
   "c": "kupe",
@@ -225,6 +210,21 @@
   ],
   "d": "Şeffaf mor ve beyaz boncuklardan damla küpe, altın renk kancalı. Fiyat çift içindir.",
   "k": "ELK014ŞMBK",
+  "sold": false,
+  "st": 1
+ },
+ {
+  "id": "petrol",
+  "n": "Koyu Yeşil Damla Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "koyu-yesil-damla-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Koyu yeşil boncuklardan damla şeklinde, altın renk kancalı küpe. Fiyat çift içindir.",
+  "k": "ELK013KYK",
   "sold": false,
   "st": 1
  },
