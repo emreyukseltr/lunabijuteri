@@ -333,21 +333,6 @@
   "st": 1
  },
  {
-  "id": "kalpli",
-  "n": "Kalpli Altın Görünümlü Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "kalpli-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Altın renk küçük kalp, altın renk kancalı sallantılı küpe. Fiyat çift içindir.",
-  "k": "ELK031KK",
-  "sold": false,
-  "st": 1
- },
- {
   "id": "pembe-inci-ve-pembe-boncuklu-gozluk-aski",
   "n": "Pembe İnci ve Pembe Boncuklu Gözlük Askısı",
   "c": "gozluk",
