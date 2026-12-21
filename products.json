@@ -647,20 +647,6 @@
   "sold": false
  },
  {
-  "id": "yuzuk-pembe",
-  "n": "Açık Pembe ve Koyu Pembe Yüzük",
-  "c": "yuzuk",
-  "p": 150,
-  "img": "acik-koyu-pembe-yuzuk.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Açık ve koyu pembe inci boncuklardan esnek yüzük.",
-  "k": "ELK0019APKPY",
-  "sold": false
- },
- {
   "id": "sari-yesil",
   "n": "Sarı Yeşil Halka Küpe",
   "c": "kupe",
@@ -673,6 +659,20 @@
   "d": "Sarı ve koyu yeşil boncuklardan halka küpe, altın renk kancalı. Fiyat çift içindir.",
   "sold": false,
   "k": "ELK008YSHK"
+ },
+ {
+  "id": "yuzuk-pembe",
+  "n": "Açık Pembe ve Koyu Pembe Yüzük",
+  "c": "yuzuk",
+  "p": 150,
+  "img": "acik-koyu-pembe-yuzuk.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Açık ve koyu pembe inci boncuklardan esnek yüzük.",
+  "k": "ELK0019APKPY",
+  "sold": false
  },
  {
   "id": "yuzuk-kirmizi",
