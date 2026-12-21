@@ -334,21 +334,6 @@
   "st": 1
  },
  {
-  "id": "k-harfli-bileklik",
-  "n": "K Harfli Bileklik",
-  "c": "bileklik",
-  "p": 200,
-  "img": "k-harfli-bileklik-mxxnrwml.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "",
-  "k": "ELK0026KHB",
-  "sold": false,
-  "t": "2026-12-21T19:19:11.172Z"
- },
- {
   "id": "kalpli",
   "n": "Kalpli Altın Görünümlü Küpe",
   "c": "kupe",
@@ -362,6 +347,21 @@
   "k": "ELK0023KK",
   "sold": false,
   "st": 1
+ },
+ {
+  "id": "k-harfli-bileklik",
+  "n": "K Harfli Bileklik",
+  "c": "bileklik",
+  "p": 200,
+  "img": "k-harfli-bileklik-mxxnrwml.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK0026KHB",
+  "sold": false,
+  "t": "2026-12-21T19:19:11.172Z"
  },
  {
   "id": "papatyali-kupe-ve-papatyali-incili-altin",
