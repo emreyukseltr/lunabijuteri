@@ -213,21 +213,6 @@
   "st": 1
  },
  {
-  "id": "fusya-gri",
-  "n": "Fuşya Gri Halka Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "fusya-gri-inci-halka-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Fuşya ve gri inci boncuklardan büyük halka küpe, altın renk kancalı. Fiyat çift içindir.",
-  "sold": false,
-  "k": "ELK024GİHK",
-  "st": 1
- },
- {
   "id": "fusya-yesil",
   "n": "Fuşya Yeşil Küpe",
   "c": "kupe",
