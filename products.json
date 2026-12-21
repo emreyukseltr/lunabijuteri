@@ -259,21 +259,6 @@
   "st": 1
  },
  {
-  "id": "fusya-yesil",
-  "n": "Fuşya Yeşil Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "fusya-yesil-halka-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Fuşya ve yeşil boncuklardan halka küpe, altın renk kancalı. Fiyat çift içindir.",
-  "sold": false,
-  "k": "ELK018FYK",
-  "st": 1
- },
- {
   "id": "mavi-beyaz",
   "n": "Mavi ve Beyaz Boncuklu Küpe",
   "c": "kupe",
