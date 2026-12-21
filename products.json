@@ -484,19 +484,5 @@
   "d": "Sarı ve koyu yeşil boncuklardan halka küpe, altın renk kancalı. Fiyat çift içindir.",
   "sold": false,
   "k": "ELK0033YSHK"
- },
- {
-  "id": "yuzuk-kirmizi",
-  "n": "Kırmızı ve Açık Pembe Yüzük",
-  "c": "yuzuk",
-  "p": 150,
-  "img": "kirmizi-acik-pembe-yuzuk.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Kırmızı ve açık pembe inci boncuklardan esnek yüzük.",
-  "k": "ELK0018KAPY",
-  "sold": false
  }
 ]
