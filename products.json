@@ -301,6 +301,21 @@
   "sold": false
  },
  {
+  "id": "inci-set",
+  "n": "İnci Kolye Seti",
+  "c": "set",
+  "p": 700,
+  "img": "inci-kolye-seti.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "İnci boncuklu kolye, küpe ve yüzükten oluşan takı seti. Kolye uzatma zincirli,  inci boncuklu Parçalar  ile birlikte fiyatlandırılmıştır.",
+  "k": "ELK004İKKYS",
+  "b": "Set",
+  "sold": false
+ },
+ {
   "id": "papatya",
   "n": "Papatyalı Hal Hal",
   "c": "halhal",
@@ -314,21 +329,6 @@
   "k": "ELK0033PHH",
   "b": "Çok sevilen",
   "hot": 1,
-  "sold": false
- },
- {
-  "id": "inci-set",
-  "n": "İnci Kolye Seti",
-  "c": "set",
-  "p": 700,
-  "img": "inci-kolye-seti.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "İnci boncuklu kolye, küpe ve yüzükten oluşan takı seti. Kolye uzatma zincirli,  inci boncuklu Parçalar  ile birlikte fiyatlandırılmıştır.",
-  "k": "ELK004İKKYS",
-  "b": "Set",
   "sold": false
  },
  {
