@@ -1,5 +1,21 @@
 [
  {
+  "id": "halka-kupe-2",
+  "n": "Yeşil Beyaz Halka Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "yesil-beyaz-halka-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Yeşil boncuklar ve beyaz ara pullardan büyük halka küpe, gümüş renk kancalı. Fiyat çift içindir.",
+  "k": "ELK028YBHK",
+  "sold": false,
+  "st": 1,
+  "del": "2026-12-21T18:54:10.253Z"
+ },
+ {
   "id": "fusya-yesil",
   "n": "Fuşya Yeşil Küpe",
   "c": "kupe",
