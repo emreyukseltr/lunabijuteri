@@ -1,21 +1,5 @@
 [
  {
-  "id": "turuncu-kelebek",
-  "n": "Turuncu Boncuklu Kelebek Hal Hal",
-  "c": "halhal",
-  "p": 250,
-  "img": "turuncu-kelebek-halhal.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Turuncu boncuklar ve ortasında altın renk kelebek. Uzatma zincirli hal hal.",
-  "k": "ELK007TBKHH",
-  "sold": false,
-  "st": 1,
-  "del": "2026-12-21T05:50:27.454Z"
- },
- {
   "id": "kirmizi-yesil-ve-pembe-kristal-kolye-kup",
   "n": "Kırmızı Yeşil ve Pembe Kristal Kolye Küpe ve Bileklik Seti",
   "c": "set",
