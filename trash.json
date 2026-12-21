@@ -1,5 +1,20 @@
 [
  {
+  "id": "yesil-beyaz-uzun-2",
+  "n": "Yeşil Beyaz Uzun Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "yesil-beyaz-uzun-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Fıstık yeşili boncuklar ve beyaz ara pullardan uzun sallantılı küpe, gümüş renk kancalı. Fiyat çift içindir.",
+  "k": "ELK0015YBUK",
+  "sold": false,
+  "del": "2026-12-21T07:11:04.628Z"
+ },
+ {
   "id": "turkuaz-kelebek-3",
   "n": "Turkuaz Kelebek Detaylı Hal Hal",
   "c": "halhal",
