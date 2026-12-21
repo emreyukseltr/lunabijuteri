@@ -259,20 +259,6 @@
   "sold": false
  },
  {
-  "id": "erkek",
-  "n": "Yetişkin Erkek Bileklik",
-  "c": "bileklik",
-  "p": 250,
-  "img": "lacivert-gri-bileklik.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Lacivert ve gri inci boncuklar, uzatma zincirli bileklik.",
-  "k": "ELK0021YEB",
-  "sold": false
- },
- {
   "id": "inci-set",
   "n": "İnci Kolye Seti",
   "c": "set",
@@ -285,6 +271,20 @@
   "d": "İnci boncuklu kolye, küpe ve yüzükten oluşan takı seti. Kolye uzatma zincirli,  inci boncuklu Parçalar  ile birlikte fiyatlandırılmıştır.",
   "k": "ELK004İKKYS",
   "b": "Set",
+  "sold": false
+ },
+ {
+  "id": "erkek",
+  "n": "Yetişkin Erkek Bileklik",
+  "c": "bileklik",
+  "p": 250,
+  "img": "lacivert-gri-bileklik.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Lacivert ve gri inci boncuklar, uzatma zincirli bileklik.",
+  "k": "ELK0021YEB",
   "sold": false
  },
  {
