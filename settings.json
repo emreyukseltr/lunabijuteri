@@ -4,5 +4,26 @@
   "banka": "QNB",
   "iban": "TR600011100000000163418626",
   "not": "Alıcı İsim Soyisim Telefon Numarası Mutlaka Belirtirseniz Seviniriz. \nİyi Günlerde Kullanmak Dileğiyle. Hoşçakalın."
- }
+ },
+ "duyuru": [
+  "LUNA BİJUTERİ BURSA AÇILIŞINA ÖZEL TÜM ÜRÜNLERDE  %40 İNDİRİM"
+ ],
+ "kargo": {
+  "limit": 500
+ },
+ "kupon": [
+  {
+   "k": "YENİYIL2027",
+   "alt": 200,
+   "tl": 10,
+   "y": 0
+  }
+ ],
+ "satici": {
+  "ad": "Luna Bijuteri Bursa",
+  "adres": "29 Ekim Mah 525.sok No:7 Daire:2 TREND BY KUMOVA SİTESİ NİLÜFER BURSA",
+  "eposta": "bujeteriluna@gmail.com",
+  "vergi": "6251103830"
+ },
+ "vitrin": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-2"
 }
