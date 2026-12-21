@@ -244,21 +244,6 @@
   "st": 1
  },
  {
-  "id": "sari-yesil",
-  "n": "Sarı Yeşil Halka Küpe",
-  "c": "kupe",
-  "p": 250,
-  "img": "sari-yesil-halka-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Sarı ve koyu yeşil boncuklardan halka küpe, altın renk kancalı. Fiyat çift içindir.",
-  "sold": false,
-  "k": "ELK030YSHK",
-  "st": 1
- },
- {
   "id": "pembe-inci",
   "n": "Pembe İnci Halka Küpe",
   "c": "kupe",
@@ -271,6 +256,21 @@
   "d": "Pembe inci boncuklardan büyük halka küpe, gümüş renk kancalı. Fiyat çift içindir.",
   "sold": false,
   "k": "ELK023PHK",
+  "st": 1
+ },
+ {
+  "id": "sari-yesil",
+  "n": "Sarı Yeşil Halka Küpe",
+  "c": "kupe",
+  "p": 250,
+  "img": "sari-yesil-halka-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Sarı ve koyu yeşil boncuklardan halka küpe, altın renk kancalı. Fiyat çift içindir.",
+  "sold": false,
+  "k": "ELK030YSHK",
   "st": 1
  }
 ]
