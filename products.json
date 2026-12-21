@@ -228,6 +228,21 @@
   "st": 1
  },
  {
+  "id": "mor-kirmizi",
+  "n": "Mor ve Kırmızı Boncuklu Bileklik",
+  "c": "bileklik",
+  "p": 200,
+  "img": "mor-kirmizi-bileklik.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Mor ve kırmızı inci boncuklar, uzatma zincirli bileklik.",
+  "k": "ELK020MKBB",
+  "sold": false,
+  "st": 1
+ },
+ {
   "id": "mor-pembe-set-2",
   "n": "Mor ve Pembe Dönmeli Bileklik Küpe ve Kolye Seti",
   "c": "set",
@@ -240,21 +255,6 @@
   "d": "Mor ve pembe inci boncuklu kolye, bileklik ve küpeden oluşan set. Kolye ve bileklik uzatma zincirli. Parçalar birlikte fiyatlandırılmıştır.",
   "k": "ELK017MPDBKKS",
   "b": "Set",
-  "sold": false,
-  "st": 1
- },
- {
-  "id": "mor-kirmizi",
-  "n": "Mor ve Kırmızı Boncuklu Bileklik",
-  "c": "bileklik",
-  "p": 200,
-  "img": "mor-kirmizi-bileklik.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Mor ve kırmızı inci boncuklar, uzatma zincirli bileklik.",
-  "k": "ELK020MKBB",
   "sold": false,
   "st": 1
  },
