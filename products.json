@@ -229,21 +229,6 @@
   "st": 1
  },
  {
-  "id": "halka-kupe",
-  "n": "Yeşil Beyaz Halka Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "yesil-beyaz-halka-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Yeşil boncuklar ve beyaz ara pullardan büyük halka küpe, gümüş renk kancalı. Fiyat çift içindir.",
-  "k": "ELK027YBHK",
-  "sold": false,
-  "st": 1
- },
- {
   "id": "pembe-inci",
   "n": "Pembe İnci Halka Küpe",
   "c": "kupe",
@@ -256,6 +241,21 @@
   "d": "Pembe inci boncuklardan büyük halka küpe, gümüş renk kancalı. Fiyat çift içindir.",
   "sold": false,
   "k": "ELK023PHK",
+  "st": 1
+ },
+ {
+  "id": "halka-kupe",
+  "n": "Yeşil Beyaz Halka Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "yesil-beyaz-halka-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Yeşil boncuklar ve beyaz ara pullardan büyük halka küpe, gümüş renk kancalı. Fiyat çift içindir.",
+  "k": "ELK027YBHK",
+  "sold": false,
   "st": 1
  },
  {
