@@ -90,21 +90,6 @@
   "st": 1
  },
  {
-  "id": "koyu-pembe-ve-beyaz-boncuklu-bileklik",
-  "n": "Koyu Pembe ve Beyaz Boncuklu Bileklik",
-  "c": "bileklik",
-  "p": 200,
-  "img": "koyu-pembe-ve-beyaz-boncuklu-bileklik-mxxouysp.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "",
-  "k": "ELK0028KPBBB",
-  "sold": false,
-  "t": "2026-12-21T19:49:34.409Z"
- },
- {
   "id": "kirmizi-yesil-ve-pembe-kristal-kolye-kup",
   "n": "Kırmızı Yeşil ve Pembe Kristal Kolye Küpe ve Bileklik Seti",
   "c": "set",
@@ -118,6 +103,21 @@
   "k": "ELK007YPKKKBS",
   "sold": false,
   "st": 1
+ },
+ {
+  "id": "koyu-pembe-ve-beyaz-boncuklu-bileklik",
+  "n": "Koyu Pembe ve Beyaz Boncuklu Bileklik",
+  "c": "bileklik",
+  "p": 200,
+  "img": "koyu-pembe-ve-beyaz-boncuklu-bileklik-mxxouysp.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK0028KPBBB",
+  "sold": false,
+  "t": "2026-12-21T19:49:34.409Z"
  },
  {
   "id": "mor-pembe-set-2",
