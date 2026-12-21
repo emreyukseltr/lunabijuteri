@@ -452,7 +452,8 @@
   ],
   "d": "Altın renk küçük kalp, altın renk kancalı sallantılı küpe. Fiyat çift içindir.",
   "k": "ELK0030KK",
-  "sold": false
+  "sold": false,
+  "st": 1
  },
  {
   "id": "damla-kupe",
