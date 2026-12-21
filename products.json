@@ -259,21 +259,6 @@
   "t": "2026-12-21T19:07:36.469Z"
  },
  {
-  "id": "fusya-yesil",
-  "n": "Fuşya Yeşil Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "fusya-yesil-halka-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Fuşya ve yeşil boncuklardan halka küpe, altın renk kancalı. Fiyat çift içindir.",
-  "sold": false,
-  "k": "ELK018FYK",
-  "st": 1
- },
- {
   "id": "fusya-gri",
   "n": "Pembe ve Gri Halka Küpe",
   "c": "kupe",
@@ -286,6 +271,21 @@
   "d": "Fuşya ve gri inci boncuklardan büyük halka küpe, altın renk kancalı. Fiyat çift içindir.",
   "sold": false,
   "k": "ELK017PGHK",
+  "st": 1
+ },
+ {
+  "id": "fusya-yesil",
+  "n": "Fuşya Yeşil Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "fusya-yesil-halka-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Fuşya ve yeşil boncuklardan halka küpe, altın renk kancalı. Fiyat çift içindir.",
+  "sold": false,
+  "k": "ELK018FYK",
   "st": 1
  },
  {
