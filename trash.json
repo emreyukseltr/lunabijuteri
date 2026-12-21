@@ -1,5 +1,22 @@
 [
  {
+  "id": "yesil-ve-inci-gozluk-askisi-2",
+  "n": "Yeşil ve İnci Gözlük Askısı",
+  "c": "gozluk",
+  "p": 250,
+  "img": "yesil-ve-inci-gozluk-askisi-mxom39ly.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK001YİGA",
+  "sold": false,
+  "b": "Yeni",
+  "st": 1,
+  "del": "2026-12-21T07:30:31.920Z"
+ },
+ {
   "id": "yesil-beyaz-uzun-2",
   "n": "Yeşil Beyaz Uzun Küpe",
   "c": "kupe",
