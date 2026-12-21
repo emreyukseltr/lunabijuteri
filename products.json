@@ -119,5 +119,20 @@
   "k": "ELK008KBBHH",
   "sold": false,
   "st": 1
+ },
+ {
+  "id": "turuncu-kelebek",
+  "n": "Turuncu Boncuklu Kelebek Hal Hal",
+  "c": "halhal",
+  "p": 250,
+  "img": "turuncu-kelebek-halhal.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Turuncu boncuklar ve ortasında altın renk kelebek. Uzatma zincirli hal hal.",
+  "k": "ELK007TBKHH",
+  "sold": false,
+  "st": 1
  }
 ]
