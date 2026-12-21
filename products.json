@@ -288,20 +288,6 @@
   "sold": false
  },
  {
-  "id": "mor-kirmizi",
-  "n": "Mor ve Kırmızı Boncuklu Bileklik",
-  "c": "bileklik",
-  "p": 250,
-  "img": "mor-kirmizi-bileklik.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Mor ve kırmızı inci boncuklar, uzatma zincirli bileklik.",
-  "k": "ELK0020MKBB",
-  "sold": false
- },
- {
   "id": "inci-mavi",
   "n": "İnci ve Açık Mavi Halka Küpe",
   "c": "kupe",
@@ -313,6 +299,20 @@
   ],
   "d": "İnci ve açık mavi boncuklardan halka küpe, gümüş renk kancalı. Fiyat çift içindir.",
   "k": "ELK0012İAMHK",
+  "sold": false
+ },
+ {
+  "id": "mor-kirmizi",
+  "n": "Mor ve Kırmızı Boncuklu Bileklik",
+  "c": "bileklik",
+  "p": 250,
+  "img": "mor-kirmizi-bileklik.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Mor ve kırmızı inci boncuklar, uzatma zincirli bileklik.",
+  "k": "ELK0020MKBB",
   "sold": false
  },
  {
