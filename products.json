@@ -45,21 +45,6 @@
   "st": 1
  },
  {
-  "id": "koyu-pembe-ve-beyaz-boncuklu-bileklik",
-  "n": "Koyu Pembe ve Beyaz Boncuklu Bileklik",
-  "c": "bileklik",
-  "p": 200,
-  "img": "koyu-pembe-ve-beyaz-boncuklu-bileklik-mxxouysp.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "",
-  "k": "ELK0028KPBBB",
-  "sold": false,
-  "t": "2026-12-21T19:49:34.409Z"
- },
- {
   "id": "turuncu-kelebek",
   "n": "Turuncu Boncuklu Turuncu Kelebek Detaylı Hal Hal",
   "c": "halhal",
@@ -73,6 +58,21 @@
   "k": "ELK004TBKHH",
   "sold": false,
   "st": 1
+ },
+ {
+  "id": "koyu-pembe-ve-beyaz-boncuklu-bileklik",
+  "n": "Koyu Pembe ve Beyaz Boncuklu Bileklik",
+  "c": "bileklik",
+  "p": 200,
+  "img": "koyu-pembe-ve-beyaz-boncuklu-bileklik-mxxouysp.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK0028KPBBB",
+  "sold": false,
+  "t": "2026-12-21T19:49:34.409Z"
  },
  {
   "id": "turkuaz-kelebek",
