@@ -304,21 +304,6 @@
   "st": 1
  },
  {
-  "id": "mavi-beyaz",
-  "n": "Mavi ve Beyaz Boncuklu Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "mavi-beyaz-boncuk-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Mavi ve beyaz boncuklardan minik halka küpe, altın renk kancalı. Fiyat çift içindir.",
-  "k": "ELK029MBBK",
-  "sold": false,
-  "st": 1
- },
- {
   "id": "damla-kupe",
   "n": "Fuşya ve Mint Küpe",
   "c": "kupe",
@@ -330,6 +315,21 @@
   ],
   "d": "Fuşya ve mint boncuklardan damla küpe, altın renk kancalı. Fiyat çift içindir.",
   "k": "ELK028FMHK",
+  "sold": false,
+  "st": 1
+ },
+ {
+  "id": "mavi-beyaz",
+  "n": "Mavi ve Beyaz Boncuklu Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "mavi-beyaz-boncuk-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Mavi ve beyaz boncuklardan minik halka küpe, altın renk kancalı. Fiyat çift içindir.",
+  "k": "ELK029MBBK",
   "sold": false,
   "st": 1
  },
