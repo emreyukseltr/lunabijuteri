@@ -333,21 +333,6 @@
   "st": 1
  },
  {
-  "id": "sari-yesil",
-  "n": "Sarı Yeşil Halka Küpe",
-  "c": "kupe",
-  "p": 250,
-  "img": "sari-yesil-halka-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Sarı ve koyu yeşil boncuklardan halka küpe, altın renk kancalı. Fiyat çift içindir.",
-  "sold": false,
-  "k": "ELK030YSHK",
-  "st": 1
- },
- {
   "id": "mor-pembe-set-2",
   "n": "Mor ve Pembe Dönmeli Bileklik Küpe ve Kolye Seti",
   "c": "set",
@@ -361,6 +346,21 @@
   "k": "ELK017MPDBKKS",
   "b": "Set",
   "sold": false,
+  "st": 1
+ },
+ {
+  "id": "sari-yesil",
+  "n": "Sarı Yeşil Halka Küpe",
+  "c": "kupe",
+  "p": 250,
+  "img": "sari-yesil-halka-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Sarı ve koyu yeşil boncuklardan halka küpe, altın renk kancalı. Fiyat çift içindir.",
+  "sold": false,
+  "k": "ELK030YSHK",
   "st": 1
  },
  {
