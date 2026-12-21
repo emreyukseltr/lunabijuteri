@@ -275,21 +275,6 @@
   "st": 1
  },
  {
-  "id": "erkek",
-  "n": "Mavi Gri Erkek Çocuk Bileklik",
-  "c": "bileklik",
-  "p": 100,
-  "img": "lacivert-gri-bileklik.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Lacivert ve gri inci boncuklar, uzatma zincirli bileklik.",
-  "k": "ELK019MGEÇB",
-  "sold": false,
-  "st": 1
- },
- {
   "id": "yesil-kirmizi",
   "n": "Koyu Yeşil ve Kırmızı Küpe",
   "c": "kupe",
