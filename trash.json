@@ -1,5 +1,20 @@
 [
  {
+  "id": "yuzuk-pembe",
+  "n": "Açık Pembe ve Koyu Pembe Yüzük",
+  "c": "yuzuk",
+  "p": 150,
+  "img": "acik-koyu-pembe-yuzuk.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Açık ve koyu pembe inci boncuklardan esnek yüzük.",
+  "k": "ELK0019APKPY",
+  "sold": false,
+  "del": "2026-12-21T07:34:19.000Z"
+ },
+ {
   "id": "turkuaz-kelebek-2",
   "n": "Turkuaz Kelebek Detaylı Hal Hal",
   "c": "halhal",
