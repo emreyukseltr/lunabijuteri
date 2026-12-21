@@ -289,21 +289,6 @@
   "st": 1
  },
  {
-  "id": "mavi-beyaz",
-  "n": "Mavi ve Beyaz Boncuklu Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "mavi-beyaz-boncuk-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Mavi ve beyaz boncuklardan minik halka küpe, altın renk kancalı. Fiyat çift içindir.",
-  "k": "ELK029MBBK",
-  "sold": false,
-  "st": 1
- },
- {
   "id": "halka-kupe-2",
   "n": "Yeşil Beyaz Halka Küpe",
   "c": "kupe",
@@ -315,6 +300,21 @@
   ],
   "d": "Yeşil boncuklar ve beyaz ara pullardan büyük halka küpe, gümüş renk kancalı. Fiyat çift içindir.",
   "k": "ELK028YBHK",
+  "sold": false,
+  "st": 1
+ },
+ {
+  "id": "mavi-beyaz",
+  "n": "Mavi ve Beyaz Boncuklu Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "mavi-beyaz-boncuk-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Mavi ve beyaz boncuklardan minik halka küpe, altın renk kancalı. Fiyat çift içindir.",
+  "k": "ELK029MBBK",
   "sold": false,
   "st": 1
  },
