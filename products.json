@@ -287,20 +287,6 @@
   "sold": false
  },
  {
-  "id": "turuncu-yesil",
-  "n": "Turuncu Yeşil Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "turuncu-yesil-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Turuncu ve yeşil boncuklardan damla küpe, altın renk kancalı. Fiyat çift içindir.",
-  "k": "ELK0033TYK",
-  "sold": false
- },
- {
   "id": "inci-set",
   "n": "İnci Kolye Seti",
   "c": "set",
@@ -313,6 +299,20 @@
   "d": "İnci boncuklu kolye, küpe ve yüzükten oluşan takı seti. Kolye uzatma zincirli,  inci boncuklu Parçalar  ile birlikte fiyatlandırılmıştır.",
   "k": "ELK004İKKYS",
   "b": "Set",
+  "sold": false
+ },
+ {
+  "id": "turuncu-yesil",
+  "n": "Turuncu Yeşil Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "turuncu-yesil-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Turuncu ve yeşil boncuklardan damla küpe, altın renk kancalı. Fiyat çift içindir.",
+  "k": "ELK0033TYK",
   "sold": false
  },
  {
