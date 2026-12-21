@@ -151,21 +151,6 @@
   "st": 1
  },
  {
-  "id": "pembe-kupe-kolye-ve-bileklik-seti",
-  "n": "Pembe Küpe Kolye ve Bileklik Seti",
-  "c": "set",
-  "p": 500,
-  "img": "pembe-kupe-kolye-ve-bileklik-seti-mxolg8us.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "",
-  "k": "ELK011PKKBS",
-  "sold": false,
-  "st": 1
- },
- {
   "id": "mor-kirmizi",
   "n": "Mor ve Kırmızı Boncuklu Bileklik",
   "c": "bileklik",
@@ -177,6 +162,21 @@
   ],
   "d": "Mor ve kırmızı inci boncuklar, uzatma zincirli bileklik.",
   "k": "ELK020MKBB",
+  "sold": false,
+  "st": 1
+ },
+ {
+  "id": "pembe-kupe-kolye-ve-bileklik-seti",
+  "n": "Pembe Küpe Kolye ve Bileklik Seti",
+  "c": "set",
+  "p": 500,
+  "img": "pembe-kupe-kolye-ve-bileklik-seti-mxolg8us.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK011PKKBS",
   "sold": false,
   "st": 1
  },
