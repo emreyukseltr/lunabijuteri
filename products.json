@@ -74,5 +74,20 @@
   "k": "ELK005MKİGA",
   "sold": false,
   "st": 1
+ },
+ {
+  "id": "tesbih",
+  "n": "Kadın 33'lük Tesbih",
+  "c": "tesbih",
+  "p": 250,
+  "img": "kadin-33luk-tesbih.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Kırmızı inci boncuklar ve gümüş renk ara başlıklarla 33'lük tesbih.",
+  "k": "ELK006KT",
+  "sold": false,
+  "st": 1
  }
 ]
