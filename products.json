@@ -90,21 +90,6 @@
   "t": "2026-12-21T19:33:17.670Z"
  },
  {
-  "id": "kirmizi-yesil-ve-pembe-kristal-kolye-kup",
-  "n": "Kırmızı Yeşil ve Pembe Kristal Kolye Küpe ve Bileklik Seti",
-  "c": "set",
-  "p": 700,
-  "img": "kirmizi-yesil-ve-pembe-kristal-kolye-kup-mxrccozt.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Kırmızı Yeşil ve Pembe Kristal Kolye Küpe ve Bileklik Seti",
-  "k": "ELK007YPKKKBS",
-  "sold": false,
-  "st": 1
- },
- {
   "id": "pembe-kupe-kolye-ve-bileklik-seti",
   "n": "Pembe Küpe Kolye ve Bileklik Seti",
   "c": "set",
@@ -116,6 +101,21 @@
   ],
   "d": "",
   "k": "ELK006PKKBS",
+  "sold": false,
+  "st": 1
+ },
+ {
+  "id": "kirmizi-yesil-ve-pembe-kristal-kolye-kup",
+  "n": "Kırmızı Yeşil ve Pembe Kristal Kolye Küpe ve Bileklik Seti",
+  "c": "set",
+  "p": 700,
+  "img": "kirmizi-yesil-ve-pembe-kristal-kolye-kup-mxrccozt.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Kırmızı Yeşil ve Pembe Kristal Kolye Küpe ve Bileklik Seti",
+  "k": "ELK007YPKKKBS",
   "sold": false,
   "st": 1
  },
