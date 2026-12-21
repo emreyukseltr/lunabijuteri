@@ -223,8 +223,9 @@
    "silver"
   ],
   "d": "Mavi ve beyaz inci boncuklu bileklik ile küpeden oluşan set. Bileklik uzatma zincirli. Parçalar birlikte fiyatlandırılmıştır.",
-  "k": "ELK0016MBKBS",
+  "k": "ELK0015MBKBS",
   "b": "Set",
-  "sold": false
+  "sold": false,
+  "st": 1
  }
 ]
