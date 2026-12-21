@@ -1,5 +1,21 @@
 [
  {
+  "id": "tesbih",
+  "n": "Kadın 33'lük Tesbih",
+  "c": "tesbih",
+  "p": 250,
+  "img": "kadin-33luk-tesbih.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Kırmızı inci boncuklar ve gümüş renk ara başlıklarla 33'lük tesbih.",
+  "k": "ELK006KT",
+  "sold": false,
+  "st": 1,
+  "del": "2026-12-21T06:18:34.039Z"
+ },
+ {
   "id": "pembe-kupe-kolye-ve-bileklik-seti-2",
   "n": "Pembe Küpe Kolye ve Bileklik Seti",
   "c": "kupe",
