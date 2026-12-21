@@ -184,21 +184,6 @@
   "st": 1
  },
  {
-  "id": "halka-kupe",
-  "n": "Yeşil Beyaz Halka Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "yesil-beyaz-halka-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Yeşil boncuklar ve beyaz ara pullardan büyük halka küpe, gümüş renk kancalı. Fiyat çift içindir.",
-  "k": "ELK027YBHK",
-  "sold": false,
-  "st": 1
- },
- {
   "id": "petrol",
   "n": "Koyu Yeşil Damla Küpe",
   "c": "kupe",
@@ -210,6 +195,21 @@
   ],
   "d": "Koyu yeşil boncuklardan damla şeklinde, altın renk kancalı küpe. Fiyat çift içindir.",
   "k": "ELK020KYK",
+  "sold": false,
+  "st": 1
+ },
+ {
+  "id": "halka-kupe",
+  "n": "Yeşil Beyaz Halka Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "yesil-beyaz-halka-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Yeşil boncuklar ve beyaz ara pullardan büyük halka küpe, gümüş renk kancalı. Fiyat çift içindir.",
+  "k": "ELK027YBHK",
   "sold": false,
   "st": 1
  },
