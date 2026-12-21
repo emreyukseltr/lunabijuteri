@@ -619,20 +619,6 @@
   "st": 1
  },
  {
-  "id": "yuzuk-lacivert",
-  "n": "Gri ve Lacivert Yüzük",
-  "c": "yuzuk",
-  "p": 150,
-  "img": "gri-lacivert-yuzuk.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Gri ve lacivert inci boncuklardan esnek yüzük.",
-  "k": "ELK0017GLY",
-  "sold": false
- },
- {
   "id": "sari-yesil",
   "n": "Sarı Yeşil Halka Küpe",
   "c": "kupe",
@@ -645,6 +631,20 @@
   "d": "Sarı ve koyu yeşil boncuklardan halka küpe, altın renk kancalı. Fiyat çift içindir.",
   "sold": false,
   "k": "ELK008YSHK"
+ },
+ {
+  "id": "yuzuk-lacivert",
+  "n": "Gri ve Lacivert Yüzük",
+  "c": "yuzuk",
+  "p": 150,
+  "img": "gri-lacivert-yuzuk.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Gri ve lacivert inci boncuklardan esnek yüzük.",
+  "k": "ELK0017GLY",
+  "sold": false
  },
  {
   "id": "yuzuk-gri",
