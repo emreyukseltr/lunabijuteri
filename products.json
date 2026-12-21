@@ -60,21 +60,6 @@
   "st": 1
  },
  {
-  "id": "pembe-kupe-kolye-ve-bileklik-seti",
-  "n": "Pembe Küpe Kolye ve Bileklik Seti",
-  "c": "set",
-  "p": 500,
-  "img": "pembe-kupe-kolye-ve-bileklik-seti-mxolg8us.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "",
-  "k": "ELK006PKKBS",
-  "sold": false,
-  "st": 1
- },
- {
   "id": "turkuaz-kelebek",
   "n": "Turkuaz Boncuklu Turkuaz Kelebek Detaylı Hal Hal",
   "c": "halhal",
@@ -86,6 +71,21 @@
   ],
   "d": "Turkuaz boncuklar ve ortasında kelebek detay. Uzatma zincirli hal hal.",
   "k": "ELK005TBKDHH",
+  "sold": false,
+  "st": 1
+ },
+ {
+  "id": "pembe-kupe-kolye-ve-bileklik-seti",
+  "n": "Pembe Küpe Kolye ve Bileklik Seti",
+  "c": "set",
+  "p": 500,
+  "img": "pembe-kupe-kolye-ve-bileklik-seti-mxolg8us.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK006PKKBS",
   "sold": false,
   "st": 1
  },
