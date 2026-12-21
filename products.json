@@ -289,21 +289,6 @@
   "st": 1
  },
  {
-  "id": "damla-kupe",
-  "n": "Fuşya ve Mint Halka Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "fusya-mint-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Fuşya ve mint boncuklardan damla küpe, altın renk kancalı. Fiyat çift içindir.",
-  "k": "ELK020FMHK",
-  "sold": false,
-  "st": 1
- },
- {
   "id": "halka-kupe-2",
   "n": "Yeşil Beyaz Halka Küpe",
   "c": "kupe",
@@ -315,6 +300,21 @@
   ],
   "d": "Yeşil boncuklar ve beyaz ara pullardan büyük halka küpe, gümüş renk kancalı. Fiyat çift içindir.",
   "k": "ELK019YBHK",
+  "sold": false,
+  "st": 1
+ },
+ {
+  "id": "damla-kupe",
+  "n": "Fuşya ve Mint Halka Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "fusya-mint-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Fuşya ve mint boncuklardan damla küpe, altın renk kancalı. Fiyat çift içindir.",
+  "k": "ELK020FMHK",
   "sold": false,
   "st": 1
  },
