@@ -229,21 +229,6 @@
   "t": "2026-12-21T19:19:11.172Z"
  },
  {
-  "id": "yesil-beyaz-uzun",
-  "n": "Yeşil Beyaz Uzun Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "yesil-beyaz-uzun-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Fıstık yeşili boncuklar ve beyaz ara pullardan uzun sallantılı küpe, gümüş renk kancalı. Fiyat çift içindir.",
-  "k": "ELK015YBUK",
-  "sold": false,
-  "st": 1
- },
- {
   "id": "pembe-inci",
   "n": "Pembe İnci Halka Küpe",
   "c": "kupe",
@@ -256,6 +241,21 @@
   "d": "Pembe inci boncuklardan büyük halka küpe, gümüş renk kancalı. Fiyat çift içindir.",
   "sold": false,
   "k": "ELK016PİHK",
+  "st": 1
+ },
+ {
+  "id": "yesil-beyaz-uzun",
+  "n": "Yeşil Beyaz Uzun Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "yesil-beyaz-uzun-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Fıstık yeşili boncuklar ve beyaz ara pullardan uzun sallantılı küpe, gümüş renk kancalı. Fiyat çift içindir.",
+  "k": "ELK015YBUK",
+  "sold": false,
   "st": 1
  },
  {
