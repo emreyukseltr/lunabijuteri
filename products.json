@@ -31,6 +31,21 @@
   "st": 1
  },
  {
+  "id": "siyah-ve-kirmizi-kristal-gozluk-askisi",
+  "n": "Siyah ve Kırmızı Kristal Gözlük Askısı",
+  "c": "gozluk",
+  "p": 250,
+  "img": "siyah-ve-kirmizi-kristal-gozluk-askisi-mxolo7t9.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK003SKKGA",
+  "sold": false,
+  "st": 1
+ },
+ {
   "id": "pembe-kupe-kolye-ve-bileklik-seti-2",
   "n": "Pembe Küpe Kolye ve Bileklik Seti",
   "c": "kupe",
@@ -44,21 +59,6 @@
   "k": "ELK014PKKBS",
   "sold": false,
   "t": "2026-12-21T06:12:57.808Z",
-  "st": 1
- },
- {
-  "id": "siyah-ve-kirmizi-kristal-gozluk-askisi",
-  "n": "Siyah ve Kırmızı Kristal Gözlük Askısı",
-  "c": "gozluk",
-  "p": 250,
-  "img": "siyah-ve-kirmizi-kristal-gozluk-askisi-mxolo7t9.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "",
-  "k": "ELK003SKKGA",
-  "sold": false,
   "st": 1
  },
  {
