@@ -376,5 +376,21 @@
   "k": "ELK004PİPBGA",
   "sold": false,
   "st": 1
+ },
+ {
+  "id": "mor-pembe-set-2",
+  "n": "Mor ve Pembe Dönmeli Bileklik Küpe ve Kolye Seti",
+  "c": "set",
+  "p": 500,
+  "img": "mor-pembe-donmeli-set.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Mor ve pembe inci boncuklu kolye, bileklik ve küpeden oluşan set. Kolye ve bileklik uzatma zincirli. Parçalar birlikte fiyatlandırılmıştır.",
+  "k": "ELK017MPDBKKS",
+  "b": "Set",
+  "sold": false,
+  "st": 1
  }
 ]
