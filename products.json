@@ -196,22 +196,6 @@
   "st": 1
  },
  {
-  "id": "mavi-boncuklu-ve-incili-kolye-ve-kupe-se",
-  "n": "Mavi Boncuklu ve İncili Kolye ve Küpe Seti",
-  "c": "set",
-  "p": 450,
-  "img": "mavi-boncuklu-ve-incili-kolye-ve-kupe-se-mxwvc9he.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "",
-  "k": "ELK014MBİKKKS",
-  "sold": false,
-  "t": "2026-12-21T06:03:09.486Z",
-  "st": 1
- },
- {
   "id": "pembe-kupe-kolye-ve-bileklik-seti-2",
   "n": "Pembe Küpe ve Bileklik Seti",
   "c": "set",
@@ -225,6 +209,22 @@
   "k": "ELK015PKKBS",
   "sold": false,
   "t": "2026-12-21T06:12:57.808Z",
+  "st": 1
+ },
+ {
+  "id": "mavi-boncuklu-ve-incili-kolye-ve-kupe-se",
+  "n": "Mavi Boncuklu ve İncili Kolye ve Küpe Seti",
+  "c": "set",
+  "p": 450,
+  "img": "mavi-boncuklu-ve-incili-kolye-ve-kupe-se-mxwvc9he.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK014MBİKKKS",
+  "sold": false,
+  "t": "2026-12-21T06:03:09.486Z",
   "st": 1
  },
  {
