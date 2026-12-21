@@ -213,21 +213,6 @@
   "st": 1
  },
  {
-  "id": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-2",
-  "n": "Mavi Kare Boncuklu ve İncili Küpe ve Bileklik Seti",
-  "c": "set",
-  "p": 450,
-  "img": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-mxomaesa.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "",
-  "k": "ELK015MKBİKBS",
-  "sold": false,
-  "st": 1
- },
- {
   "id": "mor-kirmizi",
   "n": "Mor ve Kırmızı Boncuklu Bileklik",
   "c": "bileklik",
@@ -239,6 +224,21 @@
   ],
   "d": "Mor ve kırmızı inci boncuklar, uzatma zincirli bileklik.",
   "k": "ELK020MKBB",
+  "sold": false,
+  "st": 1
+ },
+ {
+  "id": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-2",
+  "n": "Mavi Kare Boncuklu ve İncili Küpe ve Bileklik Seti",
+  "c": "set",
+  "p": 450,
+  "img": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-mxomaesa.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK015MKBİKBS",
   "sold": false,
   "st": 1
  },
