@@ -1,5 +1,21 @@
 [
  {
+  "id": "erkek",
+  "n": "Mavi Gri Erkek Çocuk Bileklik",
+  "c": "bileklik",
+  "p": 100,
+  "img": "lacivert-gri-bileklik.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Lacivert ve gri inci boncuklar, uzatma zincirli bileklik.",
+  "k": "ELK019MGEÇB",
+  "sold": false,
+  "st": 1,
+  "del": "2026-12-21T15:11:25.664Z"
+ },
+ {
   "id": "halka-kupe",
   "n": "Yeşil Beyaz Halka Küpe",
   "c": "kupe",
