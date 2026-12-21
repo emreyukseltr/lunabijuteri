@@ -256,7 +256,8 @@
   "d": "Mor ve pembe inci boncuklu kolye, bileklik ve küpeden oluşan set. Kolye ve bileklik uzatma zincirli. Parçalar birlikte fiyatlandırılmıştır.",
   "k": "ELK0017MPDBKKS",
   "b": "Set",
-  "sold": false
+  "sold": false,
+  "st": 1
  },
  {
   "id": "inci-set",
