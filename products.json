@@ -259,21 +259,6 @@
   "st": 1
  },
  {
-  "id": "pembe-kirmizi-yesil-ve-siyah-kristal-kol",
-  "n": "Pembe Kırmızı Yeşil ve Siyah Kristal Kolyee",
-  "c": "kupe",
-  "p": 200,
-  "img": "pembe-kirmizi-yesil-ve-siyah-kristal-kol-mxxp6eks.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "",
-  "k": "ELK0029PKYSKK",
-  "sold": false,
-  "t": "2026-12-21T19:58:24.905Z"
- },
- {
   "id": "fusya-yesil",
   "n": "Fuşya Yeşil Küpe",
   "c": "kupe",
@@ -287,6 +272,21 @@
   "sold": false,
   "k": "ELK018FYK",
   "st": 1
+ },
+ {
+  "id": "pembe-kirmizi-yesil-ve-siyah-kristal-kol",
+  "n": "Pembe Kırmızı Yeşil ve Siyah Kristal Kolyee",
+  "c": "kupe",
+  "p": 200,
+  "img": "pembe-kirmizi-yesil-ve-siyah-kristal-kol-mxxp6eks.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK0029PKYSKK",
+  "sold": false,
+  "t": "2026-12-21T19:58:24.905Z"
  },
  {
   "id": "halka-kupe-2",
