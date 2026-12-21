@@ -31,21 +31,6 @@
   "st": 1
  },
  {
-  "id": "siyah-ve-kirmizi-kristal-gozluk-askisi",
-  "n": "Siyah ve Kırmızı Kristal Gözlük Askısı",
-  "c": "gozluk",
-  "p": 250,
-  "img": "siyah-ve-kirmizi-kristal-gozluk-askisi-mxolo7t9.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "",
-  "k": "ELK003SKKGA",
-  "sold": false,
-  "st": 1
- },
- {
   "id": "mavi-boncuklu-ve-incili-kolye-ve-kupe-se",
   "n": "Mavi Boncuklu ve İncili Kolye ve Küpe Seti",
   "c": "kupe",
@@ -59,6 +44,21 @@
   "k": "ELK013MBİKKKS",
   "sold": false,
   "t": "2026-12-21T06:03:09.486Z",
+  "st": 1
+ },
+ {
+  "id": "siyah-ve-kirmizi-kristal-gozluk-askisi",
+  "n": "Siyah ve Kırmızı Kristal Gözlük Askısı",
+  "c": "gozluk",
+  "p": 250,
+  "img": "siyah-ve-kirmizi-kristal-gozluk-askisi-mxolo7t9.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK003SKKGA",
+  "sold": false,
   "st": 1
  },
  {
