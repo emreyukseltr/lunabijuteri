@@ -168,21 +168,6 @@
   "st": 1
  },
  {
-  "id": "yesil-kirmizi",
-  "n": "Koyu Yeşil ve Kırmızı Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "koyu-yesil-kirmizi-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Koyu yeşil ve kırmızı boncuklardan halka küpe, altın renk kancalı. Fiyat çift içindir.",
-  "k": "ELK019YPHK",
-  "sold": false,
-  "st": 1
- },
- {
   "id": "mor-pembe-set-2",
   "n": "Mor ve Pembe Dönmeli Bileklik Küpe ve Kolye Seti",
   "c": "set",
@@ -195,6 +180,21 @@
   "d": "Mor ve pembe inci boncuklu kolye, bileklik ve küpeden oluşan set. Kolye ve bileklik uzatma zincirli. Parçalar birlikte fiyatlandırılmıştır.",
   "k": "ELK017MPDBKKS",
   "b": "Set",
+  "sold": false,
+  "st": 1
+ },
+ {
+  "id": "yesil-kirmizi",
+  "n": "Koyu Yeşil ve Kırmızı Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "koyu-yesil-kirmizi-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Koyu yeşil ve kırmızı boncuklardan halka küpe, altın renk kancalı. Fiyat çift içindir.",
+  "k": "ELK019YPHK",
   "sold": false,
   "st": 1
  },
