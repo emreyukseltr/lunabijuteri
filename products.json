@@ -183,21 +183,6 @@
   "st": 1
  },
  {
-  "id": "petrol",
-  "n": "Koyu Yeşil Damla Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "koyu-yesil-damla-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Koyu yeşil boncuklardan damla şeklinde, altın renk kancalı küpe. Fiyat çift içindir.",
-  "k": "ELK020KYK",
-  "sold": false,
-  "st": 1
- },
- {
   "id": "mor-pembe-set-2",
   "n": "Mor ve Pembe Dönmeli Bileklik Küpe ve Kolye Seti",
   "c": "set",
@@ -210,6 +195,21 @@
   "d": "Mor ve pembe inci boncuklu kolye, bileklik ve küpeden oluşan set. Kolye ve bileklik uzatma zincirli. Parçalar birlikte fiyatlandırılmıştır.",
   "k": "ELK017MPDBKKS",
   "b": "Set",
+  "sold": false,
+  "st": 1
+ },
+ {
+  "id": "petrol",
+  "n": "Koyu Yeşil Damla Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "koyu-yesil-damla-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Koyu yeşil boncuklardan damla şeklinde, altın renk kancalı küpe. Fiyat çift içindir.",
+  "k": "ELK020KYK",
   "sold": false,
   "st": 1
  },
