@@ -1,5 +1,21 @@
 [
  {
+  "id": "damla-kupe",
+  "n": "Fuşya ve Mint Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "fusya-mint-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Fuşya ve mint boncuklardan damla küpe, altın renk kancalı. Fiyat çift içindir.",
+  "k": "ELK028FMHK",
+  "sold": false,
+  "st": 1,
+  "del": "2026-12-21T18:31:17.520Z"
+ },
+ {
   "id": "yesil-beyaz-uzun",
   "n": "Yeşil Beyaz Uzun Küpe",
   "c": "kupe",
