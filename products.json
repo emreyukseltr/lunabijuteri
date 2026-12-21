@@ -259,21 +259,6 @@
   "st": 1
  },
  {
-  "id": "papatyali-kupe-ve-papatyali-incili-altin",
-  "n": "Papatyalı Küpe ve Papatyalı İncili Altın Boncuklu Hal Hal",
-  "c": "kupe",
-  "p": 450,
-  "img": "papatyali-kupe-ve-papatyali-incili-altin-mxxncxlq.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "",
-  "k": "ELK0024PKPİABHH",
-  "sold": false,
-  "t": "2026-12-21T19:07:36.469Z"
- },
- {
   "id": "fusya-yesil",
   "n": "Fuşya Yeşil Küpe",
   "c": "kupe",
@@ -287,6 +272,21 @@
   "sold": false,
   "k": "ELK018FYK",
   "st": 1
+ },
+ {
+  "id": "papatyali-kupe-ve-papatyali-incili-altin",
+  "n": "Papatyalı Küpe ve Papatyalı İncili Altın Boncuklu Hal Hal",
+  "c": "kupe",
+  "p": 450,
+  "img": "papatyali-kupe-ve-papatyali-incili-altin-mxxncxlq.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK0024PKPİABHH",
+  "sold": false,
+  "t": "2026-12-21T19:07:36.469Z"
  },
  {
   "id": "halka-kupe-2",
