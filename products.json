@@ -121,21 +121,6 @@
   "st": 1
  },
  {
-  "id": "mor-kirmizi",
-  "n": "Mor ve Kırmızı Boncuklu Bileklik",
-  "c": "bileklik",
-  "p": 200,
-  "img": "mor-kirmizi-bileklik.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Mor ve kırmızı inci boncuklar, uzatma zincirli bileklik.",
-  "k": "ELK020MKBB",
-  "sold": false,
-  "st": 1
- },
- {
   "id": "turuncu-kelebek",
   "n": "Turuncu Boncuklu Kelebek Hal Hal",
   "c": "halhal",
@@ -147,6 +132,21 @@
   ],
   "d": "Turuncu boncuklar ve ortasında altın renk kelebek. Uzatma zincirli hal hal.",
   "k": "ELK009TBKHH",
+  "sold": false,
+  "st": 1
+ },
+ {
+  "id": "mor-kirmizi",
+  "n": "Mor ve Kırmızı Boncuklu Bileklik",
+  "c": "bileklik",
+  "p": 200,
+  "img": "mor-kirmizi-bileklik.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Mor ve kırmızı inci boncuklar, uzatma zincirli bileklik.",
+  "k": "ELK020MKBB",
   "sold": false,
   "st": 1
  },
