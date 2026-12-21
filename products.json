@@ -198,21 +198,6 @@
   "st": 1
  },
  {
-  "id": "mor-pembe",
-  "n": "Şeffaf Mor ve Pembe Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "seffaf-mor-pembe-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Şeffaf mor ve pembe boncuklardan halka küpe, gümüş renk kancalı. Fiyat çift içindir.",
-  "k": "ELK021ŞMPK",
-  "sold": false,
-  "st": 1
- },
- {
   "id": "mor-pembe-set-2",
   "n": "Mor ve Pembe Dönmeli Bileklik Küpe ve Kolye Seti",
   "c": "set",
@@ -225,6 +210,21 @@
   "d": "Mor ve pembe inci boncuklu kolye, bileklik ve küpeden oluşan set. Kolye ve bileklik uzatma zincirli. Parçalar birlikte fiyatlandırılmıştır.",
   "k": "ELK017MPDBKKS",
   "b": "Set",
+  "sold": false,
+  "st": 1
+ },
+ {
+  "id": "mor-pembe",
+  "n": "Şeffaf Mor ve Pembe Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "seffaf-mor-pembe-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Şeffaf mor ve pembe boncuklardan halka küpe, gümüş renk kancalı. Fiyat çift içindir.",
+  "k": "ELK021ŞMPK",
   "sold": false,
   "st": 1
  },
