@@ -183,21 +183,6 @@
   "st": 1
  },
  {
-  "id": "halka-kupe",
-  "n": "Yeşil Beyaz Halka Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "yesil-beyaz-halka-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Yeşil boncuklar ve beyaz ara pullardan büyük halka küpe, gümüş renk kancalı. Fiyat çift içindir.",
-  "k": "ELK027YBHK",
-  "sold": false,
-  "st": 1
- },
- {
   "id": "pembe-kupe-kolye-ve-bileklik-seti-2",
   "n": "Açık Pembe ve Koyu Pembe Küpe Bileklik ve Yüzük Seti",
   "c": "set",
@@ -211,6 +196,21 @@
   "k": "ELK014APKPKBYSS",
   "sold": false,
   "t": "2026-12-21T06:12:57.808Z",
+  "st": 1
+ },
+ {
+  "id": "halka-kupe",
+  "n": "Yeşil Beyaz Halka Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "yesil-beyaz-halka-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Yeşil boncuklar ve beyaz ara pullardan büyük halka küpe, gümüş renk kancalı. Fiyat çift içindir.",
+  "k": "ELK027YBHK",
+  "sold": false,
   "st": 1
  },
  {
