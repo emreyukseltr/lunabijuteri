@@ -25,5 +25,11 @@
   "eposta": "bujeteriluna@gmail.com",
   "vergi": "6251103830"
  },
- "vitrin": "inci-set"
+ "vitrin": "inci-set",
+ "kat": [
+  {
+   "id": "luna-patili-koleksiyonu",
+   "n": "Luna Patili Koleksiyonu"
+  }
+ ]
 }
