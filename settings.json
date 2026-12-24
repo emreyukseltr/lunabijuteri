@@ -14,9 +14,9 @@
  "kupon": [
   {
    "k": "YENİYIL2027",
-   "alt": 200,
+   "y": 0,
    "tl": 10,
-   "y": 0
+   "alt": 200
   }
  ],
  "satici": {
@@ -25,5 +25,11 @@
   "eposta": "bujeteriluna@gmail.com",
   "vergi": "6251103830"
  },
- "vitrin": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-2"
+ "vitrin": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-2",
+ "kat": [
+  {
+   "id": "luna-patili-koleksiyonu",
+   "n": "LUNA PATİLİ KOLEKSİYONU"
+  }
+ ]
 }
