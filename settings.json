@@ -28,8 +28,12 @@
  "vitrin": "inci-set",
  "kat": [
   {
-   "id": "luna-patili-koleksiyonu",
-   "n": "Luna Patili Koleksiyonu"
+   "id": "luna-tesettur-sikligi",
+   "n": "Luna Tesettür Şıklığı"
+  },
+  {
+   "id": "luna-pati-atolyesi",
+   "n": "Luna Pati Atölyesi"
   }
  ]
 }
