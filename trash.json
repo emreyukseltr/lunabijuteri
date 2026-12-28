@@ -458,22 +458,6 @@
   "del": "2026-12-28T06:29:55.100Z"
  },
  {
-  "id": "kirmizi-beyaz",
-  "n": "Kırmızı ve Beyaz Boncuklu Hal Hal",
-  "c": "halhal",
-  "p": 200,
-  "img": "kirmizi-beyaz-halhal.jpg",
-  "nm": 1,
-  "m": [
-   "silver"
-  ],
-  "d": "Kırmızı ve beyaz boncuklar sırayla dizili, uzatma zincirli hal hal.",
-  "k": "ELK003KBBHH",
-  "sold": false,
-  "st": 1,
-  "del": "2026-12-28T06:29:55.100Z"
- },
- {
   "id": "pembe-ve-mavi-bileklik",
   "n": "Pembe ve Mavi Bileklik",
   "c": "bileklik",
