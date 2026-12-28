@@ -1,5 +1,21 @@
 [
  {
+  "id": "mor-kirmizi",
+  "n": "Mor ve Kırmızı Boncuklu Bileklik",
+  "c": "bileklik",
+  "p": 200,
+  "img": "mor-kirmizi-bileklik.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Mor ve kırmızı inci boncuklar, uzatma zincirli bileklik.",
+  "k": "ELK001MKBB",
+  "sold": false,
+  "st": 1,
+  "del": "2026-12-28T06:29:37.940Z"
+ },
+ {
   "id": "pembe-inci-ve-pembe-boncuklu-gozluk-aski",
   "n": "Pembe İnci ve Pembe Boncuklu Gözlük Askısı",
   "c": "gozluk",
