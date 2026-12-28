@@ -121,21 +121,6 @@
   "st": 1
  },
  {
-  "id": "papatyali-kolye-ve-kupe-seti",
-  "n": "Papatyalı Kolye ve Küpe Seti",
-  "c": "set",
-  "p": 450,
-  "img": "papatyali-kolye-ve-kupe-seti-my70f0l6.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "",
-  "k": "ELK018PKKS",
-  "sold": false,
-  "t": "2026-12-28T08:22:57.055Z"
- },
- {
   "id": "mor-pembe-set-2",
   "n": "Mor ve Pembe Dönmeli Bileklik Küpe ve Kolye Seti",
   "c": "set",
@@ -150,6 +135,21 @@
   "b": "Set",
   "sold": false,
   "st": 1
+ },
+ {
+  "id": "papatyali-kolye-ve-kupe-seti",
+  "n": "Papatyalı Kolye ve Küpe Seti",
+  "c": "set",
+  "p": 450,
+  "img": "papatyali-kolye-ve-kupe-seti-my70f0l6.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK018PKKS",
+  "sold": false,
+  "t": "2026-12-28T08:22:57.055Z"
  },
  {
   "id": "mavi-boncuklu-ve-incili-kupe-ve-bileklik",
