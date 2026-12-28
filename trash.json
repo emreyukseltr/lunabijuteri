@@ -459,22 +459,6 @@
   "del": "2026-12-28T06:29:55.100Z"
  },
  {
-  "id": "turuncu-kelebek",
-  "n": "Turuncu Boncuklu Turuncu Kelebek Detaylı Hal Hal",
-  "c": "halhal",
-  "p": 200,
-  "img": "turuncu-kelebek-halhal.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Turuncu boncuklar ve ortasında altın renk kelebek. Uzatma zincirli hal hal.",
-  "k": "ELK004TBKHH",
-  "sold": false,
-  "st": 1,
-  "del": "2026-12-28T06:29:55.100Z"
- },
- {
   "id": "pembe-ve-mavi-bileklik",
   "n": "Pembe ve Mavi Bileklik",
   "c": "bileklik",
