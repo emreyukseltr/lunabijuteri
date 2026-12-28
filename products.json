@@ -1,1 +1,17 @@
-[]
+[
+ {
+  "id": "mor-kirmizi",
+  "n": "Mor ve Kırmızı Boncuklu Bileklik",
+  "c": "bileklik",
+  "p": 200,
+  "img": "mor-kirmizi-bileklik.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Mor ve kırmızı inci boncuklar, uzatma zincirli bileklik.",
+  "k": "ELK001MKBB",
+  "sold": false,
+  "st": 1
+ }
+]
