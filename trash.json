@@ -1,5 +1,495 @@
 [
  {
+  "id": "tesbih",
+  "n": "Kadın 33'lük Tesbih",
+  "c": "tesbih",
+  "p": 250,
+  "img": "kadin-33luk-tesbih.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Kırmızı inci boncuklar ve gümüş renk ara başlıklarla 33'lük tesbih.",
+  "k": "ELK031KT",
+  "sold": false,
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
+  "id": "gokkusagi-sonsuzluk-anahtarlik",
+  "n": "Gökkuşağı Sonsuzluk Anahtarlık",
+  "c": "lunanin-dostluk-halkasi",
+  "p": 100,
+  "img": "gokkusagi-sonsuzluk-anahtarlik-mxxplsbf.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK0030GSA",
+  "sold": false,
+  "t": "2026-12-21T20:04:26.446Z",
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
+  "id": "pembe-kirmizi-yesil-ve-siyah-kristal-kol",
+  "n": "Pembe Kırmızı Yeşil ve Siyah Kristal Kolyee",
+  "c": "kupe",
+  "p": 200,
+  "img": "pembe-kirmizi-yesil-ve-siyah-kristal-kol-mxxpamti.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK0029PKYSKK",
+  "sold": false,
+  "t": "2026-12-21T19:58:24.905Z",
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
+  "id": "koyu-pembe-ve-beyaz-boncuklu-bileklik",
+  "n": "Koyu Pembe ve Beyaz Boncuklu Bileklik",
+  "c": "bileklik",
+  "p": 200,
+  "img": "koyu-pembe-ve-beyaz-boncuklu-bileklik-mxxouysp.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK0028KPBBB",
+  "sold": false,
+  "t": "2026-12-21T19:49:34.409Z",
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
+  "id": "koyu-pembe-ve-beyaz-kupe",
+  "n": "Koyu Pembe ve Beyaz Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "koyu-pembe-ve-beyaz-kupe-mxxoa2yz.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK0027",
+  "sold": false,
+  "t": "2026-12-21T19:33:17.670Z",
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
+  "id": "k-harfli-bileklik",
+  "n": "K Harfli Bileklik",
+  "c": "bileklik",
+  "p": 200,
+  "img": "k-harfli-bileklik-mxxnyrih.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK0026KHB",
+  "sold": false,
+  "t": "2026-12-21T19:19:11.172Z",
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
+  "id": "inci-mavi",
+  "n": "Mavi ve Beyaz Boncuklu Halka Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "inci-acik-mavi-halka-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "İnci ve açık mavi boncuklardan halka küpe, gümüş renk kancalı. Fiyat çift içindir.",
+  "k": "ELK0025MBBHK",
+  "sold": false,
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
+  "id": "papatyali-kupe-ve-papatyali-incili-altin",
+  "n": "Papatyalı Küpe ve Papatyalı İncili Altın Görünümlü Boncuklu Hal Hal",
+  "c": "kupe",
+  "p": 500,
+  "img": "papatyali-kupe-ve-papatyali-incili-altin-mxxncxlq.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK0024PKPİAGBHH",
+  "sold": false,
+  "t": "2026-12-21T19:07:36.469Z",
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
+  "id": "kalpli",
+  "n": "Kalpli Altın Görünümlü Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "kalpli-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Altın renk küçük kalp, altın renk kancalı sallantılı küpe. Fiyat çift içindir.",
+  "k": "ELK023KAGK",
+  "sold": false,
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
+  "id": "sari-yesil",
+  "n": "Sarı Koyu Yeşil Küpe",
+  "c": "kupe",
+  "p": 250,
+  "img": "sari-yesil-halka-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Sarı ve koyu yeşil boncuklardan halka küpe, altın renk kancalı. Fiyat çift içindir.",
+  "sold": false,
+  "k": "ELK022SKYK",
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
+  "id": "mavi-beyaz",
+  "n": "Mavi ve Beyaz Boncuklu Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "mavi-beyaz-boncuk-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Mavi ve beyaz boncuklardan minik halka küpe, altın renk kancalı. Fiyat çift içindir.",
+  "k": "ELK021MBBK",
+  "sold": false,
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
+  "id": "damla-kupe",
+  "n": "Fuşya ve Mint Halka Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "fusya-mint-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Fuşya ve mint boncuklardan damla küpe, altın renk kancalı. Fiyat çift içindir.",
+  "k": "ELK020FMHK",
+  "sold": false,
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
+  "id": "halka-kupe-2",
+  "n": "Yeşil Beyaz Halka Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "yesil-beyaz-halka-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Yeşil boncuklar ve beyaz ara pullardan büyük halka küpe, gümüş renk kancalı. Fiyat çift içindir.",
+  "k": "ELK019YBHK",
+  "sold": false,
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
+  "id": "fusya-yesil",
+  "n": "Fuşya Yeşil Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "fusya-yesil-halka-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Fuşya ve yeşil boncuklardan halka küpe, altın renk kancalı. Fiyat çift içindir.",
+  "sold": false,
+  "k": "ELK018FYK",
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
+  "id": "fusya-gri",
+  "n": "Pembe ve Gri Halka Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "fusya-gri-inci-halka-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Fuşya ve gri inci boncuklardan büyük halka küpe, altın renk kancalı. Fiyat çift içindir.",
+  "sold": false,
+  "k": "ELK017PGHK",
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
+  "id": "pembe-inci",
+  "n": "Pembe İnci Halka Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "pembe-inci-halka-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Pembe inci boncuklardan büyük halka küpe, gümüş renk kancalı. Fiyat çift içindir.",
+  "sold": false,
+  "k": "ELK016PİHK",
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
+  "id": "yesil-beyaz-uzun",
+  "n": "Yeşil Beyaz Uzun Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "yesil-beyaz-uzun-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Fıstık yeşili boncuklar ve beyaz ara pullardan uzun sallantılı küpe, gümüş renk kancalı. Fiyat çift içindir.",
+  "k": "ELK015YBUK",
+  "sold": false,
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
+  "id": "mor-beyaz",
+  "n": "Şeffaf Mor ve Beyaz Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "seffaf-mor-beyaz-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Şeffaf mor ve beyaz boncuklardan damla küpe, altın renk kancalı. Fiyat çift içindir.",
+  "k": "ELK014ŞMBK",
+  "sold": false,
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
+  "id": "petrol",
+  "n": "Koyu Yeşil Damla Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "koyu-yesil-damla-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Koyu yeşil boncuklardan damla şeklinde, altın renk kancalı küpe. Fiyat çift içindir.",
+  "k": "ELK013KYK",
+  "sold": false,
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
+  "id": "pembe-kupe-kolye-ve-bileklik-seti-2",
+  "n": "Açık Pembe ve Koyu Pembe Küpe Bileklik ve Yüzük Seti",
+  "c": "set",
+  "p": 500,
+  "img": "acik-pembe-ve-koyu-pembe-kupe-bileklik-v-mxxlvbfy.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK012APKPKBYS",
+  "sold": false,
+  "t": "2026-12-21T06:12:57.808Z",
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
+  "id": "inci-set",
+  "n": "İnci Kolye Küpe ve Yüzük Seti",
+  "c": "set",
+  "p": 500,
+  "img": "inci-kolye-seti.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "İnci boncuklu kolye, küpe ve yüzükten oluşan takı seti. Kolye uzatma zincirli,  inci boncuklu Parçalar  ile birlikte fiyatlandırılmıştır.",
+  "k": "ELK011İKKYS",
+  "b": "Set",
+  "sold": false,
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
+  "id": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-2",
+  "n": "Mavi Kare Boncuklu ve İncili Küpe ve Bileklik Seti",
+  "c": "set",
+  "p": 500,
+  "img": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-mxomaesa.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK010MKBDİKBS",
+  "sold": false,
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
+  "id": "mor-pembe-set-2",
+  "n": "Mor ve Pembe Dönmeli Bileklik Küpe ve Kolye Seti",
+  "c": "set",
+  "p": 500,
+  "img": "mor-pembe-donmeli-set.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Mor ve pembe inci boncuklu kolye, bileklik ve küpeden oluşan set. Kolye ve bileklik uzatma zincirli. Parçalar birlikte fiyatlandırılmıştır.",
+  "k": "ELK009MPDBKKS",
+  "b": "Set",
+  "sold": false,
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
+  "id": "mavi-boncuklu-ve-incili-kolye-ve-kupe-se",
+  "n": "Mavi Boncuklu ve İncili Kolye ve Küpe Seti",
+  "c": "set",
+  "p": 500,
+  "img": "mavi-boncuklu-ve-incili-kolye-ve-kupe-se-mxwvc9he.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK008MBİKKKS",
+  "sold": false,
+  "t": "2026-12-21T06:03:09.486Z",
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
+  "id": "kirmizi-yesil-ve-pembe-kristal-kolye-kup",
+  "n": "Kırmızı Yeşil ve Pembe Kristal Kolye Küpe ve Bileklik Seti",
+  "c": "set",
+  "p": 500,
+  "img": "kirmizi-yesil-ve-pembe-kristal-kolye-kup-mxrccozt.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Kırmızı Yeşil ve Pembe Kristal Kolye Küpe ve Bileklik Seti",
+  "k": "ELK007KYPKKKBSS",
+  "sold": false,
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
+  "id": "pembe-kupe-kolye-ve-bileklik-seti",
+  "n": "Pembe Küpe Kolye ve Bileklik Seti",
+  "c": "set",
+  "p": 500,
+  "img": "pembe-kupe-kolye-ve-bileklik-seti-mxolg8us.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK006PKKBS",
+  "sold": false,
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
+  "id": "turkuaz-kelebek",
+  "n": "Turkuaz Boncuklu Turkuaz Kelebek Detaylı Hal Hal",
+  "c": "halhal",
+  "p": 200,
+  "img": "turkuaz-kelebek-halhal.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Turkuaz boncuklar ve ortasında kelebek detay. Uzatma zincirli hal hal.",
+  "k": "ELK005TBKDHH",
+  "sold": false,
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
+  "id": "turuncu-kelebek",
+  "n": "Turuncu Boncuklu Turuncu Kelebek Detaylı Hal Hal",
+  "c": "halhal",
+  "p": 200,
+  "img": "turuncu-kelebek-halhal.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Turuncu boncuklar ve ortasında altın renk kelebek. Uzatma zincirli hal hal.",
+  "k": "ELK004TBKHH",
+  "sold": false,
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
+  "id": "kirmizi-beyaz",
+  "n": "Kırmızı ve Beyaz Boncuklu Hal Hal",
+  "c": "halhal",
+  "p": 200,
+  "img": "kirmizi-beyaz-halhal.jpg",
+  "nm": 1,
+  "m": [
+   "silver"
+  ],
+  "d": "Kırmızı ve beyaz boncuklar sırayla dizili, uzatma zincirli hal hal.",
+  "k": "ELK003KBBHH",
+  "sold": false,
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
+  "id": "pembe-ve-mavi-bileklik",
+  "n": "Pembe ve Mavi Bileklik",
+  "c": "bileklik",
+  "p": 200,
+  "img": "pembe-ve-mavi-bileklik-mxom6bla.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK002PMBB",
+  "sold": false,
+  "st": 1,
+  "del": "2026-12-28T06:29:55.100Z"
+ },
+ {
   "id": "mor-kirmizi",
   "n": "Mor ve Kırmızı Boncuklu Bileklik",
   "c": "bileklik",
