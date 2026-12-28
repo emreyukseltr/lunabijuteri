@@ -327,22 +327,6 @@
   "del": "2026-12-28T06:29:55.100Z"
  },
  {
-  "id": "petrol",
-  "n": "Koyu Yeşil Damla Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "koyu-yesil-damla-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Koyu yeşil boncuklardan damla şeklinde, altın renk kancalı küpe. Fiyat çift içindir.",
-  "k": "ELK013KYK",
-  "sold": false,
-  "st": 1,
-  "del": "2026-12-28T06:29:55.100Z"
- },
- {
   "id": "pembe-ve-mavi-bileklik",
   "n": "Pembe ve Mavi Bileklik",
   "c": "bileklik",
