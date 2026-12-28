@@ -214,21 +214,6 @@
   "st": 1
  },
  {
-  "id": "mor-beyaz-2",
-  "n": "Şeffaf Mor ve Beyaz Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "seffaf-mor-beyaz-kupe.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Şeffaf mor ve beyaz boncuklardan damla küpe, altın renk kancalı. Fiyat çift içindir.",
-  "k": "ELK0014ŞMBK",
-  "sold": false,
-  "st": 1
- },
- {
   "id": "pembe-inci",
   "n": "Pembe İnci Halka Küpe",
   "c": "kupe",
@@ -241,6 +226,21 @@
   "d": "Pembe inci boncuklardan büyük halka küpe, gümüş renk kancalı. Fiyat çift içindir.",
   "sold": false,
   "k": "ELK0015PİHK",
+  "st": 1
+ },
+ {
+  "id": "mor-beyaz-2",
+  "n": "Şeffaf Mor ve Beyaz Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "seffaf-mor-beyaz-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Şeffaf mor ve beyaz boncuklardan damla küpe, altın renk kancalı. Fiyat çift içindir.",
+  "k": "ELK0014ŞMBK",
+  "sold": false,
   "st": 1
  },
  {
