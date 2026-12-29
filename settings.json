@@ -20,7 +20,6 @@
   }
  ],
  "satici": {
-  "ad": "Luna Bijuteri Bursa",
   "adres": "29 Ekim Mah 525.sok No:7 Daire:2 TREND BY KUMOVA SİTESİ NİLÜFER BURSA",
   "eposta": "bujeteriluna@gmail.com",
   "vergi": "6251103830"
@@ -32,20 +31,16 @@
    "n": "Kolye"
   },
   {
-   "id": "luna-tesettur-sikligi",
-   "n": "Luna Tesettür Şıklığı"
+   "id": "luna-patili-koleksiyonu",
+   "n": "Luna Patili Koleksiyonu"
   },
   {
-   "id": "luna-key",
-   "n": "Luna Key"
+   "id": "luna-ahsap-koleksiyonu",
+   "n": "Luna Ahşap Koleksiyonu"
   },
   {
-   "id": "luna-pet",
-   "n": "Luna Pet"
-  },
-  {
-   "id": "luna-telefon-stanti",
-   "n": "Luna Telefon Stantı"
+   "id": "luna-dostluk-halkasi",
+   "n": "Luna Dostluk Halkası"
   }
  ]
 }
