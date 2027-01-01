@@ -1,5 +1,20 @@
 [
  {
+  "id": "fusya-ve-yesil-kupe",
+  "n": "Fuşya ve Yeşil Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "fusya-ve-yesil-kupe-myd9w640.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK017FYK",
+  "sold": false,
+  "t": "2027-01-01T17:34:50.425Z"
+ },
+ {
   "id": "pembe-ve-gri-halka-kupe",
   "n": "Pembe ve Gri Halka Küpe",
   "c": "kupe",
