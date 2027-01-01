@@ -15,21 +15,6 @@
   "st": 1
  },
  {
-  "id": "turuncu-kelebek",
-  "n": "Turuncu Boncuklu Turuncu Kelebek Detaylı Hal Hal",
-  "c": "halhal",
-  "p": 200,
-  "img": "turuncu-kelebek-halhal.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "Turuncu boncuklar ve ortasında altın renk kelebek. Uzatma zincirli hal hal.",
-  "k": "ELK004TBKHH",
-  "sold": false,
-  "st": 1
- },
- {
   "id": "turkuaz-kelebek",
   "n": "Turkuaz Boncuklu Turkuaz Kelebek Detaylı Hal Hal",
   "c": "halhal",
