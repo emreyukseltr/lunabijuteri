@@ -1,5 +1,21 @@
 [
  {
+  "id": "mor-kirmizi",
+  "n": "Mor ve Kırmızı Boncuklu Bileklik",
+  "c": "bileklik",
+  "p": 200,
+  "img": "mor-kirmizi-bileklik.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Mor ve kırmızı inci boncuklar, uzatma zincirli bileklik.",
+  "k": "ELK001MKBB",
+  "sold": false,
+  "st": 1,
+  "del": "2027-01-01T16:36:03.436Z"
+ },
+ {
   "id": "mavi-boncuklu-ve-incili-kupe-ve-bileklik-2",
   "n": "Mavi Kare Boncuklu ve İncili Küpe ve Bileklik Seti",
   "c": "set",
