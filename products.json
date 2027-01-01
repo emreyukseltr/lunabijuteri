@@ -1,5 +1,20 @@
 [
  {
+  "id": "pembe-kupe-kolye-ve-bileklik-seti",
+  "n": "Pembe Küpe Kolye ve Bileklik Seti",
+  "c": "set",
+  "p": 500,
+  "img": "pembe-kupe-kolye-ve-bileklik-seti-myd8lyjy.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK006PKKBS",
+  "sold": false,
+  "t": "2027-01-01T16:58:54.480Z"
+ },
+ {
   "id": "turkuaz-boncuklu-ve-turkuaz-kelebek-deta",
   "n": "Turkuaz Boncuklu ve Turkuaz Kelebek Detaylı Hal Hal",
   "c": "halhal",
