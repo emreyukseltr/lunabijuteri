@@ -24,7 +24,6 @@
   "eposta": "bujeteriluna@gmail.com",
   "vergi": "6251103830"
  },
- "vitrin": "inci-set",
  "kat": [
   {
    "id": "kolye",
@@ -41,6 +40,10 @@
   {
    "id": "luna-dostluk-halkasi",
    "n": "Luna Dostluk Halkası"
+  },
+  {
+   "id": "bros",
+   "n": "Broş"
   }
  ]
 }
