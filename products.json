@@ -32,22 +32,6 @@
   "st": 1
  },
  {
-  "id": "asik-pembeli-ve-incili-halka-kupe",
-  "n": "Aşık Pembeli ve İncili Halka Küpe",
-  "c": "kupe",
-  "p": 200,
-  "img": "asik-pembeli-ve-incili-halka-kupe-myd9aarh.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "",
-  "k": "ELK015APİHK",
-  "sold": false,
-  "t": "2027-01-01T17:17:49.503Z",
-  "st": 1
- },
- {
   "id": "papatyali-hal-hal-ve-papatyali-kupe-seti",
   "n": "Papatyalı Hal Hal ve Papatyalı Küpe Seti",
   "c": "set",
@@ -61,6 +45,22 @@
   "k": "ELK018PHKS",
   "sold": false,
   "t": "2027-01-01T17:23:10.070Z",
+  "st": 1
+ },
+ {
+  "id": "asik-pembeli-ve-incili-halka-kupe",
+  "n": "Aşık Pembeli ve İncili Halka Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "asik-pembeli-ve-incili-halka-kupe-myd9aarh.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK015APİHK",
+  "sold": false,
+  "t": "2027-01-01T17:17:49.503Z",
   "st": 1
  },
  {
