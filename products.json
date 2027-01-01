@@ -144,22 +144,6 @@
   "st": 1
  },
  {
-  "id": "mavi-boncuklu-ve-inci-kolye-ve-kupe-seti",
-  "n": "Mavi Boncuklu ve İnci Kolye ve Küpe Seti",
-  "c": "set",
-  "p": 500,
-  "img": "mavi-boncuklu-ve-inci-kolye-ve-kupe-seti-myd8q5d9.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "",
-  "k": "ELK008MBİKKS",
-  "sold": false,
-  "t": "2027-01-01T17:02:09.715Z",
-  "st": 1
- },
- {
   "id": "papatyali-hal-hal-ve-papatyali-kupe-seti",
   "n": "Papatyalı Hal Hal ve Papatyalı Küpe Seti",
   "c": "set",
@@ -173,6 +157,22 @@
   "k": "ELK018PHKS",
   "sold": false,
   "t": "2027-01-01T17:23:10.070Z",
+  "st": 1
+ },
+ {
+  "id": "mavi-boncuklu-ve-inci-kolye-ve-kupe-seti",
+  "n": "Mavi Boncuklu ve İnci Kolye ve Küpe Seti",
+  "c": "set",
+  "p": 500,
+  "img": "mavi-boncuklu-ve-inci-kolye-ve-kupe-seti-myd8q5d9.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK008MBİKKS",
+  "sold": false,
+  "t": "2027-01-01T17:02:09.715Z",
   "st": 1
  },
  {
