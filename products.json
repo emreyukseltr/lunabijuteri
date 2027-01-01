@@ -96,22 +96,6 @@
   "st": 1
  },
  {
-  "id": "inci-kolye-kupe-ve-yuzuk-seti",
-  "n": "İnci Kolye Küpe ve Yüzük Seti",
-  "c": "set",
-  "p": 500,
-  "img": "inci-kolye-kupe-ve-yuzuk-seti-myd8z9o1.jpg",
-  "nm": 1,
-  "m": [
-   "gold"
-  ],
-  "d": "",
-  "k": "ELK011İKKYS",
-  "sold": false,
-  "t": "2027-01-01T17:09:15.954Z",
-  "st": 1
- },
- {
   "id": "papatyali-hal-hal-ve-papatyali-kupe-seti",
   "n": "Papatyalı Hal Hal ve Papatyalı Küpe Seti",
   "c": "set",
@@ -125,6 +109,22 @@
   "k": "ELK018PHKS",
   "sold": false,
   "t": "2027-01-01T17:23:10.070Z",
+  "st": 1
+ },
+ {
+  "id": "inci-kolye-kupe-ve-yuzuk-seti",
+  "n": "İnci Kolye Küpe ve Yüzük Seti",
+  "c": "set",
+  "p": 500,
+  "img": "inci-kolye-kupe-ve-yuzuk-seti-myd8z9o1.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "",
+  "k": "ELK011İKKYS",
+  "sold": false,
+  "t": "2027-01-01T17:09:15.954Z",
   "st": 1
  },
  {
