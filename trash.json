@@ -1,5 +1,21 @@
 [
  {
+  "id": "petrol",
+  "n": "Koyu Yeşil Damla Küpe",
+  "c": "kupe",
+  "p": 200,
+  "img": "koyu-yesil-damla-kupe.jpg",
+  "nm": 1,
+  "m": [
+   "gold"
+  ],
+  "d": "Koyu yeşil boncuklardan damla şeklinde, altın renk kancalı küpe. Fiyat çift içindir.",
+  "k": "ELK0013KYK",
+  "sold": false,
+  "st": 1,
+  "del": "2027-01-01T16:37:14.785Z"
+ },
+ {
   "id": "inci-set",
   "n": "İnci Kolye Küpe ve Yüzük Seti",
   "c": "set",
